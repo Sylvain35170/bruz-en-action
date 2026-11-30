@@ -51,16 +51,18 @@
       "detail": "Le conseil municipal du 16/11 décide, à l'unanimité, de renouveler l'engagement de la Ville dans le label « Territoire Engagé pour la Nature » pour 2027-2030, après une première période 2023-2026.",
       "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1231985/f2930327da2b210d9678231a4e5a3c4fdc7ceb4a4e35a9bb974211e69fad3e76.pdf",
       "source_label": "Mégalis — Délibération",
-      "type": "megalis"
+      "type": "megalis",
+      "dossier": "D26"
     },
     {
       "id": "megalis-61307217",
       "titre": "Transition ecologique — Creation refuge lpo au bois de carce",
       "date": "2026-11-16",
-      "detail": "Le conseil municipal de Bruz du 16/11/2026 autorise, à l'unanimité, le maire à engager la Ville dans le dispositif Refuge LPO pour le bois de Carcé, pour 5 ans (coût total 9 750 €, dont 3 900 € en 2027 : diagnostic écologique et actions de sensibilisation avec la LPO Bretagne).",
+      "detail": "Le conseil municipal de Bruz du 16/11/2026 autorise, à l'unanimité, le maire à engager la Ville dans le dispositif Refuge LPO pour le bois de Carcé, pour 5 ans (charte de 15 mesures, coût total 9 750 €, dont 3 900 € en 2027 pour le diagnostic initial du site). Carcé devient le quatrième Refuge LPO de la commune.",
       "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1231981/0ab0f95a65ebe6efb63841169324165770e964965e107d674584d9bec35de7cc.pdf",
       "source_label": "Mégalis — Délibération",
-      "type": "megalis"
+      "type": "megalis",
+      "dossier": "D26"
     },
     {
       "id": "of-8313bd8f",
@@ -79,7 +81,8 @@
       "detail": "Le conseil municipal du 16/11 autorise une convention d'objectifs avec la LPO Bretagne et le versement d'une subvention de 8 625 € sur trois ans (dont 2 025 € pour 2027).",
       "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1231968/9f252d2206df4ad1e1187d487400ad3e72489f95b38fe0f126e630a8cf257a1b.pdf",
       "source_label": "Mégalis — Délibération",
-      "type": "megalis"
+      "type": "megalis",
+      "dossier": "D26"
     },
     {
       "id": "megalis-01291eb5",

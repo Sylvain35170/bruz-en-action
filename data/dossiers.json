@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-11-30",
     "version": "3.0"
   },
   "dossiers": [
@@ -3492,6 +3492,167 @@
         "attribution de logement",
         "abords des écoles",
         "isolement"
+      ]
+    },
+    {
+      "id": "D26",
+      "titre": "Biodiversité et végétalisation : une politique héritée, reconduite à l'unanimité",
+      "categorie": "Environnement",
+      "statut": "en_cours",
+      "featured": true,
+      "last_activity": "2026-11-16",
+      "date_ouverture": "2026-11-30",
+      "chapeau": "Le 16 novembre 2026, le conseil municipal a voté à l'unanimité trois délibérations sur la biodiversité : un nouveau partenariat avec la LPO Bretagne, un quatrième refuge LPO au bois de Carcé et le renouvellement du label « Territoire engagé pour la nature » jusqu'en 2030. Les trois prolongent des démarches lancées sous le mandat précédent. En parallèle, la végétalisation de la place du Docteur-Joly met en œuvre la première promesse écologique du programme. Ce dossier suit ce que la commune fait pour la nature en ville, ce qu'elle reconduit et ce qu'elle ajoute.",
+      "ce_quon_sait": [
+        "Le programme municipal 2026-2032 consacre une section à la transition écologique, « Réussir la Transition écologique avec pragmatisme », avec quatre engagements (EC1 à EC4 du tracker promesses). Deux concernent directement ce dossier : végétaliser les espaces publics et créer des îlots de fraîcheur (EC1), et préserver les continuités écologiques, c'est-à-dire les trames vertes et bleues (EC3).",
+        "Bruz détient le label « Territoires engagés pour la nature » (TEN) pour 2023-2026. Ce dispositif, porté par l'Office français de la biodiversité avec les acteurs régionaux, apporte un accompagnement technique et des outils pour mettre en œuvre un plan d'actions. Le 16/11/2026, le conseil municipal a décidé à l'unanimité de le renouveler pour 2027-2030.",
+        "Le plan d'actions présenté pour ce renouvellement compte quatre actions, une par axe du label : un inventaire des espèces présentes sur les bâtiments communaux, la création de mares, un concours « Jardin nature » ouvert aux habitants, et la gestion durable et le développement des haies et des boisements. Les mares et les haies sont précisément des outils de continuité écologique, l'objet de la promesse EC3.",
+        "Le partenariat avec la LPO Bretagne existe depuis 2024 : sur 2024-2026, il a permis des sorties nature, des stands, des inventaires participatifs, la pose de nichoirs et des diagnostics. La convention votée le 16/11 le prolonge sur 2027-2029 pour 8 625 € au total (2 025 € en 2027), avec deux axes : mobiliser des publics ciblés (appel à projets pour fournir des nichoirs à chouette aux habitants, conférences) et accompagner techniquement la commune (formation, conseils, étude des bâtiments).",
+        "Le bois de Carcé, boisement communal proche des habitations, est classé Milieu naturel d'intérêt écologique (MNIE) à enjeu fort par le Pays de Rennes depuis 2010 et protégé comme Espace boisé classé dans les documents d'urbanisme. Il abrite une espèce végétale d'intérêt départemental et des oiseaux nicheurs d'intérêt local, et sert aussi à la promenade et au VTT. Le 16/11, la commune l'a engagé comme Refuge LPO pour 5 ans : 15 mesures de la charte des refuges, 9 750 € au total, dont 3 900 € en 2027 pour le diagnostic initial.",
+        "Carcé devient le quatrième Refuge LPO de la commune, après le bois du Vert-Buisson, le parc de l'An 2000 et le bois du Vau Gaillard.",
+        "Ces trois délibérations ne marquent pas de rupture. Elles reconduisent des démarches de l'équipe précédente (label TEN depuis 2023, partenariat LPO depuis 2024). En séance, l'opposition a salué la poursuite d'un partenariat qu'elle avait lancé, et la majorité l'a confirmé. Les montants restent modestes à l'échelle du budget communal : environ 18 400 € sur cinq ans pour la LPO et le refuge réunis.",
+        "Côté végétalisation, des travaux sont en cours depuis octobre 2026 place du Docteur-Joly pour créer un îlot de fraîcheur en centre-ville : massifs et plantation d'arbres, avec des plantations prévues à partir de décembre 2026 (sous réserve de la météo), d'après la mairie. C'est la première réalisation visible de la promesse EC1, que l'éditorial du maire du Bruz Mag n°262 (novembre-décembre 2026) cite comme un engagement.",
+        "Les deux délibérations TEN et LPO mentionnent un Atlas de la biodiversité intercommunal, présenté comme le projet qui doit affiner la stratégie locale. Son lancement dépend de financements qui doivent être confirmés fin 2026."
+      ],
+      "qui_decide": [
+        {
+          "nom": "Conseil municipal de Bruz",
+          "role": "A voté à l'unanimité, le 16/11/2026, la convention LPO 2027-2029, le refuge du bois de Carcé et le renouvellement du label TEN 2027-2030",
+          "niveau": "commune"
+        },
+        {
+          "nom": "Patrick Roullé, conseiller municipal délégué à la Transition écologique et aux Mobilités",
+          "role": "Délégation politique de la transition écologique dans la majorité",
+          "niveau": "commune"
+        },
+        {
+          "nom": "Catherine Henninot, conseillère municipale déléguée à l'Environnement et aux Mobilités douces",
+          "role": "Délégation environnement dans la majorité",
+          "niveau": "commune"
+        },
+        {
+          "nom": "Office français de la biodiversité (OFB) et partenaires régionaux",
+          "role": "Portent le label « Territoires engagés pour la nature » : ils examinent la candidature de renouvellement et accompagnent la mise en œuvre",
+          "niveau": "etat"
+        },
+        {
+          "nom": "LPO Bretagne",
+          "role": "Association partenaire : diagnostics écologiques, animations, refuges, formation des services ; reçoit la subvention de la convention 2027-2029",
+          "niveau": "commune"
+        },
+        {
+          "nom": "Rennes Métropole",
+          "role": "Compétente sur la voirie : elle réalise l'aménagement de l'allée Geneviève-Prigent, végétalisation comprise, financé en partie par un fonds de concours de la commune",
+          "niveau": "metropole"
+        }
+      ],
+      "decisions": [
+        {
+          "date": "2026-10-12",
+          "description": "Fonds de concours de 120 000 € voté à l'unanimité pour Rennes Métropole, qui aménage la promenade Geneviève-Prigent (dont la végétalisation de l'allée) et l'avenue du Général-de-Gaulle ; versement en 2027.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1212659/686aaf84d57924b72fc4e4c36b525dba2f5d506c9aa41f51d0eb2eceac27c203.pdf"
+        },
+        {
+          "date": "2026-11-16",
+          "description": "Convention pluriannuelle d'objectifs avec la LPO Bretagne pour 2027-2029 : 8 625 € sur trois ans, dont 2 025 € versés en 2027. Votée à l'unanimité.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1231968/9f252d2206df4ad1e1187d487400ad3e72489f95b38fe0f126e630a8cf257a1b.pdf"
+        },
+        {
+          "date": "2026-11-16",
+          "description": "Le bois de Carcé devient Refuge LPO pour 5 ans (charte de 15 mesures) : 9 750 € au total, dont 3 900 € en 2027 pour le diagnostic initial. Votée à l'unanimité.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1231981/0ab0f95a65ebe6efb63841169324165770e964965e107d674584d9bec35de7cc.pdf"
+        },
+        {
+          "date": "2026-11-16",
+          "description": "Renouvellement de la candidature au label « Territoires engagés pour la nature » pour 2027-2030, avec quatre actions : inventaire des espèces sur les bâtiments communaux, création de mares, concours « Jardin nature », gestion durable des haies et boisements. Votée à l'unanimité.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1231985/f2930327da2b210d9678231a4e5a3c4fdc7ceb4a4e35a9bb974211e69fad3e76.pdf"
+        }
+      ],
+      "ce_quon_suit": [
+        "L'obtention effective du label TEN 2027-2030 : le conseil municipal a autorisé la candidature, mais le label n'est pas encore attribué",
+        "La mise en œuvre des quatre actions du label : combien de mares, où, et quel linéaire de haies plantées ou gérées ? Sans ces chiffres, impossible de dire si la promesse EC3 (continuités écologiques) avance",
+        "Le financement de l'Atlas de la biodiversité intercommunal, attendu fin 2026, puis son calendrier et les communes partenaires",
+        "La fin du chantier de la place du Docteur-Joly (plantations annoncées à partir de décembre 2026), puis un éventuel programme pluriannuel de végétalisation au budget 2027 : une place ne fait pas un programme (EC1)",
+        "Le diagnostic écologique du bois de Carcé en 2027 et ses suites : il dira ce que la commune protège concrètement",
+        "Ce que la nouvelle majorité ajoute en propre au-delà de la reconduction : à ce jour, les actes votés prolongent tous des démarches engagées avant 2026"
+      ],
+      "sources": [
+        {
+          "label": "Programme municipal 2026 — « Un nouvel élan pour Bruz », section « Réussir la Transition écologique avec pragmatisme » (p. 7)",
+          "url": "https://www.unnouvelelanpourbruz.com/_files/ugd/71facb_17a88aa6318c4051bb64c01574a6357a.pdf"
+        },
+        {
+          "label": "Délibération 26-11-13 du 16/11/2026 — Convention pluriannuelle de partenariat avec la LPO Bretagne (Mégalis)",
+          "url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1231968/9f252d2206df4ad1e1187d487400ad3e72489f95b38fe0f126e630a8cf257a1b.pdf"
+        },
+        {
+          "label": "Délibération 26-11-14 du 16/11/2026 — Création d'un refuge LPO au bois de Carcé (Mégalis)",
+          "url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1231981/0ab0f95a65ebe6efb63841169324165770e964965e107d674584d9bec35de7cc.pdf"
+        },
+        {
+          "label": "Délibération 26-11-15 du 16/11/2026 — Renouvellement du dispositif « Territoire engagé pour la nature » (Mégalis)",
+          "url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1231985/f2930327da2b210d9678231a4e5a3c4fdc7ceb4a4e35a9bb974211e69fad3e76.pdf"
+        },
+        {
+          "label": "Vidéo — Conseil municipal du 16 novembre 2026",
+          "url": "https://youtu.be/7SFsG82hGis"
+        },
+        {
+          "label": "Mairie de Bruz — Travaux de végétalisation au centre-ville",
+          "url": "https://www.ville-bruz.fr/actualites/travaux-de-vegetalisation-au-centre-ville-de-bruz/"
+        }
+      ],
+      "actus_recentes": [
+        {
+          "date": "2026-11-16",
+          "titre": "Transition ecologique — Renouvellement du dispositif « territoire engagé pour la nature (ten) »",
+          "detail": "Le conseil municipal du 16/11 décide, à l'unanimité, de renouveler l'engagement de la Ville dans le label « Territoire Engagé pour la Nature » pour 2027-2030, après une première période 2023-2026.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1231985/f2930327da2b210d9678231a4e5a3c4fdc7ceb4a4e35a9bb974211e69fad3e76.pdf",
+          "source_label": "Mégalis — Délibération"
+        },
+        {
+          "date": "2026-11-16",
+          "titre": "Transition ecologique — Creation refuge lpo au bois de carce",
+          "detail": "Le conseil municipal de Bruz du 16/11/2026 autorise, à l'unanimité, le maire à engager la Ville dans le dispositif Refuge LPO pour le bois de Carcé, pour 5 ans (charte de 15 mesures, coût total 9 750 €, dont 3 900 € en 2027 pour le diagnostic initial du site). Carcé devient le quatrième Refuge LPO de la commune.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1231981/0ab0f95a65ebe6efb63841169324165770e964965e107d674584d9bec35de7cc.pdf",
+          "source_label": "Mégalis — Délibération"
+        },
+        {
+          "date": "2026-11-16",
+          "titre": "Transition ecologique — Convention pluriannuelle de partenariat avec la lpo Bretagne",
+          "detail": "Le conseil municipal du 16/11 autorise une convention d'objectifs avec la LPO Bretagne et le versement d'une subvention de 8 625 € sur trois ans (dont 2 025 € pour 2027).",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1231968/9f252d2206df4ad1e1187d487400ad3e72489f95b38fe0f126e630a8cf257a1b.pdf",
+          "source_label": "Mégalis — Délibération"
+        },
+        {
+          "date": "2026-10-07",
+          "titre": "Végétalisation de la place du Docteur-Joly et de l'allée Geneviève-Prigent",
+          "detail": "Travaux en cours depuis octobre pour créer un îlot de fraîcheur en centre-ville : massifs et plantation d'arbres place du Docteur-Joly. Première phase (tranchée, préparation des sols) en octobre, plantations à partir de décembre 2026, calendrier sous réserve de la météo. Les marchés du mardi et du vendredi sont maintenus pendant le chantier.",
+          "source_url": "https://www.ville-bruz.fr/actualites/travaux-de-vegetalisation-au-centre-ville-de-bruz/",
+          "source_label": "Mairie de Bruz — Actualités"
+        }
+      ],
+      "promesses_liees": [
+        47,
+        49
+      ],
+      "image": null,
+      "mots_cles_ia": [
+        "biodiversité",
+        "végétalisation",
+        "LPO",
+        "refuge LPO",
+        "bois de Carcé",
+        "Territoire engagé pour la nature",
+        "TEN",
+        "mares",
+        "haies",
+        "continuités écologiques",
+        "trame verte",
+        "îlot de fraîcheur",
+        "place du Docteur-Joly",
+        "Atlas de la biodiversité",
+        "nichoirs"
       ]
     }
   ]

@@ -225,3 +225,27 @@ Bleue), sans tomber dans l'imagerie « fête des seniors ».*
 > du prompt. Format 1456 × 720. Après génération :
 > `python3 scripts/integre_illustration.py` puis repasser `image` de `null` à
 > `/bruz-en-action/illus-d25-bien-vivre.webp` dans `data/dossiers.json`.
+
+---
+
+### D26 — Biodiversité et végétalisation
+`public/illus-d26-biodiversite.webp` *(ajouté le 2026-11-30 — dossier ouvert sans illustration)*
+
+```
+A wide horizontal scene at the edge of a small French town: on the left, a
+mature oak and chestnut woodland with a wooden birdhouse fixed on a trunk and
+a small bird perched on it; in the middle, a shallow pond fringed with reeds,
+linked to the woods by a hedgerow running across a meadow; on the right, in
+the background, the low roofs of the town centre and a small square where
+young trees have just been planted in round flowerbeds. A single walker with
+a child crosses the meadow on a path. Calm, ordinary, seasonal atmosphere —
+no wildlife spectacle, no crowd, no slogan.
+```
+*Intention : relier les trois délibérations du 16/11 (refuge LPO et nichoirs,
+mares et haies du label TEN) à la végétalisation du centre-ville (EC1), en
+une continuité écologique lisible de gauche à droite.*
+
+> Coller le **bloc de style** ci-dessus (section « Style de référence ») à la fin
+> du prompt. Format 1456 × 720. Après génération :
+> `python3 scripts/integre_illustration.py` puis repasser `image` de `null` à
+> `/bruz-en-action/illus-d26-biodiversite.webp` dans `data/dossiers.json`.
