@@ -52,12 +52,32 @@ SLEEP_GAP_S      = 120  # écart horloge murale / monotone => le Mac a dormi
 
 
 def _network_ok() -> bool:
+    """DNS des hôtes clés + une vraie connexion TCP.
+
+    La résolution seule ne suffit pas : le 28/11, en réveil partiel (DarkWake),
+    getaddrinfo répondait (cache) mais toute connexion échouait en
+    « [Errno 49] Can't assign requested address » — « Réseau revenu » mentait.
+    """
     try:
         for h in NETWORK_HOSTS:
             socket.getaddrinfo(h, 443)
+        socket.create_connection((NETWORK_HOSTS[0], 443), timeout=10).close()
         return True
     except OSError:
         return False
+
+
+# Une panne causée par le réseau local ou la veille du Mac n'est pas une panne
+# de l'agent : elle se rattrape seule au run suivant (Mégalis relit 15 j, la
+# Sélection garde sa queue). On la classe en ⚠️, cause nommée, pas en ❌.
+NETWORK_ERR_MARKERS = ("Errno 49", "Errno 8", "Errno 50", "Errno 51", "NameResolution",
+                       "Network is unreachable", "Failed to resolve")
+CAUSE_RESEAU = "réseau local indisponible (Mac en veille ?) — rattrapé au prochain run"
+
+
+def _cause_reseau(message: str, mac_a_dormi: bool) -> bool:
+    """Vrai si l'échec s'explique par la veille du Mac ou l'absence de réseau local."""
+    return mac_a_dormi or any(m in message for m in NETWORK_ERR_MARKERS) or not _network_ok()
 
 
 def wait_for_network(max_wait: int = NETWORK_WAIT_S) -> bool:
@@ -85,10 +105,11 @@ def _write_run_status(start: datetime, agent_steps: dict, any_updated: bool) -> 
     """Écrit ~/.shared-context/agent_runs/bruz_veille.json après chaque run."""
     RUN_DIR.mkdir(parents=True, exist_ok=True)
     has_error = any("❌" in str(v) for v in agent_steps.values())
+    has_warn  = any("⚠️" in str(v) for v in agent_steps.values())
     data = {
         "agent":      "bruz_veille",
         "run_at":     start.strftime("%Y-%m-%d %H:%M"),
-        "status":     "error" if has_error else "ok",
+        "status":     "error" if has_error else ("partial" if has_warn else "ok"),
         "duration_s": (datetime.now() - start).seconds,
         "updated":    any_updated,
         "steps":      agent_steps,
@@ -127,14 +148,16 @@ def main() -> None:
     agent_steps: dict = {}
 
     if not wait_for_network():
-        log(f"Réseau absent après {NETWORK_WAIT_S}s — run abandonné, rien collecté.", "ERR")
-        _write_run_status(start, {"réseau": "❌ DNS indisponible — run non exécuté"}, False)
+        log(f"Réseau absent après {NETWORK_WAIT_S}s — run abandonné, rien collecté "
+            "(Mac en veille ?). Rattrapage au prochain run.", "WARN")
+        _write_run_status(start, {"réseau": f"⚠️ run non exécuté — {CAUSE_RESEAU}"}, False)
         sys.exit(75)
 
     for name, module_path in AGENTS:
         log(f"\n── Agent {name} ──────────────────────────")
         reset_errors()
         wall0, mono0 = time.time(), time.monotonic()
+        echec = None
         signal.signal(signal.SIGALRM, _raise_timeout)
         _timeout_courant = AGENT_TIMEOUT_OVERRIDES.get(name, AGENT_TIMEOUT_S)
         signal.alarm(_timeout_courant)
@@ -149,8 +172,7 @@ def main() -> None:
             errs = errors_logged()
             if errs:
                 # L'agent a échoué sans lever : ne surtout pas le compter en succès.
-                agent_steps[name] = f"❌ {errs[0]}"
-                log(f"Agent {name} : EN ERREUR — {errs[0]}", "ERR")
+                echec = errs[0]
             elif updated:
                 any_updated = True
                 agent_steps[name] = "✅ mis à jour"
@@ -159,11 +181,9 @@ def main() -> None:
                 agent_steps[name] = "✅ rien de nouveau"
                 log(f"Agent {name} : rien de nouveau.")
         except AgentTimeout as e:
-            agent_steps[name] = f"❌ {e}"
-            log(f"Agent {name} : TIMEOUT — {e}", "ERR")
+            echec = f"timeout — {e}"
         except Exception as e:
-            agent_steps[name] = f"❌ {e}"
-            log(f"Agent {name} a planté : {e}", "ERR")
+            echec = str(e)
             import traceback
             traceback.print_exc()
         finally:
@@ -172,18 +192,31 @@ def main() -> None:
         # murale a avancé bien plus que la monotone, le Mac a dormi — le résultat
         # de cet agent est suspect, et on revérifie le réseau avant le suivant.
         gap = (time.time() - wall0) - (time.monotonic() - mono0)
-        if gap > SLEEP_GAP_S:
+        mac_a_dormi = gap > SLEEP_GAP_S
+        if echec:
+            if _cause_reseau(echec, mac_a_dormi):
+                agent_steps[name] = f"⚠️ {CAUSE_RESEAU} ({echec})"
+                log(f"Agent {name} : non abouti, cause réseau/veille — {echec}. "
+                    "Rien à faire : rattrapé au prochain run.", "WARN")
+            else:
+                agent_steps[name] = f"❌ {echec}"
+                log(f"Agent {name} : EN ERREUR — {echec}", "ERR")
+        if mac_a_dormi:
             log(f"Agent {name} : veille système détectée (~{int(gap)}s) — résultat à vérifier.", "WARN")
             if not wait_for_network():
-                log("Réseau absent après réveil — run interrompu.", "ERR")
-                agent_steps["réseau"] = "❌ DNS indisponible après veille — run interrompu"
+                log("Réseau absent après réveil — run interrompu. Rattrapage au prochain run.", "WARN")
+                agent_steps["réseau"] = f"⚠️ run interrompu — {CAUSE_RESEAU}"
                 break
         time.sleep(1)  # politesse entre agents
 
     log("\n── Bilan ──────────────────────────────────")
     en_erreur = [n for n, s in agent_steps.items() if s.startswith("❌")]
+    en_alerte = [n for n, s in agent_steps.items() if s.startswith("⚠️")]
     if en_erreur:
         log(f"{len(en_erreur)} agent(s) en erreur : {', '.join(en_erreur)}", "ERR")
+    if en_alerte:
+        log(f"{len(en_alerte)} agent(s) non abouti(s) pour cause réseau/veille du Mac : "
+            f"{', '.join(en_alerte)} — rien à faire, rattrapage au prochain run.", "WARN")
 
     if any_updated:
         log("Données collectées.", "OK")
