@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-12-01",
     "source": "Ville de Bruz, Grand Logis, Handisport, Les Trans"
   },
   "evenements": [
@@ -105,106 +105,6 @@
       "date_fin": "2026-12-19"
     },
     {
-      "id": "agenda-a7c73dcd",
-      "titre": "Halloween à la Conterie : concours de dessins jusqu’au 30 octobre",
-      "date": "2026-10-19",
-      "categorie": "Enfance - jeunesse",
-      "lien": "https://www.ville-bruz.fr/agenda/halloween-a-la-conterie-concours-de-dessins-du-26-au-31-octobre/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie",
-      "date_fin": "2026-10-30"
-    },
-    {
-      "id": "agenda-32d840dc",
-      "titre": "La nuit des dragons – Complet",
-      "date": "2026-10-28",
-      "categorie": "Rencontre",
-      "lien": "https://www.ville-bruz.fr/agenda/la-nuit-des-dragons/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-5bfb8a00",
-      "titre": "Atelier pop-up « dia de los muertos »",
-      "date": "2026-10-28",
-      "categorie": "Médiathèque",
-      "lien": "https://www.ville-bruz.fr/agenda/atelier-pop-up-dia-de-los-muertos/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-58e7dd74",
-      "titre": "Yoga enfant",
-      "date": "2026-10-28",
-      "categorie": "Sport",
-      "lien": "https://www.ville-bruz.fr/agenda/yoga-enfant/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-376ef6f8",
-      "titre": "Crok’histoires",
-      "date": "2026-10-28",
-      "categorie": "Médiathèque",
-      "lien": "https://www.ville-bruz.fr/agenda/crokhistoires-2/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-e4d8fc21",
-      "titre": "Atelier « contakids » parents-enfants",
-      "date": "2026-10-28",
-      "categorie": "Atelier",
-      "lien": "https://www.ville-bruz.fr/agenda/atelier-contakids-parents-enfants-2/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-259c66bf",
-      "titre": "Atelier vélo-smoothie",
-      "date": "2026-10-28",
-      "categorie": "Atelier",
-      "lien": "https://www.ville-bruz.fr/agenda/atelier-velo-smoothie/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-0be716e6",
-      "titre": "Sortie famille à la Ferme du Monde",
-      "date": "2026-10-28",
-      "categorie": "L'Escale",
-      "lien": "https://www.ville-bruz.fr/agenda/journee-a-la-ferme/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-59440d90",
-      "titre": "Apéro et portrait cubiste",
-      "date": "2026-10-29",
-      "categorie": "Association",
-      "lien": "https://www.ville-bruz.fr/agenda/apero-et-portrait-cubiste/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-ded4907b",
-      "titre": "Distribution gratuite de composteurs",
-      "date": "2026-10-30",
-      "categorie": "Mairie",
-      "lien": "https://www.ville-bruz.fr/agenda/distribution-gratuite-de-composteurs-2/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-0df6e016",
-      "titre": "Escape game « Amélia’s secret»",
-      "date": "2026-10-30",
-      "categorie": "Jeux",
-      "lien": "https://www.ville-bruz.fr/agenda/escape-game-amelias-secret-2/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
       "id": "agenda-f10f88d4",
       "titre": "Exposition photo « F164 »",
       "date": "2026-10-30",
@@ -215,33 +115,6 @@
       "date_fin": "2026-11-27"
     },
     {
-      "id": "agenda-f9e8a0e4",
-      "titre": "Atelier d’arts plastiques : apprendre à utiliser la tempera",
-      "date": "2026-10-30",
-      "categorie": "Association",
-      "lien": "https://www.ville-bruz.fr/agenda/atelier-darts-plastiques-apprendre-a-utiliser-la-tempera/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-f7163a30",
-      "titre": "Game over ? Pas encore !",
-      "date": "2026-10-31",
-      "categorie": "Jeux",
-      "lien": "https://www.ville-bruz.fr/agenda/game-over-pas-encore/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-c50aba1a",
-      "titre": "Fest-Noz",
-      "date": "2026-10-31",
-      "categorie": "Danse",
-      "lien": "https://www.ville-bruz.fr/agenda/fest-noz-3/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
       "id": "agenda-b1060e21",
       "titre": "Semaine Haïtienne : vente du Gâteau Patate",
       "date": "2026-10-31",
@@ -250,15 +123,6 @@
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie",
       "date_fin": "2026-11-07"
-    },
-    {
-      "id": "agenda-d953dffe",
-      "titre": "Soirée karaoké déguisée pour Halloween",
-      "date": "2026-10-31",
-      "categorie": "Atelier",
-      "lien": "https://www.ville-bruz.fr/agenda/soiree-karaoke-deguise-pour-halloween/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
     },
     {
       "id": "agenda-6f6873e7",
@@ -668,15 +532,6 @@
       "source": "agenda_mairie"
     },
     {
-      "id": "agenda-a86ab142",
-      "titre": "Randonnée pédestre",
-      "date": "2026-11-19",
-      "categorie": "Sport",
-      "lien": "https://www.ville-bruz.fr/agenda/randonnee-pedestre-3/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
       "id": "agenda-3aa4052d",
       "titre": "Le super pouvoir des histoires",
       "date": "2026-11-20",
@@ -700,33 +555,6 @@
       "date": "2026-11-21",
       "categorie": "Concert",
       "lien": "https://www.ville-bruz.fr/agenda/concert-fille-de-roche/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-ed83f821",
-      "titre": "Ludo matin : potions magiques",
-      "date": "2026-11-21",
-      "categorie": "Jeux",
-      "lien": "https://www.ville-bruz.fr/agenda/ludotheque-4/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-4d57189c",
-      "titre": "Balade à Bruz",
-      "date": "2026-11-21",
-      "categorie": "L'Escale",
-      "lien": "https://www.ville-bruz.fr/agenda/balade-a-bruz/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-fbecfb67",
-      "titre": "Randonnée pédestre",
-      "date": "2026-11-22",
-      "categorie": "Sport",
-      "lien": "https://www.ville-bruz.fr/agenda/randonnee-pedestre/",
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie"
     },
@@ -1050,7 +878,7 @@
     },
     {
       "id": "agenda-9b42ef89",
-      "titre": "Vue",
+      "titre": "Vue – Complet",
       "date": "2026-12-04",
       "categorie": "Théâtre",
       "lien": "https://www.ville-bruz.fr/agenda/vue/",
@@ -1104,6 +932,24 @@
       "source": "agenda_mairie"
     },
     {
+      "id": "agenda-ed83f821",
+      "titre": "Ludo matin : pyjama",
+      "date": "2026-12-05",
+      "categorie": "Jeux",
+      "lien": "https://www.ville-bruz.fr/agenda/ludotheque-4/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-4d57189c",
+      "titre": "Balade à Bruz",
+      "date": "2026-12-05",
+      "categorie": "L'Escale",
+      "lien": "https://www.ville-bruz.fr/agenda/balade-a-bruz/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
       "id": "agenda-344b9a14",
       "titre": "Lutins-Lutins",
       "date": "2026-12-05",
@@ -1139,6 +985,15 @@
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie",
       "date_fin": "2026-12-06"
+    },
+    {
+      "id": "agenda-fbecfb67",
+      "titre": "Randonnée pédestre",
+      "date": "2026-12-06",
+      "categorie": "Sport",
+      "lien": "https://www.ville-bruz.fr/agenda/randonnee-pedestre/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
     },
     {
       "id": "agenda-adf23f8d",
@@ -1317,6 +1172,15 @@
       "date": "2026-12-15",
       "categorie": "Concert",
       "lien": "https://www.ville-bruz.fr/agenda/ledeunff/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-a86ab142",
+      "titre": "Randonnée pédestre",
+      "date": "2026-12-16",
+      "categorie": "Sport",
+      "lien": "https://www.ville-bruz.fr/agenda/randonnee-pedestre-3/",
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie"
     },

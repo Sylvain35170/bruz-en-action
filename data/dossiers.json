@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-01",
     "version": "3.0"
   },
   "dossiers": [
@@ -1190,7 +1190,7 @@
       "categorie": "Urbanisme",
       "statut": "en_cours",
       "featured": true,
-      "last_activity": "2026-11-23",
+      "last_activity": "2026-11-30",
       "date_ouverture": "2026-06-16",
       "chapeau": "Carte interactive de Bruz, recensement des chantiers en cours (qui creuse où, jusqu'à quand) et veille sur les projets d'urbanisme qui ne rentrent pas déjà dans un dossier dédié (hors ZAC Multisites, voir D02, hors Trambus T4, voir D01) : évolutions de quartier, permis groupés, équipements publics annoncés, travaux de voirie.",
       "ce_quon_sait": [
@@ -1255,6 +1255,11 @@
           "date": "2026-08-24",
           "description": "Démarrage de la phase voirie du boulevard Pasteur (rond-point de Laillé → rue Duguesclin, par tronçons jusqu'à avril 2027) — les réseaux sont désormais terminés sur l'ensemble du linéaire",
           "source_url": "https://www.ville-bruz.fr/actualites/travaux-damenagement-du-boulevard-louis-pasteur/"
+        },
+        {
+          "date": "2026-10-22",
+          "description": "Place Robert-Barré (ex-Vert-Buisson), n°6 : avis favorable à des travaux d'aménagement avec création de volumes (SAS BDF2, AT 035 047 26 00030, déposée le 20/08/2026)",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Hors_prefecture/2026/1239190/b77d06897822128057c9089b9c7f765ef3bbe72f867da3a92817bebb916dae80.pdf"
         }
       ],
       "ce_quon_suit": [
@@ -1263,7 +1268,11 @@
         "Un projet de 67 logements évoqué par la presse dans le quartier du Vert-Buisson — repéré par la veille automatique le 29/06/2026, mais article source inaccessible (lien Google News sans URL propre) : à confirmer avant d'écrire quoi que ce soit dessus",
         "Les chantiers liés à la ZAC Multisites : quand commencent les premiers travaux de viabilisation ?",
         "Les travaux préparatoires T4 : Rennes Métropole a-t-elle communiqué un planning ?",
-        "Le dispositif de « rencontres de quartier » ponctuelles se structurera-t-il en conseils de quartier permanents avec référents nommés ? Rien ne l'indique à ce jour"
+        "Le dispositif de « rencontres de quartier » ponctuelles se structurera-t-il en conseils de quartier permanents avec référents nommés ? Rien ne l'indique à ce jour",
+        "Place Robert-Barré (ex-Vert-Buisson), n°2 : permis de construire déposé le 10/11/2026 par ELECTRA, opérateur privé de recharge rapide, pour des ombrières (PC 035 047 26 00048) — sans doute une station de recharge. Ce projet privé ne vaut pas tenue de la promesse M4 (bornes de recharge)",
+        "Station d'épuration rue Charles-Coudé : permis de construire déposé par Rennes Métropole le 09/10/2026 (PC 035 047 26 00040), pas encore de décision au registre du 27/11. À rapprocher du transfert de la station de Ker Lann annoncé pour 2027",
+        "Promenade Geneviève-Prigent (n°2 et 4) : construction neuve d'Espacil Habitat (AT déposée le 20/10/2026, permis modificatif du même jour), dans le secteur où Rennes Métropole réalise la promenade",
+        "Espace Simone-Veil (6 bis rue des Planches, siège du CCAS) : travaux d'aménagement déposés par la Ville le 16/11/2026 (AT 035 047 26 00036), objet non détaillé"
       ],
       "sources": [
         {
@@ -1293,10 +1302,21 @@
         {
           "label": "Je participe Bruz — plateforme de participation citoyenne (projets, comité mobilités, comité piétons-vélos)",
           "url": "https://jeparticipe.ville-bruz.fr/"
+        },
+        {
+          "label": "Ville de Bruz — Registre des autorisations du droit des sols 2026 (Mégalis, publié le 27/11/2026)",
+          "url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Hors_prefecture/2026/1239190/b77d06897822128057c9089b9c7f765ef3bbe72f867da3a92817bebb916dae80.pdf"
         }
       ],
       "lien_externe": "/bruz-en-action/carte",
       "actus_recentes": [
+        {
+          "date": "2026-11-30",
+          "titre": "Travaux de voirie rue des Planches et rue Yves-Mayeuc jusqu'en février",
+          "detail": "Rennes Métropole réalise un aménagement de voirie rue des Planches et rue Yves-Mayeuc à Bruz dès décembre jusqu'en février. Cette intervention provoquera des perturbations de circulation dans ce secteur du centre-ville.",
+          "source_url": "https://www.ouest-france.fr/bretagne/bruz-35170/bruz-un-nouveau-secteur-en-travaux-jusquen-fevrier-50576d51-3683-4475-9f09-c009114ad27e",
+          "source_label": "Ouest-France"
+        },
         {
           "date": "2026-11-23",
           "titre": "Bruz. Ouverture d'un tronçon du boulevard Pasteur",
@@ -1431,13 +1451,6 @@
           "source_url": "https://www.ville-bruz.fr/actualites/travaux-du-pont-de-la-gare-du-18-mai-au-3-juillet-2026/",
           "source_label": "Mairie de Bruz — Actualités",
           "source_url_expiree": true
-        },
-        {
-          "date": "2026-06-18",
-          "titre": "Travaux de réseaux et de voirie avenue du Général de Gaulle",
-          "detail": "",
-          "source_url": "https://www.ville-bruz.fr/actualites/travaux-de-reseaux-et-de-voirie-avenue-du-general-de-gaulle/",
-          "source_label": "Mairie de Bruz — Actualités"
         }
       ],
       "promesses_liees": [],
@@ -1898,7 +1911,7 @@
       "categorie": "Éducation",
       "statut": "en_cours",
       "featured": true,
-      "last_activity": "2026-10-12",
+      "last_activity": "2026-11-27",
       "date_ouverture": "2026-06-18",
       "chapeau": "La ZAC Multisites prévoit 1 700 nouveaux logements. Si chaque logement accueille en moyenne 0,5 enfant scolarisable, c'est 850 élèves supplémentaires à absorber. Les écoles actuelles ont-elles la capacité ? Ce dossier suit toute l'offre scolaire du mandat — primaire, collège, lycée, public et privé — et qui décide de quoi entre la commune, l'État, le Département et la Région.",
       "ce_quon_sait": [
@@ -1953,6 +1966,11 @@
           "date": "2026-07-03",
           "description": "Délib. 26-07-29 — Mesures de carte scolaire rentrée 2026-2027 : retrait d'un poste à Vert Buisson et d'un poste à Champ l'Évêque (décision Inspection Académique 35, sans impact annoncé sur la capacité d'accueil)",
           "source_url": "https://data.megalis.bretagne.bzh/?siren=213500473"
+        },
+        {
+          "date": "2026-10-21",
+          "description": "Permis de construire accordé à l'OGEC Saint-Théodore-Guérin (8 rue Pierre-de-Coubertin) : construction d'un bâtiment A, réhabilitation du bâtiment F et réaménagement des espaces extérieurs — 3 530 m² de surface de plancher créés pour 4 124 m² existants (PC 035 047 26 00015, déposé le 17/04/2026). L'OGEC a obtenu une garantie d'emprunt de la commune le 18/05/2026",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Hors_prefecture/2026/1239190/b77d06897822128057c9089b9c7f765ef3bbe72f867da3a92817bebb916dae80.pdf"
         }
       ],
       "ce_quon_suit": [
@@ -1993,6 +2011,10 @@
         {
           "label": "Mégalis Bretagne — Délib. 26-07-9 (marché travaux Ker Lann Sud) et 26-07-29 (carte scolaire 2026-2027), CM du 03/07/2026",
           "url": "https://data.megalis.bretagne.bzh/?siren=213500473"
+        },
+        {
+          "label": "Ville de Bruz — Registre des autorisations du droit des sols 2026 (Mégalis, publié le 27/11/2026)",
+          "url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Hors_prefecture/2026/1239190/b77d06897822128057c9089b9c7f765ef3bbe72f867da3a92817bebb916dae80.pdf"
         }
       ],
       "actus_recentes": [
@@ -2350,7 +2372,7 @@
       "categorie": "Environnement",
       "statut": "en_cours",
       "featured": true,
-      "last_activity": "2026-10-22",
+      "last_activity": "2026-12-01",
       "date_ouverture": "2026-06-21",
       "chapeau": "Avec des étés de plus en plus chauds, Bruz doit adapter ses équipements, ses espaces publics et son plan de crise. Îlots de fraîcheur, populations vulnérables, végétalisation, piscine Conterie, bâtiments communaux : ce que la commune fait — et ce qu'elle ne fait pas encore.",
       "ce_quon_sait": [
@@ -2428,6 +2450,13 @@
         }
       ],
       "actus_recentes": [
+        {
+          "date": "2026-12-01",
+          "titre": "Sécheresse : l'Ille-et-Vilaine sort du niveau crise, les restrictions d'eau demeurent",
+          "detail": "Depuis le 30 novembre, le département passe du niveau crise à l'alerte renforcée sécheresse : les pluies de novembre ont amélioré les cours d'eau et les réserves d'eau potable sans combler le déficit accumulé. Les restrictions restent en vigueur à Bruz : arrosage autorisé de 20 h à 8 h seulement…",
+          "source_url": "https://www.ville-bruz.fr/actualites/lille-et-vilaine-passe-en-crise-secheresse/",
+          "source_label": "Mairie de Bruz — Actualités"
+        },
         {
           "date": "2026-10-22",
           "titre": "Restriction d'eau : dérogation temporaire pour la Toussaint",
@@ -2589,7 +2618,7 @@
       "categorie": "Santé",
       "statut": "en_cours",
       "featured": false,
-      "last_activity": "2026-07-17",
+      "last_activity": "2026-11-27",
       "date_ouverture": "2026-06-28",
       "chapeau": "Bruz grandit vite — 20 000 habitants aujourd'hui, 1 700 logements de plus à venir. Mais l'offre médicale suit-elle ? Aucun spécialiste en ville, une maison de santé absente, et un programme municipal qui ne mentionne pas l'accès aux soins. Ce dossier suit ce que les Bruzois peuvent ou ne peuvent pas trouver chez eux.",
       "ce_quon_sait": [
@@ -2603,7 +2632,8 @@
         "Le Dr Pierre Teglia (Cabinet du Vert Buisson, installé depuis 2009) accepte de nouveaux patients en priorité pour les Bruzois sans médecin traitant",
         "Le projet de zonage médecin 2026 soumis à consultation réglementaire (version du 29 mai 2026, non arrêtée) classe Bruz en zone de vigilance (4-ZV) — la catégorie la moins prioritaire (54,8% de la population régionale), qui n'ouvre aucune aide à l'installation des médecins (source : tableau officiel ARS Bretagne, données à la commune, code INSEE 35047)",
         "Le programme de Jean-René Houssin 2026 ne comporte aucun engagement explicite sur l'offre de soins ou l'accès aux médecins",
-        "Aucun projet public de MSP n'est porté par la mairie à ce jour, mais une offre privée arrive : un programme immobilier neuf (« Maison de santé », promoteur Blot Entreprise) de 2 000 m² de bureaux médicaux à louer (surfaces de 20 à 300 m², espaces mutualisables dont salles d'attente partagées), livraison prévue en 2027. Ce n'est pas une MSP agréée ARS — juste un immeuble commercial ciblant des professionnels de santé libéraux"
+        "Aucun projet public de MSP n'est porté par la mairie à ce jour, mais une offre privée arrive : un programme immobilier neuf (« Maison de santé », promoteur Blot Entreprise) de 2 000 m² de bureaux médicaux à louer (surfaces de 20 à 300 m², espaces mutualisables dont salles d'attente partagées), livraison prévue en 2027. Ce n'est pas une MSP agréée ARS — juste un immeuble commercial ciblant des professionnels de santé libéraux",
+        "Le registre d'urbanisme de la Ville mentionne une autorisation de travaux déposée le 20/04/2026 par MSBRUZ, rue de Gavrinis, pour la « construction d'une maison de santé » (AT 035 047 26 00015). Le lien avec le programme privé « Maison de santé » du promoteur Blot Entreprise reste à établir ; rien n'indique à ce stade une maison de santé pluriprofessionnelle labellisée"
       ],
       "qui_decide": [
         {
@@ -2664,6 +2694,10 @@
         {
           "label": "ARS Bretagne — zonage médecin 2026, tableau des communes (projet soumis à consultation, 29/05/2026, non arrêté)",
           "url": "https://www.bretagne.ars.sante.fr/media/161304/download?inline"
+        },
+        {
+          "label": "Ville de Bruz — Registre des autorisations du droit des sols 2026 (Mégalis, publié le 27/11/2026)",
+          "url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Hors_prefecture/2026/1239190/b77d06897822128057c9089b9c7f765ef3bbe72f867da3a92817bebb916dae80.pdf"
         }
       ],
       "actus_recentes": [
@@ -3280,7 +3314,7 @@
       "categorie": "Équipements",
       "statut": "en_cours",
       "featured": true,
-      "last_activity": "2026-09-21",
+      "last_activity": "2026-11-27",
       "date_ouverture": "2026-07-17",
       "chapeau": "Au-delà du city stade de Siméon Beliard (D12) et de la piscine intercommunale de la Conterie (D06), Bruz compte une vingtaine d'équipements sportifs municipaux — gymnases, salles spécialisées, terrains extérieurs. Ce dossier recense l'existant et suit les projets d'évolution.",
       "ce_quon_sait": [
@@ -3312,12 +3346,17 @@
       "ce_quon_suit": [
         "Tout projet de nouvel équipement sportif communal ou d'extension d'un équipement existant",
         "L'état d'entretien et de vétusté du parc d'équipements — un audit ou plan pluriannuel a-t-il été présenté au conseil municipal ?",
-        "La reconstruction du city stade de Siméon Beliard (voir D12) reste le seul chantier sportif engagé identifié à ce jour"
+        "La reconstruction du city stade de Siméon Beliard (voir D12) reste le seul chantier sportif engagé identifié à ce jour",
+        "Permis de démolir déposé par la commune le 16/11/2026 pour une « démolition totale » rue du Huit-Mai-1944, la rue qui regroupe halle de tennis, piste d'athlétisme et terrains de football (PD 035 047 26 00014, registre ADS). Le bâtiment visé n'est pas nommé : quel équipement disparaît, et qu'est-ce qui le remplace ?"
       ],
       "sources": [
         {
           "label": "Ville de Bruz — Les équipements sportifs",
           "url": "https://www.ville-bruz.fr/culture-loisirs/vie-associative-2/equipements-sportifs/"
+        },
+        {
+          "label": "Ville de Bruz — Registre des autorisations du droit des sols 2026 (Mégalis, publié le 27/11/2026)",
+          "url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Hors_prefecture/2026/1239190/b77d06897822128057c9089b9c7f765ef3bbe72f867da3a92817bebb916dae80.pdf"
         }
       ],
       "actus_recentes": [
