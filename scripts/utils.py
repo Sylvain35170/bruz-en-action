@@ -173,6 +173,25 @@ def known_urls() -> set[str]:
     )
 
 
+def urls_en_revue() -> set[str]:
+    """URLs dont un item attend encore une décision : en queue, ou `pending` au registre.
+
+    Une mise à jour en place (`maj`) n'a de sens que si l'original a déjà été
+    tranché. Tant qu'il attend la revue, créer un second item « (mise à jour) »
+    pour la même URL ne fait que doubler la revue : le 01/12/2026, deux articles
+    OF (`of-9bb8205a`/`of-982ff463`, `of-b1eb1def`/`of-6ca7b1f3`) sont arrivés
+    deux fois, l'original et sa mise à jour du lendemain. Le relecteur ouvre
+    l'URL vivante : il voit de toute façon la dernière version.
+    """
+    queue = load_json(QUEUE_FILE)
+    registry = load_registry()
+    return (
+        {i.get("source_url", "") for i in queue.get("items", [])} |
+        {i.get("source_url", "") for i in registry.get("items", [])
+         if i.get("statut") == "pending"}
+    ) - {""}
+
+
 def known_ids() -> set[str]:
     """IDs déjà connus : actus publiées + queue + registre proposals.
 

@@ -23,7 +23,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent.parent))
 sys.path.insert(0, str(Path(__file__).parent))
-from utils import log, stable_id, today, known_urls, append_to_queue, check_content_changed
+from utils import log, stable_id, today, known_urls, urls_en_revue, append_to_queue, check_content_changed
 from agent_coup_de_pouce import depuis_presse, deposer_candidats
 
 AGENT_NAME = "ouestfrance"
@@ -180,6 +180,7 @@ def run(inject: list[dict] | None = None) -> bool:
         deposer_candidats(candidats_cdp)
 
     existing = known_urls()
+    en_revue = urls_en_revue()
     nouvelles = []
     for a in articles:
         teaser_text = a.get("resume") or a["titre"]
@@ -199,6 +200,9 @@ def run(inject: list[dict] | None = None) -> bool:
         if a["url"] not in existing:
             nouvelles.append(item)
             log(f"  🆕 {item['titre'][:70]}", "NEW")
+        elif changed and a["url"] in en_revue:
+            # Original encore en attente de revue : pas de second item (doublons OF du 01/12).
+            log(f"  ↷ modifié, original encore en revue — pas de doublon : {a['titre'][:60]}", "INFO")
         elif changed:
             item["id"] = stable_id("of", a["url"] + "#" + today())
             item["titre"] = f"{item['titre']} (mise à jour)"

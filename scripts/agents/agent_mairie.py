@@ -13,7 +13,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent.parent))
 from utils import (
     DATA_DIR, fetch, load_json, log, save_json, stable_id, today, dedup,
-    known_urls, append_to_queue, check_content_changed,
+    known_urls, urls_en_revue, append_to_queue, check_content_changed,
 )
 
 try:
@@ -86,6 +86,7 @@ def scrape_source(source: dict) -> list[dict]:
 
 def run() -> bool:
     existing = known_urls()
+    en_revue = urls_en_revue()
     nouvelles = []
 
     for source in SOURCES:
@@ -98,6 +99,9 @@ def run() -> bool:
                 nouvelles.append(item)
                 existing.add(item["source_url"])
                 log(f"  🆕 {item['titre'][:70]}", "NEW")
+            elif changed and item["source_url"] in en_revue:
+                # Original encore en attente de revue : pas de second item (doublons OF du 01/12).
+                log(f"  ↷ modifié, original encore en revue — pas de doublon : {item['titre'][:60]}", "INFO")
             elif changed:
                 # URL déjà connue mais contenu modifié en place (ex. page de vigilance
                 # jaune → rouge) — requeue avec un id distinct pour ne pas entrer en
