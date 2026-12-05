@@ -1,6 +1,8 @@
 import metaData from "../data/meta.json";
 
-const EMAIL = metaData.contact.email;
+// Les signalements restent sur la boîte lue par agent_signalements, distincte
+// de l'adresse de contact publique de l'association (contact.email).
+const EMAIL = metaData.contact.email_signalements;
 
 const TYPES = [
   "Inexactitude ou imprécision",
