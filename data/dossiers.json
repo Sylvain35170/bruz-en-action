@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-05",
     "version": "3.0"
   },
   "dossiers": [
@@ -2847,7 +2847,7 @@
       "categorie": "Économie",
       "statut": "en_cours",
       "featured": true,
-      "last_activity": "2026-11-16",
+      "last_activity": "2026-12-02",
       "date_ouverture": "2026-07-04",
       "chapeau": "Bruz compte 3 zones d'activité économique, un marché centenaire et plus de 3 000 entreprises enregistrées. La nouvelle municipalité a nommé un adjoint dédié à la vie économique et promet de soutenir le commerce de proximité. Ce dossier suit ce pilier du programme — jusqu'ici sans aucune couverture sur le site.",
       "ce_quon_sait": [
@@ -2919,6 +2919,13 @@
         }
       ],
       "actus_recentes": [
+        {
+          "date": "2026-12-02",
+          "titre": "Bruz. Une nouvelle boulangerie avenue du Général-de-Gaulle",
+          "detail": "Une nouvelle boulangerie-pâtisserie M & K a ouvert le 9 novembre avenue du Général-de-Gaulle, reprenant le local fermé en août de la Farandole des pains. Les gérants Manon Marie et Killyan Gérard amènent une nouvelle offre commerciale dans le centre-ville bruzois.",
+          "source_url": "https://www.ouest-france.fr/bretagne/bruz-35170/bruz-une-nouvelle-boulangerie-avenue-du-general-de-gaulle-00d10cd9-0d4d-4610-9ae3-a18988456d69",
+          "source_label": "Ouest-France"
+        },
         {
           "date": "2026-11-16",
           "titre": "Fibre de Rennes, assurance, eau potable et parkings",
@@ -3662,6 +3669,13 @@
           "detail": "Le conseil municipal du 16/11 autorise une convention d'objectifs avec la LPO Bretagne et le versement d'une subvention de 8 625 € sur trois ans (dont 2 025 € pour 2027).",
           "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1231968/9f252d2206df4ad1e1187d487400ad3e72489f95b38fe0f126e630a8cf257a1b.pdf",
           "source_label": "Mégalis — Délibération"
+        },
+        {
+          "date": "2026-10-09",
+          "titre": "Broyage des végétaux à domicile, d'octobre à mars",
+          "detail": "La mairie met en avant le broyage des végétaux à domicile proposé par Rennes Métropole : d'octobre à mars, les branches sont broyées sur place, sans frais, sur inscription (rm.bzh/vegetaux-broyage), en regroupant au moins 3 foyers et 1 à 5 m³ de végétaux. Un service utile pour les habitants qui ne…",
+          "source_url": "https://www.ville-bruz.fr/actualites/broyage-des-vegetaux-a-domicile/",
+          "source_label": "Mairie de Bruz — Actualités"
         },
         {
           "date": "2026-10-07",

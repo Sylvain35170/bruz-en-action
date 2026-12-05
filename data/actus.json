@@ -1,9 +1,32 @@
 {
   "meta": {
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-05",
     "note": "Actus de suivi des promesses — une actu = un événement daté lié à une ou plusieurs promesses"
   },
   "actus": [
+    {
+      "id": "of-c1a6185c",
+      "titre": "Bruz. Une nouvelle boulangerie avenue du Général-de-Gaulle",
+      "date": "2026-12-02",
+      "detail": "Une nouvelle boulangerie-pâtisserie M & K a ouvert le 9 novembre avenue du Général-de-Gaulle, reprenant le local fermé en août de la Farandole des pains. Les gérants Manon Marie et Killyan Gérard amènent une nouvelle offre commerciale dans le centre-ville bruzois.",
+      "source_url": "https://www.ouest-france.fr/bretagne/bruz-35170/bruz-une-nouvelle-boulangerie-avenue-du-general-de-gaulle-00d10cd9-0d4d-4610-9ae3-a18988456d69",
+      "source_label": "Ouest-France",
+      "type": "presse",
+      "dossier": "D16"
+    },
+    {
+      "id": "mairie-90644301",
+      "titre": "Broyage des végétaux à domicile, d'octobre à mars",
+      "date": "2026-10-09",
+      "detail": "La mairie met en avant le broyage des végétaux à domicile proposé par Rennes Métropole : d'octobre à mars, les branches sont broyées sur place, sans frais, sur inscription (rm.bzh/vegetaux-broyage), en regroupant au moins 3 foyers et 1 à 5 m³ de végétaux. Un service utile pour les habitants qui ne peuvent pas apporter leurs branches en déchetterie, en lien avec la promesse EC4 sur la collecte des végétaux chez les personnes âgées.",
+      "source_url": "https://www.ville-bruz.fr/actualites/broyage-des-vegetaux-a-domicile/",
+      "source_label": "Mairie de Bruz — Actualités",
+      "type": "mairie",
+      "dossier": "D26",
+      "promesses_liees": [
+        50
+      ]
+    },
     {
       "id": "mairie-9b80bfa3",
       "titre": "Sécheresse : l'Ille-et-Vilaine sort du niveau crise, les restrictions d'eau demeurent",

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-04",
     "source": "Ville de Bruz, Grand Logis, Handisport, Les Trans"
   },
   "evenements": [
@@ -125,34 +125,6 @@
       "date_fin": "2026-11-07"
     },
     {
-      "id": "agenda-6f6873e7",
-      "titre": "Atelier d’expression écrite et orale",
-      "date": "2026-11-02",
-      "categorie": "Atelier",
-      "lien": "https://www.ville-bruz.fr/agenda/atelier-dexpression-ecrite-et-orale-3/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-4e181d47",
-      "titre": "Salons Entreprendre dans l’Ouest et Franchise Event",
-      "date": "2026-11-02",
-      "categorie": "Rencontre",
-      "lien": "https://www.ville-bruz.fr/agenda/salons-entreprendre-dans-louest-et-franchise-event/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie",
-      "date_fin": "2026-11-03"
-    },
-    {
-      "id": "agenda-cd019d34",
-      "titre": "Apéro philo : la parole des femmes dérange-t-elle l’ordre social ?",
-      "date": "2026-11-03",
-      "categorie": "Médiathèque",
-      "lien": "https://www.ville-bruz.fr/agenda/apero-philo-la-parole-des-femmes-derange-t-elle-lordre-social/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
       "id": "agenda-33113fe5",
       "titre": "Lecture musicale",
       "date": "2026-11-04",
@@ -185,15 +157,6 @@
       "date": "2026-11-05",
       "categorie": "Jeux",
       "lien": "https://www.ville-bruz.fr/agenda/atelier-jeux-et-discussions-3/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-cd0cb849",
-      "titre": "Activité physique adaptée pour sénior",
-      "date": "2026-11-05",
-      "categorie": "Sport",
-      "lien": "https://www.ville-bruz.fr/agenda/activite-physique-adaptee-pour-senior-2/",
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie"
     },
@@ -347,15 +310,6 @@
       "date": "2026-11-11",
       "categorie": "Cérémonie",
       "lien": "https://www.ville-bruz.fr/agenda/commemoration-du-11-novembre-1918/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-bd205637",
-      "titre": "Repas d’ici et d’ailleurs sur le Sénégal",
-      "date": "2026-11-13",
-      "categorie": "Atelier",
-      "lien": "https://www.ville-bruz.fr/agenda/repas-dici-et-dailleurs/",
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie"
     },
@@ -568,15 +522,6 @@
       "source": "agenda_mairie"
     },
     {
-      "id": "agenda-8c565e98",
-      "titre": "Atelier d’expression écrite et orale",
-      "date": "2026-11-23",
-      "categorie": "Atelier",
-      "lien": "https://www.ville-bruz.fr/agenda/atelier-dexpression-ecrite-et-orale-2/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
       "id": "agenda-9e87a849",
       "titre": "Exposition « D’une vie à l’autre »",
       "date": "2026-11-23",
@@ -656,15 +601,6 @@
       "date": "2026-11-25",
       "categorie": "Permanence",
       "lien": "https://www.ville-bruz.fr/agenda/permanence-numerique-avec-une-conseillere-de-rennes-metropole-2/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-d862496d",
-      "titre": "Activité physique adaptée pour sénior",
-      "date": "2026-11-26",
-      "categorie": "Sport",
-      "lien": "https://www.ville-bruz.fr/agenda/activite-physique-adaptee-pour-senior-3/",
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie"
     },
@@ -828,15 +764,6 @@
       "date": "2026-11-29",
       "categorie": "Solidarité",
       "lien": "https://www.ville-bruz.fr/agenda/marche-de-noel-demmaus/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-10d138b6",
-      "titre": "Atelier « mémoire en jeux »",
-      "date": "2026-12-01",
-      "categorie": "Jeux",
-      "lien": "https://www.ville-bruz.fr/agenda/atelier-jouons-avec-les-mots-3/",
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie"
     },
@@ -1023,6 +950,42 @@
       "source": "agenda_mairie"
     },
     {
+      "id": "agenda-8c565e98",
+      "titre": "Atelier d’expression écrite et orale",
+      "date": "2026-12-07",
+      "categorie": "Atelier",
+      "lien": "https://www.ville-bruz.fr/agenda/atelier-dexpression-ecrite-et-orale-2/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-a183f8d1",
+      "titre": "Ateliers décorations de Noël",
+      "date": "2026-12-07",
+      "categorie": "L'Escale",
+      "lien": "https://www.ville-bruz.fr/agenda/ateliers-decorations-de-noel/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-9ea35f90",
+      "titre": "Club des parents",
+      "date": "2026-12-07",
+      "categorie": "Rencontre",
+      "lien": "https://www.ville-bruz.fr/agenda/club-des-parents/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-b222dd11",
+      "titre": "Marché de Noël d’UniLaSalle",
+      "date": "2026-12-07",
+      "categorie": "Braderie",
+      "lien": "https://www.ville-bruz.fr/agenda/marche-de-noel-dunilasalle/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
       "id": "agenda-606ed540",
       "titre": "Apéro BD : des bulles à partager",
       "date": "2026-12-08",
@@ -1037,6 +1000,15 @@
       "date": "2026-12-08",
       "categorie": "Rencontre",
       "lien": "https://www.ville-bruz.fr/agenda/formation-a-la-sobriete-en-eau-chez-soi/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-b855e22a",
+      "titre": "Atelier cuisine à l’Escale",
+      "date": "2026-12-08",
+      "categorie": "Atelier",
+      "lien": "https://www.ville-bruz.fr/agenda/atelier-cuisine-a-lescale-2/",
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie"
     },
@@ -1077,6 +1049,24 @@
       "source": "agenda_mairie"
     },
     {
+      "id": "agenda-d862496d",
+      "titre": "Activité physique adaptée pour sénior",
+      "date": "2026-12-10",
+      "categorie": "Sport",
+      "lien": "https://www.ville-bruz.fr/agenda/activite-physique-adaptee-pour-senior-3/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-bd205637",
+      "titre": "Repas d’ici et d’ailleurs sur l’Argentine",
+      "date": "2026-12-11",
+      "categorie": "Atelier",
+      "lien": "https://www.ville-bruz.fr/agenda/repas-dici-et-dailleurs/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
       "id": "agenda-dde0e7a4",
       "titre": "Projection « les contes du pommier »",
       "date": "2026-12-11",
@@ -1109,6 +1099,15 @@
       "date": "2026-12-11",
       "categorie": "Concert",
       "lien": "https://www.ville-bruz.fr/agenda/concert-neebiic/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-8a4f3c27",
+      "titre": "Ateliers décorations de Noël",
+      "date": "2026-12-11",
+      "categorie": "L'Escale",
+      "lien": "https://www.ville-bruz.fr/agenda/ateliers-decorations-de-noel-2/",
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie"
     },
@@ -1149,11 +1148,38 @@
       "source": "agenda_mairie"
     },
     {
+      "id": "agenda-6499d19e",
+      "titre": "Atelier Bredele",
+      "date": "2026-12-13",
+      "categorie": "Atelier",
+      "lien": "https://www.ville-bruz.fr/agenda/atelier-bredele/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
       "id": "agenda-625d5aad",
       "titre": "Conseil Municipal",
       "date": "2026-12-14",
       "categorie": "Mairie",
       "lien": "https://www.ville-bruz.fr/agenda/conseil-municipal-dinstallation/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-b4606eda",
+      "titre": "Ateliers décorations de Noël",
+      "date": "2026-12-14",
+      "categorie": "L'Escale",
+      "lien": "https://www.ville-bruz.fr/agenda/ateliers-decorations-de-noel-3/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-10d138b6",
+      "titre": "Atelier « mémoire en jeux »",
+      "date": "2026-12-15",
+      "categorie": "Jeux",
+      "lien": "https://www.ville-bruz.fr/agenda/atelier-jouons-avec-les-mots-3/",
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie"
     },
@@ -1194,11 +1220,38 @@
       "source": "agenda_mairie"
     },
     {
+      "id": "agenda-cd0cb849",
+      "titre": "Activité physique adaptée pour sénior",
+      "date": "2026-12-17",
+      "categorie": "Sport",
+      "lien": "https://www.ville-bruz.fr/agenda/activite-physique-adaptee-pour-senior-2/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-aeab58d7",
+      "titre": "Repas de Noël",
+      "date": "2026-12-18",
+      "categorie": "Rencontre",
+      "lien": "https://www.ville-bruz.fr/agenda/repas-de-noel/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
       "id": "agenda-364494fe",
       "titre": "Histoires au creux des bras",
       "date": "2026-12-19",
       "categorie": "Médiathèque",
       "lien": "https://www.ville-bruz.fr/agenda/histoires-au-creux-des-bras-3/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-aec834f7",
+      "titre": "Bal des enfants",
+      "date": "2026-12-19",
+      "categorie": "Danse",
+      "lien": "https://www.ville-bruz.fr/agenda/bal-des-enfants/",
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie"
     },
@@ -1210,6 +1263,25 @@
       "lien": "https://www.ville-bruz.fr/agenda/contes-dhiver/",
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-fb84e350",
+      "titre": "Atelier Bredele",
+      "date": "2026-12-20",
+      "categorie": "Atelier",
+      "lien": "https://www.ville-bruz.fr/agenda/atelier-bredele-2/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-9f13ad1c",
+      "titre": "Stage de modelage enfants, adolescents",
+      "date": "2026-12-21",
+      "categorie": "Atelier",
+      "lien": "https://www.ville-bruz.fr/agenda/stage-de-modelage-enfants-adolescents-2/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie",
+      "date_fin": "2026-12-23"
     },
     {
       "id": "agenda-44f32dc7",
@@ -1386,7 +1458,7 @@
     },
     {
       "id": "agenda-1dd1fbc4",
-      "titre": "Participez au concours de dessins « Vœux 2027 »",
+      "titre": "Participez au concours de dessin « Vœux 2027 »",
       "date": "2027-12-03",
       "categorie": "Jeux",
       "lien": "https://www.ville-bruz.fr/agenda/participez-au-concours-de-dessins-voeux-2027/",
