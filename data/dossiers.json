@@ -2618,22 +2618,22 @@
       "categorie": "Santé",
       "statut": "en_cours",
       "featured": false,
-      "last_activity": "2026-11-27",
+      "last_activity": "2026-12-05",
       "date_ouverture": "2026-06-28",
-      "chapeau": "Bruz grandit vite — 20 000 habitants aujourd'hui, 1 700 logements de plus à venir. Mais l'offre médicale suit-elle ? Aucun spécialiste en ville, une maison de santé absente, et un programme municipal qui ne mentionne pas l'accès aux soins. Ce dossier suit ce que les Bruzois peuvent ou ne peuvent pas trouver chez eux.",
+      "chapeau": "Bruz grandit vite — 20 000 habitants aujourd'hui, 1 700 logements de plus à venir. Mais l'offre médicale suit-elle ? Très peu de spécialistes en ville, pas de maison de santé pluriprofessionnelle labellisée, et un programme municipal qui ne mentionne pas l'accès aux soins. Un pôle santé privé d'une quarantaine de professionnels est annoncé rue de Gavrinis pour septembre 2027. Ce dossier suit ce que les Bruzois peuvent ou ne peuvent pas trouver chez eux.",
       "ce_quon_sait": [
         "Bruz compte environ 25 médecins généralistes pour ~20 000 habitants (source : Doqi.fr / Ameli annuaire santé) — soit ~125 médecins pour 100 000 hab, sous la moyenne nationale (~148/100 000 selon Drees 2023)",
         "Principaux cabinets : Cabinet Vert Buisson (2 place du Vert Buisson, tél. 02 22 91 06 30), SCM Bruz Médical (54 av. Alphonse Legault, tél. 02 99 52 65 25), cabinets rue de Gavrinis et rue Chateaubriand",
         "Quasi-totalité des généralistes en secteur 1 (tarifs conventionnés Sécurité sociale) — une seule praticienne non conventionnée recensée",
-        "Aucun spécialiste (cardiologue, dermatologue, ophtalmologue, pédiatre) n'est installé à Bruz même — tous à Rennes (8-15 km)",
-        "Aucune maison de santé pluriprofessionnelle (MSP) officiellement identifiée sur la commune",
+        "L'offre de spécialistes à Bruz même est très limitée : cardiologie, ophtalmologie ou pédiatrie se consultent à Rennes (8-15 km). Des annuaires signalent quelques praticiens dans la ZAC de Ker Lann (dont une dermatologue) — recensement à vérifier",
+        "Aucune maison de santé pluriprofessionnelle (MSP) labellisée par l'ARS n'est identifiée sur la commune à ce jour",
         "6 pharmacies en ville, 10 cabinets infirmiers répertoriés par la mairie",
         "La page santé de la mairie invite les praticiens à s'inscrire par mail (infocom@ville-bruz.fr) — indicateur d'un annuaire géré de façon passive, potentiellement incomplet",
         "Le Dr Pierre Teglia (Cabinet du Vert Buisson, installé depuis 2009) accepte de nouveaux patients en priorité pour les Bruzois sans médecin traitant",
         "Le projet de zonage médecin 2026 soumis à consultation réglementaire (version du 29 mai 2026, non arrêtée) classe Bruz en zone de vigilance (4-ZV) — la catégorie la moins prioritaire (54,8% de la population régionale), qui n'ouvre aucune aide à l'installation des médecins (source : tableau officiel ARS Bretagne, données à la commune, code INSEE 35047)",
         "Le programme de Jean-René Houssin 2026 ne comporte aucun engagement explicite sur l'offre de soins ou l'accès aux médecins",
-        "Aucun projet public de MSP n'est porté par la mairie à ce jour, mais une offre privée arrive : un programme immobilier neuf (« Maison de santé », promoteur Blot Entreprise) de 2 000 m² de bureaux médicaux à louer (surfaces de 20 à 300 m², espaces mutualisables dont salles d'attente partagées), livraison prévue en 2027. Ce n'est pas une MSP agréée ARS — juste un immeuble commercial ciblant des professionnels de santé libéraux",
-        "Le registre d'urbanisme de la Ville mentionne une autorisation de travaux déposée le 20/04/2026 par MSBRUZ, rue de Gavrinis, pour la « construction d'une maison de santé » (AT 035 047 26 00015). Le lien avec le programme privé « Maison de santé » du promoteur Blot Entreprise reste à établir ; rien n'indique à ce stade une maison de santé pluriprofessionnelle labellisée"
+        "Un pôle santé privé est en projet rue de Gavrinis (quartier du Vert-Buisson), entre la résidence Oui Séniors et l'école Sainte-Rose-de-Lima : 1 800 à 2 000 m² sur 4 niveaux avec parking en sous-sol, porté par le promoteur rennais Primmosens à l'initiative du Dr Pierre Teglia, généraliste à Bruz. Une quarantaine de professionnels sont attendus (généralistes, spécialistes, kinés, infirmiers, orthophonistes, sages-femmes, ostéopathes, psychologues), à la location ou à l'achat ; la moitié des surfaces avait trouvé preneur en février 2026. Travaux annoncés à partir de l'été 2026, ouverture visée en septembre 2027 (sources : Ouest-France 16/02/2026, Le Moniteur)",
+        "Le programme « Maison de santé » commercialisé par Blot Entreprise et l'autorisation de travaux déposée le 20/04/2026 par MSBRUZ, rue de Gavrinis (AT 035 047 26 00015, registre d'urbanisme de la Ville) correspondent à ce même projet. Il s'agit d'une initiative privée : la commune n'apporte ni terrain ni financement, et aucune source ne fait état d'un projet de santé déposé auprès de l'ARS pour une labellisation MSP"
       ],
       "qui_decide": [
         {
@@ -2664,7 +2664,8 @@
         "La ZAC Multisites (+1 700 logements, ~3 500 à 4 000 habitants supplémentaires) intègre-t-elle un espace dédié à la santé dans les cahiers des charges des aménageurs ?",
         "La Maison France Services (promise dans le programme) intégrera-t-elle des permanences de professionnels de santé ou d'assistants médicaux ?",
         "Combien de Bruzois sont sans médecin traitant déclaré ? La CPAM publie ce chiffre par commune — à surveiller",
-        "Le remplissage effectif du programme Blot Entreprise à sa livraison (2027) — combien de professionnels de santé s'y installent, et l'offre de soins bruzoise s'améliore-t-elle mécaniquement via cette initiative privée, en l'absence de tout projet public ?"
+        "Le pôle santé de la rue de Gavrinis : le chantier a-t-il démarré comme annoncé (été 2026), l'ouverture de septembre 2027 est-elle tenue, combien de professionnels s'y installent réellement — et combien sont de nouveaux praticiens plutôt que des cabinets bruzois qui déménagent ?",
+        "Les professionnels du pôle de la rue de Gavrinis déposeront-ils un projet de santé auprès de l'ARS pour devenir une MSP labellisée (et accéder aux financements correspondants) ?"
       ],
       "sources": [
         {
@@ -2688,7 +2689,7 @@
           "url": "https://www.ville-bruz.fr/mon-quotidien/sante/sante-physique/"
         },
         {
-          "label": "Caducée.net — annonce programme neuf « Maison de santé » Bruz, Blot Entreprise, livraison 2027",
+          "label": "Caducée.net — annonce Blot Entreprise, programme « Maison de santé » Bruz, livraison 2027",
           "url": "https://www.caducee.net/annonces-medicales/contact.php?idann=338057"
         },
         {
@@ -2698,9 +2699,24 @@
         {
           "label": "Ville de Bruz — Registre des autorisations du droit des sols 2026 (Mégalis, publié le 27/11/2026)",
           "url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Hors_prefecture/2026/1239190/b77d06897822128057c9089b9c7f765ef3bbe72f867da3a92817bebb916dae80.pdf"
+        },
+        {
+          "label": "Ouest-France (16/02/2026) — Généralistes, kinés, orthophonistes… à Bruz, une nouvelle maison de santé devrait voir le jour en 2027",
+          "url": "https://www.ouest-france.fr/bretagne/bruz-35170/generalistes-kines-orthophonistes-a-bruz-une-nouvelle-maison-de-sante-devrait-voir-le-jour-en-2027-e2b4854a-0839-11f1-ac98-9d96616aa65e"
+        },
+        {
+          "label": "Le Moniteur — Ille-et-Vilaine : création d'une maison de santé à Bruz",
+          "url": "https://www.lemoniteur.fr/bretagne/ille-et-vilaine/ille-et-vilaine-creation-dune-maison-de-sante-a-bruz.6SBHRY3PGJGFXGJ2I5BRK7ADXA.html"
         }
       ],
       "actus_recentes": [
+        {
+          "date": "2026-12-05",
+          "titre": "Maison de santé de la rue de Gavrinis : un pôle privé d'une quarantaine de professionnels, ouverture visée en septembre 2027",
+          "detail": "Les pièces se recoupent : le programme « Maison de santé » commercialisé par Blot Entreprise et l'autorisation de travaux déposée en avril 2026 par MSBRUZ rue de Gavrinis désignent un seul et même projet. Porté par le promoteur rennais Primmosens à l'initiative du Dr Pierre Teglia, généraliste à Bruz, le bâtiment de 1 800 à 2 000 m² doit accueillir une quarantaine de professionnels de santé — généralistes, spécialistes, paramédicaux — entre la résidence Oui Séniors et l'école Sainte-Rose-de-Lima.\n\nC'est une initiative privée : la commune n'apporte ni terrain ni financement, et rien n'indique à ce stade une labellisation MSP par l'ARS. Les professionnels pourront louer ou acheter leurs locaux ; la moitié des surfaces était déjà réservée en février 2026.\n\nReste à voir si le chantier a bien démarré comme annoncé, et combien de nouveaux praticiens s'installeront réellement à Bruz plutôt que de simples déménagements de cabinets existants.",
+          "source_url": "https://www.ouest-france.fr/bretagne/bruz-35170/generalistes-kines-orthophonistes-a-bruz-une-nouvelle-maison-de-sante-devrait-voir-le-jour-en-2027-e2b4854a-0839-11f1-ac98-9d96616aa65e",
+          "source_label": "Ouest-France"
+        },
         {
           "date": "2026-06-28",
           "titre": "Bruz n'a pas de maison de santé — et son programme municipal n'en promet pas",
