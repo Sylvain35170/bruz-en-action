@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
     openGraph: {
       title,
       description,
-      url: `https://sylvain35170.github.io/bruz-en-action/dossiers/${id}`,
+      url: `https://bruzenaction.fr/dossiers/${id}`,
       siteName: "Bruz en Action",
       locale: "fr_FR",
       type: "article",
@@ -238,7 +238,7 @@ export default async function DossierPage({ params }: { params: Promise<{ id: st
               <span style={{ fontSize: 12, fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.08em", color: "#E8A040", display: "block", marginBottom: 2 }}>Analyse éditoriale</span>
               <span style={{ fontSize: 14, color: "#334155" }}>{dossier.en_profondeur.sous_titre}</span>
             </div>
-            <a href={`/bruz-en-action/dossiers/${dossier.id}/en-profondeur`}
+            <a href={`/dossiers/${dossier.id}/en-profondeur`}
               style={{ flexShrink: 0, display: "inline-flex", alignItems: "center", gap: 8, padding: "10px 20px", background: "#E8A040", color: "#0E2F62", borderRadius: 999, textDecoration: "none", fontSize: 14, fontWeight: 700 }}>
               Lire en profondeur →
             </a>
@@ -378,7 +378,7 @@ export default async function DossierPage({ params }: { params: Promise<{ id: st
                     );
                   })}
                 </div>
-                <a href="/bruz-en-action/qui-fait-quoi" style={{ display: "inline-block", marginTop: 12, fontSize: 13, color: "#2563eb", textDecoration: "none", fontWeight: 600 }}>
+                <a href="/qui-fait-quoi" style={{ display: "inline-block", marginTop: 12, fontSize: 13, color: "#2563eb", textDecoration: "none", fontWeight: 600 }}>
                   Commune, métropole, département, État : qui fait quoi ? →
                 </a>
               </section>
@@ -467,7 +467,7 @@ export default async function DossierPage({ params }: { params: Promise<{ id: st
                       <div style={{ fontSize: 14, fontWeight: 700, color: "#0f172a", marginBottom: 4 }}>{a.titre}</div>
                       <p style={{ margin: 0, fontSize: 13, lineHeight: 1.6, color: "#64748b" }}>{a.detail}</p>
                       {a.article_id && (
-                        <Link href={`/bruz-en-action/articles/${a.article_id}`}
+                        <Link href={`/articles/${a.article_id}`}
                           style={{ display: "inline-block", marginTop: 8, fontSize: 12, fontWeight: 600, color: "#E8A040" }}>
                           Lire l'analyse →
                         </Link>
@@ -574,7 +574,7 @@ export default async function DossierPage({ params }: { params: Promise<{ id: st
                 </h3>
                 <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
                   {autresDossiers.map(d => (
-                    <a key={d.id} href={`/bruz-en-action/dossiers/${d.id}`}
+                    <a key={d.id} href={`/dossiers/${d.id}`}
                       style={{ fontSize: 13, color: "#334155", textDecoration: "none", paddingBottom: 8, borderBottom: "1px solid #f1f5f9", lineHeight: 1.4 }}>
                       <span style={{ fontWeight: 600, color: "#2563eb", display: "block" }}>{d.titre}</span>
                       <span style={{ color: "#94a3b8", fontSize: 11 }}>{d.categorie}</span>

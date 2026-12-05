@@ -13,21 +13,21 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Bruz en Action — Suivi des engagements municipaux",
     description: "Association citoyenne de Bruz (35) — suivi des 50 engagements du mandat 2026-2032",
-    url: "https://sylvain35170.github.io/bruz-en-action",
+    url: "https://bruzenaction.fr",
     siteName: "Bruz en Action",
-    images: [{ url: "https://sylvain35170.github.io/bruz-en-action/og-image-wide.jpg", width: 1200, height: 630, alt: "Bruz en Action — association citoyenne de Bruz" }],
+    images: [{ url: "https://bruzenaction.fr/og-image-wide.jpg", width: 1200, height: 630, alt: "Bruz en Action — association citoyenne de Bruz" }],
     locale: "fr_FR",
     type: "website",
   },
   icons: {
     icon: [
-      { url: "/bruz-en-action/icons/icon-32.png", sizes: "32x32", type: "image/png" },
-      { url: "/bruz-en-action/icons/icon-192.png", sizes: "192x192", type: "image/png" },
-      { url: "/bruz-en-action/icons/icon-512.png", sizes: "512x512", type: "image/png" },
+      { url: "/icons/icon-32.png", sizes: "32x32", type: "image/png" },
+      { url: "/icons/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icons/icon-512.png", sizes: "512x512", type: "image/png" },
     ],
-    apple: "/bruz-en-action/icons/apple-touch-icon.png",
+    apple: "/icons/apple-touch-icon.png",
   },
-  manifest: "/bruz-en-action/manifest.webmanifest",
+  manifest: "/manifest.webmanifest",
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",

@@ -4,7 +4,7 @@ import metaData from "../../data/meta.json";
 import NavBar from "../../components/NavBar";
 import SiteFooter from "../../components/SiteFooter";
 
-const LOGO = "/bruz-en-action/logo.png";
+const LOGO = "/logo.png";
 
 export const metadata = {
   title: "Conseils municipaux — Bruz en Action",
@@ -12,7 +12,7 @@ export const metadata = {
   openGraph: {
     title: "Conseils municipaux — Bruz en Action",
     description: "Suivi des séances du conseil municipal de Bruz 2026-2032 : résumés, délibérations, décisions de Rennes Métropole impactant Bruz.",
-    url: "https://sylvain35170.github.io/bruz-en-action/conseils",
+    url: "https://bruzenaction.fr/conseils",
     siteName: "Bruz en Action",
     locale: "fr_FR",
     type: "website",
@@ -92,7 +92,7 @@ export default function Conseils() {
                 </h2>
                 <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
                   {seancesAvenir.map(cm => (
-                    <a key={cm.id} href={`/bruz-en-action/conseils/${cm.id}`} style={{ textDecoration: "none", display: "block" }}>
+                    <a key={cm.id} href={`/conseils/${cm.id}`} style={{ textDecoration: "none", display: "block" }}>
                       <div style={{ background: "#eff6ff", border: "1px solid #bfdbfe", borderRadius: 12, padding: "16px 20px", borderLeft: "4px solid #3b82f6" }}>
                         <div style={{ display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap" }}>
                           <span style={{ fontWeight: 700, color: "#1e40af", fontSize: 15 }}>{formatDate(cm.date)}</span>
@@ -162,7 +162,7 @@ export default function Conseils() {
                           )}
 
                           {/* Lien fiche */}
-                          <a href={`/bruz-en-action/conseils/${cm.id}`} style={{ fontSize: 12, fontWeight: 600, color: "#2563eb", textDecoration: "none" }}>
+                          <a href={`/conseils/${cm.id}`} style={{ fontSize: 12, fontWeight: 600, color: "#2563eb", textDecoration: "none" }}>
                             Détail →
                           </a>
                         </div>
@@ -281,7 +281,7 @@ export default function Conseils() {
                   <span style={{ fontWeight: 700, color: "#0f172a" }}>{val}</span>
                 </div>
               ))}
-              <a href="/bruz-en-action/elus" style={{ display: "inline-block", marginTop: 12, fontSize: 12, color: "#2563eb" }}>
+              <a href="/elus" style={{ display: "inline-block", marginTop: 12, fontSize: 12, color: "#2563eb" }}>
                 Voir tous les élus →
               </a>
             </div>

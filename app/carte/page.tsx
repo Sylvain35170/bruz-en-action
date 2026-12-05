@@ -12,7 +12,7 @@ export const metadata = {
   openGraph: {
     title: "Bruz en carte — Bruz en Action",
     description: "Carte interactive de Bruz : zones ZAC Multisites, corridor trambus T4, chantiers en cours et équipements.",
-    url: "https://sylvain35170.github.io/bruz-en-action/carte",
+    url: "https://bruzenaction.fr/carte",
     siteName: "Bruz en Action",
     locale: "fr_FR",
     type: "website",
@@ -88,7 +88,7 @@ export default function CartePage() {
               <li>~1 700 logements programmés</li>
               <li>Mixité imposée : logement social + accession</li>
             </ul>
-            <a href="/bruz-en-action/dossiers/D02" style={{ display: "inline-block", marginTop: 14, fontSize: 12, fontWeight: 600, color: "#E8A040" }}>
+            <a href="/dossiers/D02" style={{ display: "inline-block", marginTop: 14, fontSize: 12, fontWeight: 600, color: "#E8A040" }}>
               Lire le dossier ZAC →
             </a>
           </div>
@@ -104,7 +104,7 @@ export default function CartePage() {
               <li>Terminus cible : centre-bourg de Bruz</li>
               <li>Calendrier : horizon 2030+</li>
             </ul>
-            <a href="/bruz-en-action/dossiers/D01" style={{ display: "inline-block", marginTop: 14, fontSize: 12, fontWeight: 600, color: "#7c3aed" }}>
+            <a href="/dossiers/D01" style={{ display: "inline-block", marginTop: 14, fontSize: 12, fontWeight: 600, color: "#7c3aed" }}>
               Lire le dossier T4 →
             </a>
           </div>
@@ -121,7 +121,7 @@ export default function CartePage() {
               <li>Rue Théodore Botrel — voirie + éclairage jusqu'au 24 juillet 2026</li>
               <li>Avenue du Général de Gaulle — réseaux + voirie jusqu'au printemps 2027</li>
             </ul>
-            <a href="/bruz-en-action/dossiers/D05" style={{ display: "inline-block", marginTop: 14, fontSize: 12, fontWeight: 600, color: "#ca8a04" }}>
+            <a href="/dossiers/D05" style={{ display: "inline-block", marginTop: 14, fontSize: 12, fontWeight: 600, color: "#ca8a04" }}>
               Lire le dossier Bruz en carte →
             </a>
           </div>

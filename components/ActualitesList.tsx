@@ -97,7 +97,7 @@ export default function ActualitesList({ actus, dossierTitres }: Props) {
         {filtered.map((a) => {
           const cfg = TYPE_CONFIG[a.type] ?? { label: a.type, color: "#64748b" };
           const isAnalyse = a.type === "analyse" && a.contenu;
-          const href = isAnalyse ? `/bruz-en-action/articles/${a.id}` : a.source_url;
+          const href = isAnalyse ? `/articles/${a.id}` : a.source_url;
           const dateEff = effectiveDate(a);
           return (
             <div key={a.id} style={{
@@ -121,7 +121,7 @@ export default function ActualitesList({ actus, dossierTitres }: Props) {
                   </span>
                 )}
                 {a.dossier && dossierTitres[a.dossier] && (
-                  <a href={`/bruz-en-action/dossiers/${a.dossier}`}
+                  <a href={`/dossiers/${a.dossier}`}
                     style={{
                       fontSize: 11, fontWeight: 600, color: "#2563eb", textDecoration: "none",
                       padding: "2px 10px", borderRadius: 999, background: "#eff6ff", border: "1px solid #bfdbfe",

@@ -40,7 +40,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
     openGraph: {
       title,
       description,
-      url: `https://sylvain35170.github.io/bruz-en-action/promesses/${id}`,
+      url: `https://bruzenaction.fr/promesses/${id}`,
       siteName: "Bruz en Action",
       locale: "fr_FR",
       type: "article",
@@ -154,7 +154,7 @@ export default async function PromessePage({ params }: { params: Promise<{ id: s
                 </h2>
                 <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
                   {dossiersLies.map(d => (
-                    <a key={d.id} href={`/bruz-en-action/dossiers/${d.id}`}
+                    <a key={d.id} href={`/dossiers/${d.id}`}
                       style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, padding: "14px 20px", background: "#fff", border: "1px solid #e2e8f0", borderRadius: 10, textDecoration: "none" }}>
                       <div>
                         <div style={{ fontSize: 11, fontWeight: 700, color: "#94a3b8", textTransform: "uppercase", letterSpacing: "0.06em", marginBottom: 4 }}>{d.categorie}</div>
@@ -204,13 +204,13 @@ export default async function PromessePage({ params }: { params: Promise<{ id: s
                                 </a>
                               )}
                               {a.cm_lie && (
-                                <a href={`/bruz-en-action/conseils/${a.cm_lie}`}
+                                <a href={`/conseils/${a.cm_lie}`}
                                   style={{ fontSize: 12, color: "#7c3aed" }}>
                                   Voir le CM →
                                 </a>
                               )}
                               {a.dossier_lie && (
-                                <a href={`/bruz-en-action/dossiers/${a.dossier_lie}`}
+                                <a href={`/dossiers/${a.dossier_lie}`}
                                   style={{ fontSize: 12, color: "#0369a1" }}>
                                   Voir le dossier →
                                 </a>
@@ -229,14 +229,14 @@ export default async function PromessePage({ params }: { params: Promise<{ id: s
             {(prev || next) && (
               <div style={{ display: "flex", justifyContent: "space-between", gap: 12, paddingTop: 24, borderTop: "1px solid #e2e8f0" }}>
                 {prev ? (
-                  <a href={`/bruz-en-action/promesses/${prev.id}`}
+                  <a href={`/promesses/${prev.id}`}
                     style={{ flex: 1, padding: "12px 16px", background: "#fff", border: "1px solid #e2e8f0", borderRadius: 10, textDecoration: "none" }}>
                     <div style={{ fontSize: 11, color: "#94a3b8", fontWeight: 700, textTransform: "uppercase", marginBottom: 4 }}>← Promesse précédente</div>
                     <div style={{ fontSize: 13, fontWeight: 600, color: "#0f172a" }}>{prev.ref} — {prev.titre.slice(0, 50)}{prev.titre.length > 50 ? "…" : ""}</div>
                   </a>
                 ) : <div style={{ flex: 1 }} />}
                 {next ? (
-                  <a href={`/bruz-en-action/promesses/${next.id}`}
+                  <a href={`/promesses/${next.id}`}
                     style={{ flex: 1, padding: "12px 16px", background: "#fff", border: "1px solid #e2e8f0", borderRadius: 10, textDecoration: "none", textAlign: "right" }}>
                     <div style={{ fontSize: 11, color: "#94a3b8", fontWeight: 700, textTransform: "uppercase", marginBottom: 4 }}>Promesse suivante →</div>
                     <div style={{ fontSize: 13, fontWeight: 600, color: "#0f172a" }}>{next.ref} — {next.titre.slice(0, 50)}{next.titre.length > 50 ? "…" : ""}</div>
@@ -297,7 +297,7 @@ export default async function PromessePage({ params }: { params: Promise<{ id: s
                   Programme « Un nouvel élan pour Bruz » — {promesse.source.section} (p.{promesse.source.page})
                 </p>
                 <a
-                  href={`/bruz-en-action/docs/${promesse.source.doc}`}
+                  href={`/docs/${promesse.source.doc}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   style={{ fontSize: 12, fontWeight: 700, color: "#92400e", textDecoration: "underline" }}
@@ -315,7 +315,7 @@ export default async function PromessePage({ params }: { params: Promise<{ id: s
                 </h3>
                 <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
                   {autresPromesses.map(p => (
-                    <a key={p.id} href={`/bruz-en-action/promesses/${p.id}`}
+                    <a key={p.id} href={`/promesses/${p.id}`}
                       style={{ fontSize: 13, color: "#2563eb", lineHeight: 1.5, textDecoration: "none", borderBottom: "1px solid #f1f5f9", paddingBottom: 8 }}>
                       <span style={{ fontFamily: "monospace", fontSize: 11, color: "#94a3b8", marginRight: 6 }}>{p.ref}</span>
                       {p.titre.slice(0, 55)}{p.titre.length > 55 ? "…" : ""}

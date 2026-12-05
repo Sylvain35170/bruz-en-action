@@ -9,7 +9,7 @@ export const metadata = {
   openGraph: {
     title: "Agenda de Bruz — Bruz en Action",
     description: "Tous les rendez-vous à venir à Bruz, classés par thème : culture, médiathèque, rencontres citoyennes, solidarité, vie associative, sport.",
-    url: "https://sylvain35170.github.io/bruz-en-action/agenda",
+    url: "https://bruzenaction.fr/agenda",
     siteName: "Bruz en Action",
     locale: "fr_FR",
     type: "website",

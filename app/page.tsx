@@ -77,7 +77,7 @@ export default function Home() {
       {/* ── HEADER ── */}
       <header style={{ position: "relative", background: "var(--night-gradient)", color: "#fff", overflow: "hidden" }}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/bruz-en-action/bruz-place.webp" alt="" aria-hidden="true" style={{
+        <img src="/bruz-place.webp" alt="" aria-hidden="true" style={{
           position: "absolute", inset: 0, width: "100%", height: "100%",
           objectFit: "cover", objectPosition: "center 60%",
           opacity: 0.22, pointerEvents: "none", userSelect: "none",
@@ -112,7 +112,7 @@ export default function Home() {
               }}>
                 ❤️ Rejoindre l'association
               </a>
-              <a href="/bruz-en-action/promesses" style={{
+              <a href="/promesses" style={{
                 padding: "12px 24px", borderRadius: 999, background: "rgba(255,255,255,0.1)", border: "1px solid rgba(255,255,255,0.2)",
                 color: "#fff", fontSize: 15, fontWeight: 600, textDecoration: "none",
               }}>
@@ -139,7 +139,7 @@ export default function Home() {
                 {prochainCM.lieu ? ` · ${prochainCM.lieu}` : ""}
               </span>
             </div>
-            <a href="/bruz-en-action/conseils" style={{ fontSize: 13, color: "#2563eb", fontWeight: 600, textDecoration: "none", whiteSpace: "nowrap" }}>
+            <a href="/conseils" style={{ fontSize: 13, color: "#2563eb", fontWeight: 600, textDecoration: "none", whiteSpace: "nowrap" }}>
               Tous les CMs →
             </a>
           </div>
@@ -149,7 +149,7 @@ export default function Home() {
       {/* ── ILLUSTRATION HERO ── */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
-        src="/bruz-en-action/illus-hero.webp"
+        src="/illus-hero.webp"
         alt="Illustration de Bruz — citoyens et ville"
         style={{ width: "100%", maxHeight: 280, objectFit: "cover", objectPosition: "center top", display: "block" }}
       />
@@ -159,7 +159,7 @@ export default function Home() {
         <div style={{ maxWidth: "var(--container-max)", margin: "0 auto", padding: "56px var(--container-pad)", display: "flex", gap: 48, alignItems: "center", flexWrap: "wrap" }}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/bruz-en-action/illus-asso.webp"
+            src="/illus-asso.webp"
             loading="lazy"
             alt="Bruz En Action — citoyens engagés"
             style={{ width: "min(380px, 100%)", borderRadius: 16, flexShrink: 0 }}
@@ -239,14 +239,14 @@ export default function Home() {
               <span style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", color: "#64748b", display: "block", marginBottom: 6 }}>Nos dossiers</span>
               <h2 style={{ fontSize: "clamp(1.3rem,2.5vw,1.8rem)", fontWeight: 800, margin: 0, color: "#0f172a" }}>Enquêtes &amp; analyses</h2>
             </div>
-            <a href="/bruz-en-action/dossiers" style={{ fontSize: 14, fontWeight: 600, color: "#2563eb", textDecoration: "none" }}>
+            <a href="/dossiers" style={{ fontSize: 14, fontWeight: 600, color: "#2563eb", textDecoration: "none" }}>
               Tous les dossiers ({dossiers.length}) →
             </a>
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(300px,100%), 1fr))", gap: 20 }}>
             {topDossiers.map(d => {
               const catColor = CATEGORIE_COLOR[d.categorie] ?? "#64748b";
-              const href = d.lien_externe ?? `/bruz-en-action/dossiers/${d.id}`;
+              const href = d.lien_externe ?? `/dossiers/${d.id}`;
               const lastActu = d.actus_recentes?.[0];
               const lastActuDate = lastActu?.date
                 ? new Date(lastActu.date).toLocaleDateString("fr-FR", { day: "numeric", month: "short" })
@@ -384,7 +384,7 @@ export default function Home() {
                 Statuts en cours de consolidation — premier bilan complet à l&apos;automne 2026 · Mis à jour le {new Date(promessesData.meta.last_updated).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" })}
               </span>
             </div>
-            <a href="/bruz-en-action/promesses" style={{ fontSize: 14, fontWeight: 600, color: "#2563eb", textDecoration: "none" }}>
+            <a href="/promesses" style={{ fontSize: 14, fontWeight: 600, color: "#2563eb", textDecoration: "none" }}>
               Voir le détail →
             </a>
           </div>
@@ -419,7 +419,7 @@ export default function Home() {
                 <span style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", color: "#64748b", display: "block", marginBottom: 4 }}>Veille citoyenne</span>
                 <h2 style={{ fontSize: "clamp(1.2rem,2vw,1.5rem)", fontWeight: 800, margin: 0, color: "#0f172a" }}>Dernières actualités</h2>
               </div>
-              <a href="/bruz-en-action/actualites" style={{ fontSize: 14, fontWeight: 600, color: "#2563eb", textDecoration: "none" }}>
+              <a href="/actualites" style={{ fontSize: 14, fontWeight: 600, color: "#2563eb", textDecoration: "none" }}>
                 Toutes les actualités →
               </a>
             </div>

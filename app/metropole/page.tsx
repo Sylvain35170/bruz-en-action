@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Rennes Métropole & Bruz — Bruz en Action",
     description: "Les dossiers métropolitains qui impactent directement Bruz : T4, PLUiH, incinérateur, métro, eau, représentants.",
-    url: "https://sylvain35170.github.io/bruz-en-action/metropole",
+    url: "https://bruzenaction.fr/metropole",
     siteName: "Bruz en Action",
     locale: "fr_FR",
     type: "website",
@@ -94,7 +94,7 @@ export default function MetropolePage() {
             {featured.map(d => {
               const color = CATEGORIE_COLOR[d.categorie] ?? "#64748b";
               return (
-                <a key={d.id} href={`/bruz-en-action/metropole/${d.id}`} style={{ textDecoration: "none", display: "block" }}>
+                <a key={d.id} href={`/metropole/${d.id}`} style={{ textDecoration: "none", display: "block" }}>
                   <div style={{ background: "#fff", border: "1px solid #e2e8f0", borderTop: `3px solid ${color}`, borderRadius: 12, padding: "24px", height: "100%", transition: "box-shadow 0.15s" }}>
                     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: 12 }}>
                       <span style={{ fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.08em", color, background: `${color}15`, padding: "3px 8px", borderRadius: 999 }}>{d.categorie}</span>
@@ -121,7 +121,7 @@ export default function MetropolePage() {
             {autres.map(d => {
               const color = CATEGORIE_COLOR[d.categorie] ?? "#64748b";
               return (
-                <a key={d.id} href={`/bruz-en-action/metropole/${d.id}`} style={{ textDecoration: "none", display: "block" }}>
+                <a key={d.id} href={`/metropole/${d.id}`} style={{ textDecoration: "none", display: "block" }}>
                   <div style={{ background: "#fff", border: "1px solid #e2e8f0", borderLeft: `3px solid ${color}`, borderRadius: 10, padding: "18px 20px" }}>
                     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 8 }}>
                       <span style={{ fontSize: 11, fontWeight: 700, color, textTransform: "uppercase", letterSpacing: "0.06em" }}>{d.categorie}</span>

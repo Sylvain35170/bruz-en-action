@@ -235,7 +235,7 @@
         3,
         4
       ],
-      "image": "/bruz-en-action/illus-d01-mobilite.webp",
+      "image": "/illus-d01-mobilite.webp",
       "en_profondeur": {
         "sous_titre": "Pourquoi ça compte, les deux visions du terminus, notre lecture"
       },
@@ -448,7 +448,7 @@
         }
       ],
       "promesses_liees": [],
-      "image": "/bruz-en-action/illus-d02-urbanisme.webp",
+      "image": "/illus-d02-urbanisme.webp",
       "en_profondeur": {
         "sous_titre": "Les acteurs nommés, la densité expliquée en chiffres, notre lecture"
       },
@@ -467,7 +467,7 @@
       "featured": true,
       "last_activity": "2026-11-28",
       "date_ouverture": "2026-06-16",
-      "image": "/bruz-en-action/illus-d03-finances.webp",
+      "image": "/illus-d03-finances.webp",
       "chapeau": "En 2025, Bruz a encaissé 26,6 M€ de recettes de fonctionnement, en a dépensé 18,9 M€ et a investi 9,5 M€. Sa dette — 7,6 M€, soit 380 €/habitant fin 2025 — est deux fois et demie plus faible que la moyenne des communes de sa taille, au terme de dix ans de désendettement après la sortie coûteuse d'un emprunt toxique en 2015. Le mandat 2026-2032 s'ouvre sur un nouvel emprunt de 4 M€ pour financer le 4e groupe scolaire (11 M€) et la rénovation de l'Hôtel de Ville (2,25 M€). Ce dossier suit les arbitrages budgétaires du mandat.",
       "contexte_pedagogique": [
         "Un budget communal fonctionne en deux sections séparées et étanches. La section fonctionnement couvre les dépenses récurrentes : salaires (57 % des dépenses réelles de fonctionnement à Bruz en 2025), énergie, entretien, subventions aux associations. La section investissement finance les travaux et équipements durables. Règle d'or : il est interdit d'emprunter pour payer du fonctionnement.",
@@ -1177,7 +1177,7 @@
         }
       ],
       "promesses_liees": [],
-      "image": "/bruz-en-action/illus-d04-taxe.webp",
+      "image": "/illus-d04-taxe.webp",
       "mots_cles_ia": [
         "fiscalité",
         "taxe foncière",
@@ -1281,7 +1281,7 @@
         },
         {
           "label": "Carte interactive — Bruz en Action",
-          "url": "/bruz-en-action/carte"
+          "url": "/carte"
         },
         {
           "label": "Ville de Bruz — Travaux en cours",
@@ -1308,7 +1308,7 @@
           "url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Hors_prefecture/2026/1239190/b77d06897822128057c9089b9c7f765ef3bbe72f867da3a92817bebb916dae80.pdf"
         }
       ],
-      "lien_externe": "/bruz-en-action/carte",
+      "lien_externe": "/carte",
       "actus_recentes": [
         {
           "date": "2026-11-30",
@@ -1469,7 +1469,7 @@
         }
       ],
       "referents_quartier": [],
-      "image": "/bruz-en-action/illus-d05-carte.webp",
+      "image": "/illus-d05-carte.webp",
       "mots_cles_ia": [
         "carte des projets",
         "équipements publics",
@@ -1697,7 +1697,7 @@
         }
       ],
       "promesses_liees": [],
-      "image": "/bruz-en-action/illus-d06-piscine.webp",
+      "image": "/illus-d06-piscine.webp",
       "mots_cles_ia": [
         "piscine",
         "La Conterie",
@@ -1857,7 +1857,7 @@
         }
       ],
       "promesses_liees": [],
-      "image": "/bruz-en-action/illus-d07-securite.webp",
+      "image": "/illus-d07-securite.webp",
       "graphiques": [
         {
           "id": "g1",
@@ -2093,7 +2093,7 @@
         }
       ],
       "promesses_liees": [],
-      "image": "/bruz-en-action/illus-d10-education.webp",
+      "image": "/illus-d10-education.webp",
       "mots_cles_ia": [
         "écoles",
         "enseignement",
@@ -2261,7 +2261,7 @@
         }
       ],
       "promesses_liees": [],
-      "image": "/bruz-en-action/illus-d11-patrimoine.webp",
+      "image": "/illus-d11-patrimoine.webp",
       "mots_cles_ia": [
         "Manoir de la Noë",
         "Plan B",
@@ -2358,7 +2358,7 @@
         }
       ],
       "promesses_liees": [],
-      "image": "/bruz-en-action/illus-d12-citystade.webp",
+      "image": "/illus-d12-citystade.webp",
       "mots_cles_ia": [
         "city stade",
         "Siméon Beliard",
@@ -2604,7 +2604,7 @@
           "source_url": "https://www.alec-rennes.org/actualites/chavagne-la-cour-decole-vegetalisee-un-modele-dadaptation-au-changement-climatique/"
         }
       ],
-      "image": "/bruz-en-action/illus-d13-canicule.webp",
+      "image": "/illus-d13-canicule.webp",
       "mots_cles_ia": [
         "canicule",
         "plan municipal",
@@ -2730,7 +2730,7 @@
           "source_url": null
         }
       ],
-      "image": "/bruz-en-action/illus-d15-sante.webp",
+      "image": "/illus-d15-sante.webp",
       "mots_cles_ia": [
         "offre de soins",
         "médecins",
@@ -2833,7 +2833,7 @@
         }
       ],
       "promesses_liees": [],
-      "image": "/bruz-en-action/illus-d20-kerlann.webp",
+      "image": "/illus-d20-kerlann.webp",
       "mots_cles_ia": [
         "campus Ker Lann",
         "enseignement supérieur",
@@ -2942,7 +2942,7 @@
         21
       ],
       "idees_ailleurs": [],
-      "image": "/bruz-en-action/illus-d16-economie.webp",
+      "image": "/illus-d16-economie.webp",
       "mots_cles_ia": [
         "commerce",
         "artisanat",
@@ -3044,7 +3044,7 @@
       ],
       "promesses_liees": [],
       "idees_ailleurs": [],
-      "image": "/bruz-en-action/illus-d21-culture.webp",
+      "image": "/illus-d21-culture.webp",
       "mots_cles_ia": [
         "culture",
         "Grand Logis",
@@ -3131,7 +3131,7 @@
         }
       ],
       "promesses_liees": [],
-      "image": "/bruz-en-action/illus-d22-friche.webp",
+      "image": "/illus-d22-friche.webp",
       "mots_cles_ia": [
         "friche Bonna Sabla",
         "zone Bihardais",
@@ -3298,7 +3298,7 @@
         40,
         41
       ],
-      "image": "/bruz-en-action/illus-d23-democratie.webp",
+      "image": "/illus-d23-democratie.webp",
       "mots_cles_ia": [
         "démocratie locale",
         "référents de quartier",
@@ -3369,7 +3369,7 @@
         }
       ],
       "promesses_liees": [],
-      "image": "/bruz-en-action/illus-d24-sports.webp",
+      "image": "/illus-d24-sports.webp",
       "mots_cles_ia": [
         "gymnase",
         "salle de sport",

@@ -11,7 +11,7 @@ export const metadata = {
   openGraph: {
     title: "Dossiers — Bruz en Action",
     description: "Tous les dossiers thématiques suivis par Bruz en Action : T4, ZAC, finances, fiscalité…",
-    url: "https://sylvain35170.github.io/bruz-en-action/dossiers",
+    url: "https://bruzenaction.fr/dossiers",
     siteName: "Bruz en Action",
     locale: "fr_FR",
     type: "website",
@@ -90,7 +90,7 @@ export default function DossiersPage() {
             {sorted.map(d => {
               const newsCount = d.actus_recentes?.length ?? 0;
               const catColor = CATEGORIE_COLOR[d.categorie] ?? "#64748b";
-              const href = d.lien_externe ?? `/bruz-en-action/dossiers/${d.id}`;
+              const href = d.lien_externe ?? `/dossiers/${d.id}`;
 
               const lastActu = d.actus_recentes?.[0];
               const lastActuDate = lastActu?.date

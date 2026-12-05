@@ -15,7 +15,7 @@ export default function SiteFooter() {
         }}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/bruz-en-action/og-image.jpg"
+            src="/og-image.jpg"
             loading="lazy"
             alt="Bruz En Action"
             style={{ width: "min(200px, 100%)", borderRadius: 12, opacity: 0.9, flexShrink: 0 }}
@@ -23,7 +23,7 @@ export default function SiteFooter() {
           <div style={{ flex: 1, minWidth: 220 }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/bruz-en-action/logo.png"
+              src="/logo.png"
               alt={association.nom}
               height={36}
               style={{ objectFit: "contain", marginBottom: 12, filter: "brightness(0) invert(1)" }}
@@ -56,18 +56,18 @@ export default function SiteFooter() {
           <nav style={{ display: "flex", flexDirection: "column", gap: 8, minWidth: 140 }}>
             <span style={{ fontSize: 10, fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", color: "rgba(255,255,255,0.3)", marginBottom: 4 }}>Navigation</span>
             {[
-              { href: "/bruz-en-action", label: "Accueil" },
-              { href: "/bruz-en-action/dossiers", label: "Dossiers" },
-              { href: "/bruz-en-action/conseils", label: "Conseils municipaux" },
-              { href: "/bruz-en-action/promesses", label: "Promesses" },
-              { href: "/bruz-en-action/elus", label: "Élus" },
-              { href: "/bruz-en-action/carte", label: "Carte" },
-              { href: "/bruz-en-action/interagir", label: "Interagir" },
-              { href: "/bruz-en-action/chronologie", label: "Chronologie" },
-              { href: "/bruz-en-action/metropole", label: "Rennes Métropole" },
-              { href: "/bruz-en-action/publications", label: "Publications" },
-              { href: "/bruz-en-action/agenda", label: "Agenda" },
-              { href: "/bruz-en-action/liens", label: "Liens utiles" },
+              { href: "/", label: "Accueil" },
+              { href: "/dossiers", label: "Dossiers" },
+              { href: "/conseils", label: "Conseils municipaux" },
+              { href: "/promesses", label: "Promesses" },
+              { href: "/elus", label: "Élus" },
+              { href: "/carte", label: "Carte" },
+              { href: "/interagir", label: "Interagir" },
+              { href: "/chronologie", label: "Chronologie" },
+              { href: "/metropole", label: "Rennes Métropole" },
+              { href: "/publications", label: "Publications" },
+              { href: "/agenda", label: "Agenda" },
+              { href: "/liens", label: "Liens utiles" },
             ].map(({ href, label }) => (
               <a key={href} href={href}
                 style={{ fontSize: 13, color: "rgba(255,255,255,0.5)", textDecoration: "none" }}>
@@ -87,7 +87,7 @@ export default function SiteFooter() {
       <div style={{ maxWidth: "var(--container-max, 1120px)", margin: "0 auto", padding: "16px 24px", display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 8 }}>
         <span style={{ fontSize: 11 }}>
           © {association.fondee_en} {association.nom} · Association loi 1901 · Bruz (35170) ·{" "}
-          <a href="/bruz-en-action/mentions-legales" style={{ color: "rgba(255,255,255,0.6)", textDecoration: "underline" }}>Mentions légales</a>
+          <a href="/mentions-legales" style={{ color: "rgba(255,255,255,0.6)", textDecoration: "underline" }}>Mentions légales</a>
         </span>
         {contact.hello_asso_url && (
           <a href={contact.hello_asso_url} target="_blank" rel="noopener noreferrer"

@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Chronologie — Bruz en Action",
     description: "Toutes les décisions et actualités qui ont marqué la vie municipale de Bruz depuis 2026 — classées par date.",
-    url: "https://sylvain35170.github.io/bruz-en-action/chronologie",
+    url: "https://bruzenaction.fr/chronologie",
     siteName: "Bruz en Action",
     locale: "fr_FR",
     type: "website",
@@ -173,7 +173,7 @@ export default function ChronologiePage() {
                   {groupEvents.map((ev, i) => {
                     const color = DOSSIER_COLORS[ev.dossier_id] ?? "#64748b";
                     const isDecision = ev.type === "decision";
-                    const dossierHref = `/bruz-en-action/dossiers/${ev.dossier_id}`;
+                    const dossierHref = `/dossiers/${ev.dossier_id}`;
                     return (
                       <div key={i} style={{ position: "relative", display: "flex", gap: 14, alignItems: "flex-start" }}>
                         {/* Dot */}

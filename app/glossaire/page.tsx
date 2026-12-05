@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Glossaire — Bruz en Action",
     description: "Les sigles et notions de la vie municipale de Bruz expliqués simplement.",
-    url: "https://sylvain35170.github.io/bruz-en-action/glossaire",
+    url: "https://bruzenaction.fr/glossaire",
     siteName: "Bruz en Action",
     locale: "fr_FR",
     type: "website",
@@ -58,7 +58,7 @@ export default function GlossairePage() {
             <div key={i} style={{ background: "#fff", border: "1px solid #e2e8f0", borderRadius: 10, padding: "16px 20px", marginBottom: 12 }}>
               <div style={{ fontSize: 15, fontWeight: 800, color: "#0f172a", marginBottom: 6 }}>{e.terme}</div>
               <p style={{ margin: "0 0 10px", fontSize: 13.5, lineHeight: 1.7, color: "#334155" }}>{e.definition}</p>
-              <a href={`/bruz-en-action/dossiers/${e.dossierId}`} style={{ fontSize: 12, fontWeight: 600, color: "#1A4177", textDecoration: "none" }}>
+              <a href={`/dossiers/${e.dossierId}`} style={{ fontSize: 12, fontWeight: 600, color: "#1A4177", textDecoration: "none" }}>
                 📁 Dossier {e.dossierId} — {e.dossierTitre} →
               </a>
             </div>

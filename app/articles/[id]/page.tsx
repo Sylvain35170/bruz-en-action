@@ -33,7 +33,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
     openGraph: {
       title: article.titre,
       description: article.detail,
-      url: `https://sylvain35170.github.io/bruz-en-action/articles/${id}`,
+      url: `https://bruzenaction.fr/articles/${id}`,
       siteName: "Bruz en Action",
       locale: "fr_FR",
       type: "article",
@@ -61,11 +61,11 @@ export default async function ArticlePage({ params }: { params: Promise<{ id: st
 
         {/* Breadcrumb */}
         <div style={{ marginBottom: 24, fontSize: 13, color: "#94a3b8" }}>
-          <Link href="/bruz-en-action/dossiers" style={{ color: "#64748b", textDecoration: "none" }}>Dossiers</Link>
+          <Link href="/dossiers" style={{ color: "#64748b", textDecoration: "none" }}>Dossiers</Link>
           {article.dossier && (
             <>
               {" · "}
-              <Link href={`/bruz-en-action/dossiers/${article.dossier}`} style={{ color: "#64748b", textDecoration: "none" }}>{article.dossier}</Link>
+              <Link href={`/dossiers/${article.dossier}`} style={{ color: "#64748b", textDecoration: "none" }}>{article.dossier}</Link>
             </>
           )}
           {" · "}
@@ -120,7 +120,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ id: st
         {/* Retour dossier */}
         {article.dossier && (
           <div style={{ marginTop: 40 }}>
-            <Link href={`/bruz-en-action/dossiers/${article.dossier}`}
+            <Link href={`/dossiers/${article.dossier}`}
               style={{ display: "inline-flex", alignItems: "center", gap: 6, fontSize: 14, fontWeight: 600, color: "#E8A040", textDecoration: "none" }}>
               ← Retour au dossier {article.dossier}
             </Link>

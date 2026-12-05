@@ -11,7 +11,7 @@ export const metadata = {
   openGraph: {
     title: "Actualités — Bruz en Action",
     description: "Toutes les actualités de la veille citoyenne : presse locale, communications de la mairie, décisions et analyses — filtrables par type et par dossier.",
-    url: "https://sylvain35170.github.io/bruz-en-action/actualites",
+    url: "https://bruzenaction.fr/actualites",
     siteName: "Bruz en Action",
     locale: "fr_FR",
     type: "website",

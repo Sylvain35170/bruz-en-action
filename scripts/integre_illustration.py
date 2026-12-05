@@ -33,7 +33,7 @@ TELECHARGEMENTS = Path.home() / "Downloads"
 
 LARGEUR_CIBLE = 1456
 QUALITE_WEBP = 82
-BASE_PATH = "/bruz-en-action"
+BASE_PATH = ""
 
 
 def derniere_image_telechargee() -> Path:

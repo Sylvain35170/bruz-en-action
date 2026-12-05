@@ -8,7 +8,7 @@ export const metadata = {
   openGraph: {
     title: "Programme — Bruz en Action",
     description: "Les 10 priorités du programme « Un nouvel élan pour Bruz » — mandat 2026-2032.",
-    url: "https://sylvain35170.github.io/bruz-en-action/programme",
+    url: "https://bruzenaction.fr/programme",
     siteName: "Bruz en Action",
     locale: "fr_FR",
     type: "website",
@@ -46,7 +46,7 @@ export default function ProgrammePage() {
                 </p>
               </div>
               <a
-                href={`/bruz-en-action/${PROGRAMME_META.pdf}`}
+                href={`/${PROGRAMME_META.pdf}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{
@@ -144,7 +144,7 @@ export default function ProgrammePage() {
                 Consultez le tableau de bord des 50 promesses du mandat et leur état d'avancement.
               </p>
             </div>
-            <a href="/bruz-en-action/promesses"
+            <a href="/promesses"
               style={{
                 padding: "10px 20px", borderRadius: 8,
                 background: "#1d4ed8", color: "#fff",

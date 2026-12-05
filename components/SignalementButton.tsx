@@ -35,7 +35,7 @@ function buildMailto(ref?: string) {
     "EMAIL DE CONTACT (optionnel) :",
     "",
     "---",
-    "Envoyé depuis sylvain35170.github.io/bruz-en-action",
+    "Envoyé depuis bruzenaction.fr",
   ].join("\n");
 
   return `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;

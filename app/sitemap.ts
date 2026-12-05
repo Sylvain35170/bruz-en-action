@@ -7,7 +7,7 @@ import actusData from "@/data/actus.json";
 
 export const dynamic = "force-static";
 
-const BASE = "https://sylvain35170.github.io/bruz-en-action";
+const BASE = "https://bruzenaction.fr";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes: MetadataRoute.Sitemap = [

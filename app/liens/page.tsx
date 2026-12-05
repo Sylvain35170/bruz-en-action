@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Liens utiles — Bruz en Action",
     description: "Mairie, Bruz Mag, Mégalis, Rennes Métropole, presse locale, données ouvertes — tous les liens utiles pour suivre la vie à Bruz.",
-    url: "https://sylvain35170.github.io/bruz-en-action/liens",
+    url: "https://bruzenaction.fr/liens",
     siteName: "Bruz en Action",
     locale: "fr_FR",
     type: "website",

@@ -438,7 +438,7 @@ def validate_liens_nav() -> None:
         return
     ids_connus = {d["id"] for d in dossiers.get("dossiers", [])}
 
-    cibles = re.findall(r"/bruz-en-action/dossiers/(D\d{2})", navbar.read_text(encoding="utf-8"))
+    cibles = re.findall(r"""['"`]/dossiers/(D\d{2})""", navbar.read_text(encoding="utf-8"))
     for cible in sorted(set(cibles)):
         if cible not in ids_connus:
             err(f"NavBar.tsx pointe vers /dossiers/{cible} qui n'existe pas dans dossiers.json")

@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     title: "Histoire de Bruz — des origines à aujourd'hui | Bruz en Action",
     description:
       "Le bombardement de 1944, la reconstruction, Ker Lann, les mandats municipaux depuis 1881 — l'histoire de Bruz, sourcée.",
-    url: "https://sylvain35170.github.io/bruz-en-action/histoire",
+    url: "https://bruzenaction.fr/histoire",
     siteName: "Bruz en Action",
     locale: "fr_FR",
     type: "website",
@@ -149,7 +149,7 @@ export default function HistoirePage() {
                       <p style={{ margin: 0, fontSize: 13.5, lineHeight: 1.7, color: "#334155" }}>{ev.texte}</p>
                       {ev.dossier_lien && (
                         <div style={{ marginTop: 10, borderTop: "1px solid #f1f5f9", paddingTop: 10 }}>
-                          <LienDossier href={`/bruz-en-action/dossiers/${ev.dossier_lien}`} label={`Dossier ${ev.dossier_lien} — la suite aujourd'hui`} />
+                          <LienDossier href={`/dossiers/${ev.dossier_lien}`} label={`Dossier ${ev.dossier_lien} — la suite aujourd'hui`} />
                         </div>
                       )}
                     </div>
@@ -176,7 +176,7 @@ export default function HistoirePage() {
               ))}
             </div>
             <div style={{ marginTop: 16 }}>
-              <LienDossier href="/bruz-en-action/dossiers/D02" label="Dossier ZAC Multisites : le 4ᵉ cycle en cours" />
+              <LienDossier href="/dossiers/D02" label="Dossier ZAC Multisites : le 4ᵉ cycle en cours" />
             </div>
           </section>
 

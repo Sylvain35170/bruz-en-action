@@ -265,7 +265,7 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
           </section>
 
           <div style={{ borderTop: "1px solid #e2e8f0", paddingTop: 32, display: "flex", gap: 16, alignItems: "center", flexWrap: "wrap" }}>
-            <a href={`/bruz-en-action/dossiers/${id}`}
+            <a href={`/dossiers/${id}`}
               style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "10px 20px", background: "#0E2F62", color: "#fff", borderRadius: 999, textDecoration: "none", fontSize: 14, fontWeight: 700 }}>
               ← Retour au dossier D07
             </a>
@@ -348,12 +348,12 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
             </p>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px,1fr))", gap: 14 }}>
               {[
-                { icon: "🏫", label: "4e groupe scolaire", detail: "Autorisation de programme de 11 M€, dont 3,1 M€ réalisés fin 2025. Fin des travaux prévue en décembre 2026. Financé en partie par un prêt de 4 M€.", lien: "/bruz-en-action/dossiers/D10" },
+                { icon: "🏫", label: "4e groupe scolaire", detail: "Autorisation de programme de 11 M€, dont 3,1 M€ réalisés fin 2025. Fin des travaux prévue en décembre 2026. Financé en partie par un prêt de 4 M€.", lien: "/dossiers/D10" },
                 { icon: "🏛️", label: "Hôtel de Ville", detail: "Rénovation énergétique : enveloppe portée à 2,25 M€ en mai 2026 (+150 000 €). Subvention Fonds vert de 500 000 €.", lien: null },
-                { icon: "🏗️", label: "ZAC Multisites", detail: "1 700 logements = équipements publics à anticiper : voirie, réseaux, écoles. Subvention Fonds vert de 600 000 € pour le secteur Gare.", lien: "/bruz-en-action/dossiers/D02" },
-                { icon: "🚌", label: "T4 Trambus", detail: "Projet porté par Rennes Métropole : la part éventuelle de Bruz (aménagements, navettes) reste à chiffrer. Mise en service annoncée en 2031-2032.", lien: "/bruz-en-action/dossiers/D01" },
-                { icon: "🏊", label: "Piscine Conterie", detail: "La contribution de Bruz au syndicat a fortement augmenté depuis 2019. Voir le dossier.", lien: "/bruz-en-action/dossiers/D06" },
-                { icon: "🔒", label: "Police municipale", detail: "Renforcement promis — coût en personnel et équipements non chiffré publiquement.", lien: "/bruz-en-action/dossiers/D07" },
+                { icon: "🏗️", label: "ZAC Multisites", detail: "1 700 logements = équipements publics à anticiper : voirie, réseaux, écoles. Subvention Fonds vert de 600 000 € pour le secteur Gare.", lien: "/dossiers/D02" },
+                { icon: "🚌", label: "T4 Trambus", detail: "Projet porté par Rennes Métropole : la part éventuelle de Bruz (aménagements, navettes) reste à chiffrer. Mise en service annoncée en 2031-2032.", lien: "/dossiers/D01" },
+                { icon: "🏊", label: "Piscine Conterie", detail: "La contribution de Bruz au syndicat a fortement augmenté depuis 2019. Voir le dossier.", lien: "/dossiers/D06" },
+                { icon: "🔒", label: "Police municipale", detail: "Renforcement promis — coût en personnel et équipements non chiffré publiquement.", lien: "/dossiers/D07" },
               ].map(({ icon, label, detail, lien }) => (
                 <div key={label} style={{ background: "#fff", border: "1px solid #e2e8f0", borderRadius: 10, padding: "16px 18px" }}>
                   <div style={{ fontSize: 22, marginBottom: 8 }}>{icon}</div>
@@ -430,11 +430,11 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
           </section>
 
           <div style={{ borderTop: "1px solid #e2e8f0", paddingTop: 32, display: "flex", gap: 16, alignItems: "center", flexWrap: "wrap" }}>
-            <a href={`/bruz-en-action/dossiers/${id}`}
+            <a href={`/dossiers/${id}`}
               style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "10px 20px", background: "#0E2F62", color: "#fff", borderRadius: 999, textDecoration: "none", fontSize: 14, fontWeight: 700 }}>
               ← Retour au dossier D03
             </a>
-            <a href="/bruz-en-action/statistiques#finances"
+            <a href="/statistiques#finances"
               style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "10px 20px", background: "#fff", border: "1px solid #e2e8f0", color: "#0f172a", borderRadius: 999, textDecoration: "none", fontSize: 14, fontWeight: 600 }}>
               📊 Le budget dans Bruz en chiffres
             </a>
@@ -866,15 +866,15 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
           </section>
 
           <div style={{ borderTop: "1px solid #e2e8f0", paddingTop: 32, display: "flex", gap: 16, alignItems: "center", flexWrap: "wrap" }}>
-            <a href={`/bruz-en-action/dossiers/${id}`}
+            <a href={`/dossiers/${id}`}
               style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "10px 20px", background: "#0E2F62", color: "#fff", borderRadius: 999, textDecoration: "none", fontSize: 14, fontWeight: 700 }}>
               ← Retour au dossier D02
             </a>
-            <a href="/bruz-en-action/carte"
+            <a href="/carte"
               style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "10px 20px", background: "#fff", border: "1px solid #e2e8f0", color: "#0f172a", borderRadius: 999, textDecoration: "none", fontSize: 14, fontWeight: 600 }}>
               🗺️ Voir la carte ZAC
             </a>
-            <a href="/bruz-en-action/dossiers/D10"
+            <a href="/dossiers/D10"
               style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "10px 20px", background: "#fff", border: "1px solid #e2e8f0", color: "#0f172a", borderRadius: 999, textDecoration: "none", fontSize: 14, fontWeight: 600 }}>
               🏫 Dossier Écoles
             </a>
@@ -1039,11 +1039,11 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
 
           {/* Retour dossier — D01 */}
           <div style={{ borderTop: "1px solid #e2e8f0", paddingTop: 32, display: "flex", gap: 16, alignItems: "center", flexWrap: "wrap" }}>
-            <a href={`/bruz-en-action/dossiers/${id}`}
+            <a href={`/dossiers/${id}`}
               style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "10px 20px", background: "#0E2F62", color: "#fff", borderRadius: 999, textDecoration: "none", fontSize: 14, fontWeight: 700 }}>
               ← Retour au dossier {id}
             </a>
-            <a href="/bruz-en-action/carte"
+            <a href="/carte"
               style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "10px 20px", background: "#fff", border: "1px solid #e2e8f0", color: "#0f172a", borderRadius: 999, textDecoration: "none", fontSize: 14, fontWeight: 600 }}>
               🗺️ Voir la carte T4
             </a>

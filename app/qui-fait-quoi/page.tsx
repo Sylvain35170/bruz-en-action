@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Qui fait quoi ? Commune, métropole, département, État — Bruz en Action",
     description: "Qui décide de quoi à Bruz : compétences de chaque échelon et rôles des élus municipaux.",
-    url: "https://sylvain35170.github.io/bruz-en-action/qui-fait-quoi",
+    url: "https://bruzenaction.fr/qui-fait-quoi",
     siteName: "Bruz en Action",
     locale: "fr_FR",
     type: "website",
@@ -91,7 +91,7 @@ export default function QuiFaitQuoiPage() {
                         <div style={{ fontSize: 13, fontWeight: 800, color: "#0f172a", marginBottom: 4 }}>{c.domaine}</div>
                         <div style={{ fontSize: 13, color: "#64748b", lineHeight: 1.55 }}>{c.detail}</div>
                         {"dossier_id" in c && c.dossier_id && DOSSIER_TITRES[c.dossier_id] && (
-                          <a href={`/bruz-en-action/dossiers/${c.dossier_id}`} style={{ display: "inline-block", marginTop: 8, fontSize: 12, color: "#2563eb", textDecoration: "none", fontWeight: 600 }}>
+                          <a href={`/dossiers/${c.dossier_id}`} style={{ display: "inline-block", marginTop: 8, fontSize: 12, color: "#2563eb", textDecoration: "none", fontWeight: 600 }}>
                             → Dossier {c.dossier_id} : {DOSSIER_TITRES[c.dossier_id]}
                           </a>
                         )}
@@ -102,7 +102,7 @@ export default function QuiFaitQuoiPage() {
                   <div style={{ background: `${couleur}0d`, borderLeft: `3px solid ${couleur}`, borderRadius: "0 8px 8px 0", padding: "12px 16px", fontSize: 13, color: "#334155", lineHeight: 1.6 }}>
                     <strong>À retenir :</strong> {e.a_retenir}
                     {e.id === "metropole" && (
-                      <> <a href="/bruz-en-action/metropole" style={{ color: "#2563eb", fontWeight: 600 }}>Voir les dossiers métropolitains →</a></>
+                      <> <a href="/metropole" style={{ color: "#2563eb", fontWeight: 600 }}>Voir les dossiers métropolitains →</a></>
                     )}
                   </div>
                   {"note" in e && e.note && (
@@ -118,7 +118,7 @@ export default function QuiFaitQuoiPage() {
             <h2 style={{ fontSize: 22, fontWeight: 800, color: "#0f172a", margin: "0 0 10px" }}>Et à l'intérieur de la mairie ?</h2>
             <p style={{ fontSize: 14, color: "#475569", lineHeight: 1.7, maxWidth: 760, margin: "0 0 24px" }}>
               {roles_municipaux.intro}{" "}
-              <a href="/bruz-en-action/elus" style={{ color: "#2563eb", fontWeight: 600 }}>Voir la liste des 33 élus et leurs délégations →</a>
+              <a href="/elus" style={{ color: "#2563eb", fontWeight: 600 }}>Voir la liste des 33 élus et leurs délégations →</a>
             </p>
 
             <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>

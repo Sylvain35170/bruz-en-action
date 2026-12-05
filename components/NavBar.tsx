@@ -3,7 +3,7 @@ import { useState, useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
 import metaData from "../data/meta.json";
 
-const LOGO = "/bruz-en-action/logo.png";
+const LOGO = "/logo.png";
 
 // Les emojis restent sur les liens (repère visuel utile dans un déroulant),
 // pas sur les libellés de groupe : la barre est visible en permanence, cinq
@@ -12,46 +12,46 @@ const NAV_GROUPS = [
   {
     label: "Suivre",
     links: [
-      { href: "/bruz-en-action/dossiers", label: "📁 Dossiers" },
-      { href: "/bruz-en-action/actualites", label: "🗞️ Actualités" },
-      { href: "/bruz-en-action/agenda", label: "📅 Agenda" },
-      { href: "/bruz-en-action/conseils", label: "🏛️ Conseils" },
-      { href: "/bruz-en-action/publications", label: "📰 Publications" },
-      { href: "/bruz-en-action/chronologie", label: "🕐 Chronologie" },
-      { href: "/bruz-en-action/metropole", label: "🏙️ Métropole" },
-      { href: "/bruz-en-action/liens", label: "🔗 Liens utiles" },
+      { href: "/dossiers", label: "📁 Dossiers" },
+      { href: "/actualites", label: "🗞️ Actualités" },
+      { href: "/agenda", label: "📅 Agenda" },
+      { href: "/conseils", label: "🏛️ Conseils" },
+      { href: "/publications", label: "📰 Publications" },
+      { href: "/chronologie", label: "🕐 Chronologie" },
+      { href: "/metropole", label: "🏙️ Métropole" },
+      { href: "/liens", label: "🔗 Liens utiles" },
     ],
   },
   {
     label: "Engagements",
     links: [
-      { href: "/bruz-en-action/programme", label: "📋 Programme" },
-      { href: "/bruz-en-action/promesses", label: "✅ Promesses" },
+      { href: "/programme", label: "📋 Programme" },
+      { href: "/promesses", label: "✅ Promesses" },
     ],
   },
   {
     label: "Qui décide",
     links: [
-      { href: "/bruz-en-action/elus", label: "👥 Élus" },
-      { href: "/bruz-en-action/qui-fait-quoi", label: "🏛️ Qui fait quoi ?" },
+      { href: "/elus", label: "👥 Élus" },
+      { href: "/qui-fait-quoi", label: "🏛️ Qui fait quoi ?" },
     ],
   },
   {
     label: "Connaître Bruz",
     links: [
-      { href: "/bruz-en-action/carte", label: "🗺️ Carte interactive" },
-      { href: "/bruz-en-action/statistiques", label: "📊 Bruz en chiffres" },
-      { href: "/bruz-en-action/histoire", label: "🕰️ Histoire" },
-      { href: "/bruz-en-action/connaitre-bruz", label: "📚 Base de connaissance" },
-      { href: "/bruz-en-action/glossaire", label: "📖 Glossaire" },
-      { href: "/bruz-en-action/dossiers/D05", label: "📁 Quartiers & chantiers" },
+      { href: "/carte", label: "🗺️ Carte interactive" },
+      { href: "/statistiques", label: "📊 Bruz en chiffres" },
+      { href: "/histoire", label: "🕰️ Histoire" },
+      { href: "/connaitre-bruz", label: "📚 Base de connaissance" },
+      { href: "/glossaire", label: "📖 Glossaire" },
+      { href: "/dossiers/D05", label: "📁 Quartiers & chantiers" },
     ],
   },
   {
     label: "Participer",
     links: [
-      { href: "/bruz-en-action/interagir", label: "💬 Interagir" },
-      { href: "/bruz-en-action/coup-de-pouce", label: "🤲 Coup de pouce" },
+      { href: "/interagir", label: "💬 Interagir" },
+      { href: "/coup-de-pouce", label: "🤲 Coup de pouce" },
     ],
   },
 ];
@@ -90,7 +90,7 @@ export default function NavBar() {
     <>
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12 }}>
         {/* Logo */}
-        <a href="/bruz-en-action" style={{ display: "flex", alignItems: "center", textDecoration: "none", flexShrink: 0 }}>
+        <a href="/" style={{ display: "flex", alignItems: "center", textDecoration: "none", flexShrink: 0 }}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={LOGO} alt={association.nom} width={140} height={44}
             style={{ objectFit: "contain", background: "rgba(255,255,255,0.92)", borderRadius: 8, padding: "4px 8px" }} />

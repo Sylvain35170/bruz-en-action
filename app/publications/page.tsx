@@ -8,7 +8,7 @@ export const metadata = {
   openGraph: {
     title: "Publications municipales — Bruz en Action",
     description: "Bruz Mag et Semaine à Bruz : les bulletins d'information officiels de la mairie, classés par date, avec accès direct aux PDF.",
-    url: "https://sylvain35170.github.io/bruz-en-action/publications",
+    url: "https://bruzenaction.fr/publications",
     siteName: "Bruz en Action",
     locale: "fr_FR",
     type: "website",
@@ -51,7 +51,7 @@ export default function Publications() {
           <p style={{ fontSize: 16, color: "rgba(255,255,255,0.75)", maxWidth: 640, lineHeight: 1.7, margin: 0 }}>
             Bruz Mag (bimestriel) et Semaine à Bruz (bimensuel) : les bulletins d&apos;information officiels
             de la mairie, avec accès direct aux PDF. Distincts des séances de conseil municipal, suivies
-            sur la page <a href="/bruz-en-action/conseils" style={{ color: "#fff", textDecoration: "underline" }}>Conseils municipaux</a>.
+            sur la page <a href="/conseils" style={{ color: "#fff", textDecoration: "underline" }}>Conseils municipaux</a>.
           </p>
 
           <div style={{ display: "flex", gap: 24, marginTop: 28, flexWrap: "wrap" }}>

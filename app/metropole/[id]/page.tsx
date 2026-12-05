@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
     openGraph: {
       title: `${dossier.titre} — Bruz en Action`,
       description: dossier.chapeau,
-      url: `https://sylvain35170.github.io/bruz-en-action/metropole/${id}`,
+      url: `https://bruzenaction.fr/metropole/${id}`,
       siteName: "Bruz en Action",
       locale: "fr_FR",
       type: "article",
@@ -71,7 +71,7 @@ export default async function MetropoleDossierPage({ params }: { params: Promise
             <div style={{ display: "flex", gap: 8, marginTop: 20, flexWrap: "wrap" }}>
               <span style={{ fontSize: 12, color: "rgba(255,255,255,0.4)" }}>Dossiers Bruz liés :</span>
               {dossier.lien_dossiers_communaux.map(did => (
-                <a key={did} href={`/bruz-en-action/dossiers/${did}`}
+                <a key={did} href={`/dossiers/${did}`}
                   style={{ fontSize: 12, padding: "3px 10px", background: "rgba(255,255,255,0.1)", color: "#fff", borderRadius: 999, textDecoration: "none", fontWeight: 600 }}>
                   → Dossier {did}
                 </a>

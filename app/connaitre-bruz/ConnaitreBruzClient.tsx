@@ -54,7 +54,7 @@ function buildSections(): Section[] {
         { label: "Liste majoritaire", valeur: gouv.liste_majoritaire },
         { label: "Nombre d'élus", valeur: `${gouv.nombre_elus}`, note: gouv.note },
       ],
-      dossierLien: { href: "/bruz-en-action/elus", label: "Voir tous les élus" },
+      dossierLien: { href: "/elus", label: "Voir tous les élus" },
     },
     {
       id: "education",
@@ -70,7 +70,7 @@ function buildSections(): Section[] {
         { label: "Logement étudiant", valeur: `${edu.enseignement_superieur.logement_etudiant.residences_recensees} résidences`, note: edu.enseignement_superieur.logement_etudiant.note },
         { label: "Projet en cours", valeur: edu.projets[0]?.nom ?? "—", note: `${edu.projets[0]?.statut} — ${edu.projets[0]?.capacite_prevue}` },
       ],
-      dossierLien: { href: "/bruz-en-action/dossiers/D10", label: "Dossier D10 — Offre scolaire" },
+      dossierLien: { href: "/dossiers/D10", label: "Dossier D10 — Offre scolaire" },
     },
     {
       id: "equipements",
@@ -81,7 +81,7 @@ function buildSections(): Section[] {
         { label: "Médiathèque", valeur: eq.mediatheque.nom, note: eq.mediatheque.adresse },
         { label: "Salle de spectacle", valeur: eq.salle_spectacle.nom, note: eq.salle_spectacle.salles.map(s => `${s.nom} (${s.capacite})`).join(" · ") },
       ],
-      dossierLien: { href: "/bruz-en-action/dossiers/D06", label: "Dossier D06 — Piscine de la Conterie" },
+      dossierLien: { href: "/dossiers/D06", label: "Dossier D06 — Piscine de la Conterie" },
     },
     {
       id: "urbanisme",
@@ -92,7 +92,7 @@ function buildSections(): Section[] {
         { label: "Impact scolaire estimé", valeur: urb.zac_multisites.impact_scolaire_estime },
         { label: "Secteurs principaux", valeur: urb.secteurs_principaux.join(", ") },
       ],
-      dossierLien: { href: "/bruz-en-action/dossiers/D02", label: "Dossier D02 — ZAC Multisites" },
+      dossierLien: { href: "/dossiers/D02", label: "Dossier D02 — ZAC Multisites" },
     },
     {
       id: "transports",
@@ -103,7 +103,7 @@ function buildSections(): Section[] {
         { label: "Gares", valeur: tr.ferroviaire.gares.join(", "), note: `${tr.ferroviaire.frequence} — ${tr.ferroviaire.temps_trajet_rennes} jusqu'à Rennes` },
         { label: "Lignes de bus STAR", valeur: tr.bus_star.lignes.map(l => l.ligne).join(", ") },
       ],
-      dossierLien: { href: "/bruz-en-action/dossiers/D01", label: "Dossier D01 — Trambus T4" },
+      dossierLien: { href: "/dossiers/D01", label: "Dossier D01 — Trambus T4" },
     },
     {
       id: "sport",
@@ -114,7 +114,7 @@ function buildSections(): Section[] {
         { label: "Équipements extérieurs", valeur: `${sp.equipements_exterieurs.length}`, note: sp.equipements_exterieurs.join(" · ") },
         { label: "City stade Siméon Beliard", valeur: "démonté en 2026", note: sp.city_stades.simeon_beliard.reconstruction_annoncee },
       ],
-      dossierLien: { href: "/bruz-en-action/dossiers/D24", label: "Dossier D24 — Équipements sportifs" },
+      dossierLien: { href: "/dossiers/D24", label: "Dossier D24 — Équipements sportifs" },
     },
     {
       id: "economie",
@@ -126,7 +126,7 @@ function buildSections(): Section[] {
         { label: "Adjoint vie économique", valeur: eco.adjoint_vie_economique },
         { label: "Vacance commerciale", valeur: eco.vacance_commerciale },
       ],
-      dossierLien: { href: "/bruz-en-action/dossiers/D16", label: "Dossier D16 — Économie locale" },
+      dossierLien: { href: "/dossiers/D16", label: "Dossier D16 — Économie locale" },
     },
     {
       id: "environnement",
@@ -139,7 +139,7 @@ function buildSections(): Section[] {
         { label: "Espaces verts principaux", valeur: env.espaces_verts_principaux.join(", ") },
         { label: "Financement mobilisable", valeur: env.financement },
       ],
-      dossierLien: { href: "/bruz-en-action/dossiers/D13", label: "Dossier D13 — Canicule" },
+      dossierLien: { href: "/dossiers/D13", label: "Dossier D13 — Canicule" },
     },
     {
       id: "culture",
@@ -149,7 +149,7 @@ function buildSections(): Section[] {
         { label: "Manoir de la Noë", valeur: cult.manoir_de_la_noe.occupant, note: cult.manoir_de_la_noe.zone_grise },
         { label: "Guinguette estivale", valeur: cult.manoir_de_la_noe.guinguette },
       ],
-      dossierLien: { href: "/bruz-en-action/dossiers/D11", label: "Dossier D11 — Manoir de la Noë / Plan B" },
+      dossierLien: { href: "/dossiers/D11", label: "Dossier D11 — Manoir de la Noë / Plan B" },
     },
   ];
 }
@@ -256,11 +256,11 @@ export default function ConnaitreBruzClient() {
             <div style={{ fontSize: 12.5, fontWeight: 700, color: "#92400e", marginBottom: 4 }}>💡 Pour les chiffres et séries longues</div>
             <div style={{ fontSize: 13, lineHeight: 1.65, color: "#78350f" }}>
               Population, logement, emploi, finances, santé et sécurité sont détaillés avec graphiques sur{" "}
-              <a href="/bruz-en-action/statistiques" style={{ color: "#78350f", fontWeight: 700 }}>
+              <a href="/statistiques" style={{ color: "#78350f", fontWeight: 700 }}>
                 /statistiques
               </a>{" "}
               — et l'histoire longue de la commune sur{" "}
-              <a href="/bruz-en-action/histoire" style={{ color: "#78350f", fontWeight: 700 }}>
+              <a href="/histoire" style={{ color: "#78350f", fontWeight: 700 }}>
                 /histoire
               </a>
               .

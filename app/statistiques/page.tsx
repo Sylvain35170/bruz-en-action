@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     title: "Bruz en chiffres — statistiques de la commune | Bruz en Action",
     description:
       "Population depuis 1876, logement, emploi, finances communales, santé, sécurité : les chiffres clés de Bruz, sourcés.",
-    url: "https://sylvain35170.github.io/bruz-en-action/statistiques",
+    url: "https://bruzenaction.fr/statistiques",
     siteName: "Bruz en Action",
     locale: "fr_FR",
     type: "website",
@@ -197,7 +197,7 @@ export default function StatistiquesPage() {
             annee={log.annee_reference}
             sourceUrl="https://www.insee.fr/fr/statistiques/2011101?geo=COM-35047"
           />
-          <LienDossier href="/bruz-en-action/dossiers/D02" label="Dossier ZAC Multisites : 1 700 logements d'ici 2035" />
+          <LienDossier href="/dossiers/D02" label="Dossier ZAC Multisites : 1 700 logements d'ici 2035" />
         </section>
 
         {/* ————— Emploi & revenus ————— */}
@@ -216,7 +216,7 @@ export default function StatistiquesPage() {
             annee={emploi.annee_reference}
             sourceUrl="https://www.insee.fr/fr/statistiques/2011101?geo=COM-35047"
           />
-          <LienDossier href="/bruz-en-action/dossiers/D16" label="Dossier Économie locale" />
+          <LienDossier href="/dossiers/D16" label="Dossier Économie locale" />
         </section>
 
         {/* ————— Finances ————— */}
@@ -353,7 +353,7 @@ export default function StatistiquesPage() {
             <Provenance source={ent.source} url={ent.source_url} />
           </div>
 
-          <LienDossier href="/bruz-en-action/dossiers/D03" label="Dossier Finances : les arbitrages du mandat" />
+          <LienDossier href="/dossiers/D03" label="Dossier Finances : les arbitrages du mandat" />
         </section>
 
         {/* ————— Santé ————— */}
@@ -376,7 +376,7 @@ export default function StatistiquesPage() {
             annee={sante.annee_reference}
             sourceUrl={sante.sources[1]}
           />
-          <LienDossier href="/bruz-en-action/dossiers/D15" label="Dossier Offre de soins : médecins, désert médical, et après ?" />
+          <LienDossier href="/dossiers/D15" label="Dossier Offre de soins : médecins, désert médical, et après ?" />
         </section>
 
         {/* ————— Sécurité ————— */}
@@ -396,7 +396,7 @@ export default function StatistiquesPage() {
             annee={2024}
             sourceUrl="https://www.bien-dans-ma-ville.fr/bruz-35047/"
           />
-          <LienDossier href="/bruz-en-action/dossiers/D07" label="Dossier Sécurité et tranquillité publique" />
+          <LienDossier href="/dossiers/D07" label="Dossier Sécurité et tranquillité publique" />
         </section>
 
         {/* ————— Méthodologie ————— */}
@@ -407,7 +407,7 @@ export default function StatistiquesPage() {
             (INSEE, DGFiP, comptes financiers officiels publiés sur Mégalis, annuaires santé). La série de
             population est importée automatiquement depuis le fichier INSEE « Historique des populations
             communales » — chaque bloc affiche sa source et son année de référence. Un chiffre vous semble faux
-            ou dépassé ? <a href="/bruz-en-action/interagir" style={{ color: "#1A4177", fontWeight: 600 }}>Signalez-le nous</a>.
+            ou dépassé ? <a href="/interagir" style={{ color: "#1A4177", fontWeight: 600 }}>Signalez-le nous</a>.
           </p>
           <Provenance source={`Base de connaissance mise à jour le ${bruz._meta.derniere_mise_a_jour}`} />
         </section>

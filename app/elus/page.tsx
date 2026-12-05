@@ -11,7 +11,7 @@ export const metadata = {
   openGraph: {
     title: "Élus municipaux — Bruz en Action",
     description: "Composition du conseil municipal de Bruz 2026-2032 : maire, adjoints, conseillers délégués, opposition.",
-    url: "https://sylvain35170.github.io/bruz-en-action/elus",
+    url: "https://bruzenaction.fr/elus",
     siteName: "Bruz en Action",
     locale: "fr_FR",
     type: "website",
@@ -121,7 +121,7 @@ export default function Elus() {
               )}
 
               <p style={{ margin: "16px 0 0", fontSize: 13 }}>
-                <a href="/bruz-en-action/qui-fait-quoi" style={{ color: "#2563eb", fontWeight: 600, textDecoration: "none" }}>
+                <a href="/qui-fait-quoi" style={{ color: "#2563eb", fontWeight: 600, textDecoration: "none" }}>
                   → Comprendre qui fait quoi : maire, adjoints, conseil, métropole
                 </a>
               </p>

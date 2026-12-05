@@ -3,7 +3,7 @@ import cmsData from "../../../data/cms.json";
 import metaData from "../../../data/meta.json";
 import SiteFooter from "../../../components/SiteFooter";
 
-const LOGO = "/bruz-en-action/logo.png";
+const LOGO = "/logo.png";
 
 type Deliberation = { numero: string; titre: string; vote: string; detail: string; source_url?: string };
 type PointChaud = { sujet: string; tension: string; detail: string };
@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
     openGraph: {
       title,
       description,
-      url: `https://sylvain35170.github.io/bruz-en-action/conseils/${id}`,
+      url: `https://bruzenaction.fr/conseils/${id}`,
       siteName: "Bruz en Action",
       locale: "fr_FR",
       type: "article",
@@ -90,12 +90,12 @@ export default async function SeancePage({ params }: { params: Promise<{ id: str
       <header style={{ background: "linear-gradient(135deg, #0E2F62 0%, #1A4177 100%)", color: "#fff" }}>
         <div style={{ maxWidth: 1120, margin: "0 auto", padding: "16px 24px" }}>
           <div className="bea-cm-header-nav" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12 }}>
-            <a href="/bruz-en-action" style={{ display: "flex", alignItems: "center", gap: 12, textDecoration: "none", flexShrink: 0 }}>
+            <a href="/" style={{ display: "flex", alignItems: "center", gap: 12, textDecoration: "none", flexShrink: 0 }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={LOGO} alt={association.nom} width={120} height={38} style={{ objectFit: "contain", background: "rgba(255,255,255,0.92)", borderRadius: 8, padding: "4px 8px" }} />
             </a>
             <nav style={{ display: "flex", gap: 12, alignItems: "center", flexWrap: "wrap", justifyContent: "flex-end" }}>
-              <a href="/bruz-en-action/conseils" style={{ color: "rgba(255,255,255,0.85)", textDecoration: "none", fontSize: 13, fontWeight: 600, whiteSpace: "nowrap" }}>← Conseils</a>
+              <a href="/conseils" style={{ color: "rgba(255,255,255,0.85)", textDecoration: "none", fontSize: 13, fontWeight: 600, whiteSpace: "nowrap" }}>← Conseils</a>
               {hasHelloAsso && (
                 <a href={contact.hello_asso_url} target="_blank" rel="noopener noreferrer"
                   style={{ padding: "7px 14px", borderRadius: 999, background: "#E8A040", color: "#0E2F62", fontSize: 13, fontWeight: 700, textDecoration: "none", whiteSpace: "nowrap" }}>
@@ -181,14 +181,14 @@ export default async function SeancePage({ params }: { params: Promise<{ id: str
             {/* Navigation prev/next */}
             <div style={{ display: "flex", justifyContent: "space-between", gap: 12, marginTop: 48, paddingTop: 24, borderTop: "1px solid #e2e8f0" }}>
               {prev ? (
-                <a href={`/bruz-en-action/conseils/${prev.id}`}
+                <a href={`/conseils/${prev.id}`}
                   style={{ flex: 1, padding: "14px 16px", background: "#fff", border: "1px solid #e2e8f0", borderRadius: 10, textDecoration: "none", color: "#0f172a" }}>
                   <div style={{ fontSize: 11, color: "#94a3b8", fontWeight: 700, textTransform: "uppercase", marginBottom: 4 }}>← CM précédent</div>
                   <div style={{ fontSize: 14, fontWeight: 600 }}>{prev.titre}</div>
                 </a>
               ) : <div style={{ flex: 1 }} />}
               {next ? (
-                <a href={`/bruz-en-action/conseils/${next.id}`}
+                <a href={`/conseils/${next.id}`}
                   style={{ flex: 1, padding: "14px 16px", background: "#fff", border: "1px solid #e2e8f0", borderRadius: 10, textDecoration: "none", color: "#0f172a", textAlign: "right" }}>
                   <div style={{ fontSize: 11, color: "#94a3b8", fontWeight: 700, textTransform: "uppercase", marginBottom: 4 }}>CM suivant →</div>
                   <div style={{ fontSize: 14, fontWeight: 600 }}>{next.titre}</div>

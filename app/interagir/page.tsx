@@ -9,7 +9,7 @@ export const metadata = {
   openGraph: {
     title: "Interagir avec la mairie — Bruz en Action",
     description: "Vos droits, les canaux officiels, et comment Bruz en Action s'engage avec la municipalité. Bienveillant, sourcé, exigeant.",
-    url: "https://sylvain35170.github.io/bruz-en-action/interagir",
+    url: "https://bruzenaction.fr/interagir",
     siteName: "Bruz en Action",
     locale: "fr_FR",
     type: "website",
@@ -24,7 +24,7 @@ const CANAUX: Section[] = [
     titre: "Assister aux conseils municipaux",
     contenu: "Le conseil municipal, c'est l'endroit où les décisions officielles se prennent et se votent. Les séances sont publiques — n'importe quel habitant peut s'asseoir en tribune et observer. C'est bien plus accessible qu'on ne le pense.",
     detail: "Dates et comptes-rendus disponibles sur notre page Conseils ou sur ville-bruz.fr.",
-    lien: { label: "Voir les CMs →", url: "/bruz-en-action/conseils" },
+    lien: { label: "Voir les CMs →", url: "/conseils" },
   },
   {
     icon: "✉️",

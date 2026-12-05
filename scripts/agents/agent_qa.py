@@ -32,7 +32,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent.parent))
 from utils import check_url_status, fetch, load_json, log, DATA_DIR
 
-BASE_URL = "https://sylvain35170.github.io/bruz-en-action"
+BASE_URL = "https://bruzenaction.fr"
 
 # Pages à tester avec leurs contrôles
 PAGES = [

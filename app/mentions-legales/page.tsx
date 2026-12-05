@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Mentions légales — Bruz en Action",
     description: "Éditeur, directeur de publication, hébergement et données personnelles du site Bruz en Action.",
-    url: "https://sylvain35170.github.io/bruz-en-action/mentions-legales",
+    url: "https://bruzenaction.fr/mentions-legales",
     siteName: "Bruz en Action",
     locale: "fr_FR",
     type: "website",

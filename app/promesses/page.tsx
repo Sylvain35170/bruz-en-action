@@ -12,7 +12,7 @@ export const metadata = {
   openGraph: {
     title: "Suivi des promesses — Bruz en Action",
     description: "Les 50 engagements du programme municipal de Bruz 2026-2032, suivis depuis leur source publique.",
-    url: "https://sylvain35170.github.io/bruz-en-action/promesses",
+    url: "https://bruzenaction.fr/promesses",
     siteName: "Bruz en Action",
     locale: "fr_FR",
     type: "website",
