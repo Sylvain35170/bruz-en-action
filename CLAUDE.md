@@ -5,7 +5,7 @@
 Site citoyen de l'association **Bruz en Action** (loi 1901) — secrétaire : Sylvain Bertrand.
 Objectif : suivre les engagements de la majorité municipale de Bruz (mandat 2026-2032, liste « Un nouvel élan pour Bruz »).
 
-**Déploiement** : GitHub Pages — `https://sylvain35170.github.io/bruz-en-action/`
+**Déploiement** : GitHub Pages sous le domaine `https://bruzenaction.fr/` (domaine OVH de l'association, depuis le 05/12/2026 — DNS : 4 A GitHub sur `@`, CNAME `www` → `sylvain35170.github.io.`, MX OVH intacts). L'ancienne adresse `sylvain35170.github.io/bruz-en-action/` redirige.
 **Repo GitHub** : `https://github.com/Sylvain35170/bruz-en-action`
 **Repo local** : `~/Documents/Dev/bruz-en-action/`
 
@@ -21,7 +21,7 @@ Objectif : suivre les engagements de la majorité municipale de Bruz (mandat 202
 | Pipeline veille | Python — `scripts/agents/` + `run_agents.py` |
 | Déploiement | `npm run build` → dossier `out/` → GitHub Pages |
 
-`basePath` = `/bruz-en-action` — **toujours préfixer les liens internes et assets avec ce basePath.**
+**Pas de `basePath`** (site à la racine du domaine) — liens internes et assets en `/chemin`, **jamais** préfixés par `/bruz-en-action` (ancien préfixe GitHub Pages, retiré le 05/12/2026). URLs absolues : `https://bruzenaction.fr`.
 
 ---
 
@@ -139,7 +139,7 @@ purge auto des événements passés de +30 j) · `agent_dossiers` (hors cron, po
 
 Lancement : `python3 scripts/run_agents.py` (launchd tous les jours 17h).
 Logs : `~/Library/Logs/bruz-en-action-veille.log`.
-Environnement d'exécution : venv dédié `~/.venvs/bruz-en-action/` (voir piège 2026-07-01 ci-dessous — ne pas repointer le plist sur un python homebrew direct ou un venv sous `~/Documents`).
+Environnement d'exécution : venv dédié `~/.venvs/bruz-en-action/` (voir piège 2026-07-01 ci-dessous — ne pas repointer le plist sur un python homebrew direct ou un venv sous `~/Documents`). **Un `brew upgrade` de python@3.14 casse ce venv** (il pointe sur le Cellar de la version patch supprimée — vu le 07/12 : 3.14.5 → 3.14.10) : le recréer avec `scripts/requirements.txt` (commande en tête du fichier), puis `playwright install chromium`.
 
 **Jobs launchd versionnés dans `scripts/launchd/`** (templates + `install.sh`) — c'est la
 source de vérité, plus `~/Library/LaunchAgents/` seul. `bash scripts/launchd/install.sh`
@@ -163,9 +163,11 @@ Convention pour les liens confirmés morts sans alternative trouvée : ajouter `
 
 ### Signalements citoyens — `scripts/agents/agent_signalements.py`
 
-Transforme les emails `[SIGNALEMENT]` reçus sur l'adresse de contact de
-l'association (`meta.json > contact.email` — `sylv.bertrand@gmail.com`, **le
-même compte que `agent_mailer`**, cf. piège 2026-08-26 ci-dessous) en tickets
+Transforme les emails `[SIGNALEMENT]` reçus sur l'adresse des signalements
+(`meta.json > contact.email_signalements` — `sylv.bertrand@gmail.com`, **le
+même compte que `agent_mailer`**, cf. piège 2026-08-26 ci-dessous). Depuis le
+05/12/2026, elle est distincte de l'adresse de contact publique de
+l'association (`contact.email` = `bruzenaction@gmail.com`, relevée par le président, non lue par les agents) en tickets
 dans `scripts/proposals/signalements.json` (gitignoré). Recherche par sujet
 (`subject:"[SIGNALEMENT]"`) — aucun filtre/label Gmail à configurer. Dédoublonnage
 par `message_id` directement dans le registre de tickets ; la boîte Gmail n'est
@@ -202,6 +204,9 @@ jamais déclencher `flow.run_local_server()` sous launchd, cf. incident 6 j du 2
 ---
 
 ## Pièges connus
+### 2026-12-07 — Registre ADS Mégalis : chaque publication supprime la précédente
+- Le registre des autorisations du droit des sols est republié à chaque mise à jour sous un nouvel ID (`Hors_prefecture/2026/<id>/<hash>.pdf`) et l'ancien passe en 404 : le lien du 27/11 (1239190) est mort le 05/12, remplacé par 1244390. **À chaque nouvelle version : remplacer toutes les URL de l'ancienne dans `data/dossiers.json`** (D05, D10, D15, D24) et comparer les décisions plutôt que publier une actu.
+
 ### 2026-11-28 — Dette 2023 affichée à 81 €/hab au lieu de 568 (ratio de note synthétique repris tel quel)
 - Le tableau « ratios » de la note du CFU 2023 (Ville) est incohérent (encours/pop = 81 €, RRF/pop = 2 071 € ⇒ population implicite de 13 200 hab). Repris tel quel, il a produit pendant des mois « dette quasi nulle » et « premier recours à l'emprunt en 2024 » dans D03 et /statistiques. Vrai encours : 11,1 M€ (ROB 2025, DGFiP, OFGL, à l'euro près).
 - **Un chiffre financier ne se publie que recoupé par une 2e source indépendante** (DGFiP `series_dgfip`, OFGL `series_ofgl`, CFU, ROB). `validate_data.validate_finances()` bloque désormais tout écart > 1 % entre DGFiP et OFGL sur la dette, et entre CFU et DGFiP/OFGL sur les grandes masses.
@@ -213,12 +218,3 @@ jamais déclencher `flow.run_local_server()` sous launchd, cf. incident 6 j du 2
 - Pour un acte Mégalis, Haiku ne recevait que le titre et la rubrique : il a présenté un avis de la Ville sur un PPRI comme « révisé par la Ville » et attribué à Rennes Métropole deux délibérations de la Ville, deux rejets décidés sur cette base. Corrigé (0d7a8da) : `agent_megalis.extrait_acte` passe ~1 800 caractères du PDF (`pdftotext`, autour de « délibéré », votes repérés par regex). L'OCR mélange les colonnes : un chiffre peut être mal rattaché (un 3 % d'élu pris pour « la majoration »). **Relire le PDF avant d'accepter une délibération portant un montant ou un vote.**
 - `review_proposals.match_dossier` rattache par mots-clés : refuge LPO et TEN classés en D03 (Finances) à cause des montants en €. À surveiller à chaque revue.
 - Une correction de texte se fait dans `actus.json` ET dans les copies de `dossiers.json` (par `source_url`).
-
-### 2026-11-02 — `agent_enrichissement_cm` recréait la séance `CM-2026-09-23` (doublon du 21/09)
-- `agent_enrichissement_cm` recréait la séance `CM-2026-09-23` (doublon du 21/09) : titre YouTube sans année (« lundi 21 septembre ») → regex en échec → date de publication de la vidéo prise comme date de séance → ID inexistant. Fix 9949ab1 : année facultative (défaut = année de publication) + rapprochement par `youtube_id` avant création. Après une veille manuelle, relire `git diff data/cms.json` avant de committer.
-### 2026-11-02 — Doublon de séance recréé par agent_enrichissement_cm
-Titre YouTube sans année (« lundi 21 septembre ») → la date de publication de la vidéo servait de
-date de séance → ID inexistant (`CM-2026-09-23`) → séance recréée et ré-enrichie à chaque run, puis
-injectée dans les dossiers par `agent_dossiers`. Corrigé (9949ab1) : année par défaut = année de
-publication, rapprochement par `youtube_id` avant création. Après une veille manuelle, relire
-`git diff data/cms.json` avant de committer.

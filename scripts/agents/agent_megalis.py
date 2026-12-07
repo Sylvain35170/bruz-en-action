@@ -26,8 +26,8 @@ from xml.etree import ElementTree
 
 sys.path.insert(0, str(Path(__file__).parent.parent))
 from utils import (
-    DATA_DIR, append_to_queue, fetch, known_ids, known_urls, load_json, log,
-    save_json, stable_id, today,
+    DATA_DIR, append_to_queue, fetch, known_ids, known_urls, load_json, load_registry, log,
+    save_json, save_registry, stable_id, today,
 )
 
 AGENT_NAME = "megalis"
@@ -74,6 +74,8 @@ VOTE_RE = re.compile(
 # « délibéré » seul suffit : « après en avoir » est parfois séparé de lui par du texte
 # d'une autre colonne. « délibération(s) » ne correspond pas (terminaison différente).
 MARQUEUR_RE = re.compile(r"d[ée]lib[ée]r[ée]\b", re.I)
+# Identifiant préfecture, en tête du PDF : « 035-213500473-20261116-26_11_13A-DE ».
+NUM_ACTE_RE = re.compile(rf"\b{SIREN_BRUZ}-(\d{{8}})-(?:20(?=\d\d_))?(\d+(?:_\d+)+)([A-Z]?)-DE\b")
 
 
 def parse_youtube_rss(content: bytes) -> list[dict]:
@@ -189,8 +191,21 @@ def extrait_depuis_texte(texte: str) -> str:
     return prefixe + corps
 
 
-def extrait_acte(url: str) -> str:
-    """Télécharge le PDF d'un acte et retourne son extrait ('' si échec : jamais bloquant)."""
+def cle_acte(texte: str) -> str:
+    """Clé « séance-numéro » d'une délibération, commune à ses retransmissions ('' si absente).
+
+    Un acte retransmis à la préfecture change d'URL et d'identifiant, pas de
+    numéro : `26_11_13` puis `26_11_13A`, `26_11_6` puis `2026_11_06`. Le suffixe
+    R (« erreur de plume ») signale une rectification : jamais un doublon.
+    """
+    m = NUM_ACTE_RE.search(texte)
+    if not m or m.group(3) == "R":
+        return ""
+    return m.group(1) + "-" + "_".join(str(int(n)) for n in m.group(2).split("_"))
+
+
+def texte_acte(url: str) -> str:
+    """Télécharge le PDF d'un acte et retourne son texte brut ('' si échec : jamais bloquant)."""
     r = fetch(url, timeout=PDF_TIMEOUT_S)
     if r is None or not r.content.startswith(b"%PDF"):
         return ""
@@ -203,7 +218,19 @@ def extrait_acte(url: str) -> str:
     except (OSError, subprocess.TimeoutExpired) as e:
         log(f"Mégalis : pdftotext indisponible ou trop lent ({e})", "WARN")
         return ""
-    return extrait_depuis_texte(res.stdout) if res.returncode == 0 else ""
+    return res.stdout if res.returncode == 0 else ""
+
+
+def _ecarter_retransmission(item: dict, jumeau: dict) -> None:
+    """Inscrit l'acte au registre en rejected : tracé, et plus jamais re-téléchargé."""
+    reg = load_registry()
+    reg["items"].append({
+        **item, "statut": "rejected",
+        "motif_rejet": f"acte retransmis, déjà publié ({jumeau.get('id', '')})",
+        "first_seen": today(), "decided_at": today(), "mailed_at": None,
+    })
+    save_registry(reg)
+    log(f"  Acte retransmis, déjà publié — écarté : {item['titre'][:70]}", "INFO")
 
 
 def scan_actes_megalis() -> int:
@@ -263,18 +290,43 @@ def scan_actes_megalis() -> int:
 
     # Texte des actes pour la sélection, dans un budget de temps borné (un acte
     # sans extrait reste valide : la sélection est alors prévenue qu'elle n'a que le titre).
-    debut, n_extraits = time.monotonic(), 0
+    debut, n_extraits, n_retransmis = time.monotonic(), 0, 0
+    # Retransmissions : écartées seulement si le jumeau est ACCEPTÉ. Un jumeau rejeté
+    # ne suffit pas : la promesse de bail ZH59 (séance du 21/09) a été rejetée en
+    # première version puis acceptée une fois retransmise. Le texte des jumeaux n'est
+    # lu que pour les séances concernées, et une seule fois par run.
+    acceptes = [i for i in load_registry()["items"]
+                if i.get("statut") == "accepted" and "/Deliberation/" in i.get("source_url", "")]
+    cles_par_date: dict[str, dict[str, dict]] = {}
+    a_garder = []
     for item in nouveaux:
         if time.monotonic() - debut > PDF_BUDGET_S:
             log("Mégalis : budget PDF épuisé — actes restants sans extrait.", "WARN")
+            a_garder.extend(nouveaux[len(a_garder) + n_retransmis:])
             break
-        extrait = extrait_acte(item["source_url"])
+        texte = texte_acte(item["source_url"])
+        cle = cle_acte(texte)
+        if cle:
+            seance = item["date"]
+            if seance not in cles_par_date:
+                cles_par_date[seance] = {
+                    k: i for i in acceptes if i.get("date") == seance
+                    and (k := cle_acte(texte_acte(i["source_url"])))
+                }
+            jumeau = cles_par_date[seance].get(cle)
+            if jumeau:
+                _ecarter_retransmission(item, jumeau)
+                n_retransmis += 1
+                continue
+        a_garder.append(item)
+        extrait = extrait_depuis_texte(texte)
         if extrait:
             item["texte_extrait"] = extrait
             n_extraits += 1
-    log(f"Mégalis : texte extrait pour {n_extraits}/{len(nouveaux)} acte(s).", "INFO")
+    log(f"Mégalis : texte extrait pour {n_extraits}/{len(a_garder)} acte(s), "
+        f"{n_retransmis} retransmission(s) écartée(s).", "INFO")
 
-    n = append_to_queue(nouveaux)
+    n = append_to_queue(a_garder)
     log(f"Mégalis : {n} acte(s) officiel(s) → queue", "OK")
     return n
 
