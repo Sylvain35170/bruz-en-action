@@ -74,7 +74,7 @@ TICKETS_FILE = Path(__file__).parent.parent / "proposals" / "signalements.json"
 # Doit rester synchro avec components/SignalementButton.tsx — pas de constante
 # partagée possible (Python / TypeScript), donc à mettre à jour des deux côtés
 # si le template du bouton change un jour.
-GMAIL_QUERY = 'subject:"[SIGNALEMENT]"'
+GMAIL_QUERY = 'subject:"[SIGNALEMENT]"'  # pré-filtre large : crochets ignorés, re-filtré dans scan()
 TYPES = [
     "Inexactitude ou imprécision",
     "Promesse manquante",
@@ -282,6 +282,13 @@ def scan() -> bool:
             continue
 
         headers = {h["name"]: h["value"] for h in msg.get("payload", {}).get("headers", [])}
+        # La recherche Gmail ignore les crochets : `subject:"[SIGNALEMENT]"`
+        # remonte tout sujet contenant le mot « signalement » (ex. l'accusé de
+        # réception du Guichet numérique de Rennes, 07/12/2026). Seuls les mails
+        # du bouton du site portent le préfixe littéral — y compris en réponse
+        # (« Re: [SIGNALEMENT] … »).
+        if "[SIGNALEMENT]" not in headers.get("Subject", "").upper():
+            continue
         corps = _extraire_corps(msg.get("payload", {}))
         champs = parser_corps(corps)
 
