@@ -1,9 +1,14 @@
-requests>=2.31
-beautifulsoup4>=4.12
-pdfplumber>=0.10
-anthropic>=0.40
-youtube-transcript-api>=1.0
-browser_cookie3>=0.19
-google-auth>=2.35
-google-auth-oauthlib>=1.2
-google-api-python-client>=2.150
+# Dépendances du venv dédié ~/.venvs/bruz-en-action (veille + linkcheck launchd)
+# Recréer : python3.14 -m venv --copies ~/.venvs/bruz-en-action && pip install -r scripts/requirements.txt && python -m playwright install chromium
+anthropic==0.115.0
+beautifulsoup4==4.15.0
+browser_cookie3==0.20.1
+google_api_python_client==2.198.0
+google_auth_httplib2==0.4.0
+google_auth_oauthlib==1.4.0
+openpyxl==3.1.5
+pdfplumber==0.11.10
+pillow==12.2.0
+playwright==1.61.0
+requests==2.34.2
+youtube_transcript_api==1.2.4
