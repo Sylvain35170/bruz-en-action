@@ -2618,14 +2618,14 @@
       "categorie": "Santé",
       "statut": "en_cours",
       "featured": false,
-      "last_activity": "2026-12-05",
+      "last_activity": "2026-12-06",
       "date_ouverture": "2026-06-28",
-      "chapeau": "Bruz grandit vite — 20 000 habitants aujourd'hui, 1 700 logements de plus à venir. Mais l'offre médicale suit-elle ? Très peu de spécialistes en ville, pas de maison de santé pluriprofessionnelle labellisée, et un programme municipal qui ne mentionne pas l'accès aux soins. Un pôle santé privé d'une quarantaine de professionnels est annoncé rue de Gavrinis pour septembre 2027. Ce dossier suit ce que les Bruzois peuvent ou ne peuvent pas trouver chez eux.",
+      "chapeau": "Bruz grandit vite — 20 000 habitants aujourd'hui, 1 700 logements de plus à venir. Mais l'offre médicale suit-elle ? Une poignée de spécialistes seulement, pas de maison de santé pluriprofessionnelle labellisée, et un programme municipal qui ne mentionne pas l'accès aux soins. Un pôle santé privé d'une quarantaine de professionnels est annoncé rue de Gavrinis pour septembre 2027. Ce dossier suit ce que les Bruzois peuvent ou ne peuvent pas trouver chez eux.",
       "ce_quon_sait": [
         "Bruz compte environ 25 médecins généralistes pour ~20 000 habitants (source : Doqi.fr / Ameli annuaire santé) — soit ~125 médecins pour 100 000 hab, sous la moyenne nationale (~148/100 000 selon Drees 2023)",
         "Principaux cabinets : Cabinet Vert Buisson (2 place du Vert Buisson, tél. 02 22 91 06 30), SCM Bruz Médical (54 av. Alphonse Legault, tél. 02 99 52 65 25), cabinets rue de Gavrinis et rue Chateaubriand",
         "Quasi-totalité des généralistes en secteur 1 (tarifs conventionnés Sécurité sociale) — une seule praticienne non conventionnée recensée",
-        "L'offre de spécialistes à Bruz même est très limitée : cardiologie, ophtalmologie ou pédiatrie se consultent à Rennes (8-15 km). Des annuaires signalent quelques praticiens dans la ZAC de Ker Lann (dont une dermatologue) — recensement à vérifier",
+        "Quelques spécialistes exercent à Bruz : une dermatologue dans la ZAC de Ker Lann et un ophtalmologue à temps partiel rue du Petit-Bé. D'autres apparaissent dans des annuaires (dermatologie, psychiatrie, radiologie) mais leur présence reste à confirmer. Aucun cardiologue, pédiatre ni gynécologue n'a été trouvé : pour ces spécialités, il faut aller à Rennes (8-15 km)",
         "Aucune maison de santé pluriprofessionnelle (MSP) labellisée par l'ARS n'est identifiée sur la commune à ce jour",
         "6 pharmacies en ville, 10 cabinets infirmiers répertoriés par la mairie",
         "La page santé de la mairie invite les praticiens à s'inscrire par mail (infocom@ville-bruz.fr) — indicateur d'un annuaire géré de façon passive, potentiellement incomplet",
@@ -2707,6 +2707,14 @@
         {
           "label": "Le Moniteur — Ille-et-Vilaine : création d'une maison de santé à Bruz",
           "url": "https://www.lemoniteur.fr/bretagne/ille-et-vilaine/ille-et-vilaine-creation-dune-maison-de-sante-a-bruz.6SBHRY3PGJGFXGJ2I5BRK7ADXA.html"
+        },
+        {
+          "label": "PagesJaunes — Dr Véronique Belot, dermatologue, ZAC de Ker Lann (fiche mise à jour le 04/12/2026)",
+          "url": "https://www.pagesjaunes.fr/pros/53805675"
+        },
+        {
+          "label": "lemedecin.fr — Dr Pierre-Damien Zongo, ophtalmologue, rue du Petit-Bé",
+          "url": "https://lemedecin.fr/bruz/cabinet-du-dr-pierre-damien-zongo/0550a87ada7ec5186217492720c08e3f/vpro/"
         }
       ],
       "actus_recentes": [
