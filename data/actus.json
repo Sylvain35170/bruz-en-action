@@ -5,6 +5,50 @@
   },
   "actus": [
     {
+      "id": "analyse-rave-bonna-sabla-2026-12",
+      "titre": "Rave-party dans l'ancienne usine Bonna Sabla : ce qui s'est passé le week-end du 5-6 décembre",
+      "source_url": "https://www.ille-et-vilaine.gouv.fr/Actualites/Espace-presse/Communiques-de-presse/2026/Rassemblement-musical-interdit-en-cours-a-Bruz",
+      "source_label": "Préfecture d'Ille-et-Vilaine",
+      "date": "2026-12-07",
+      "type": "analyse",
+      "dossier": "D22",
+      "detail": "Dans la nuit du 5 au 6 décembre, une rave-party non autorisée a réuni entre 500 et 800 personnes dans l'ancienne usine Bonna Sabla, à l'arrêt depuis février. Bilan : sept gardes à vue, plus de 400 verbalisations, matériel saisi. Le terrain appartient à Rennes Métropole ; la commune a porté plainte.",
+      "resume": "Rave-party non autorisée dans la friche Bonna Sabla (avenue Lavoisier) dans la nuit du 5 au 6 décembre 2026 : 500 à 800 participants selon les sources, sept gardes à vue, plus de 400 verbalisations, platines et groupe électrogène saisis. La préfète et le maire se sont rendus sur place.",
+      "contenu": {
+        "intro": "Le week-end des Trans Musicales, une autre fête s'est invitée à Bruz, sans autorisation. Dans la nuit du samedi 5 au dimanche 6 décembre, plusieurs centaines de personnes ont investi l'ancienne usine Bonna Sabla, au nord de la commune. Voici ce que l'on sait, en recoupant le communiqué de la préfecture et les articles parus depuis.",
+        "sections": [
+          {
+            "titre": "Une usine fermée, forcée dans la nuit",
+            "contenu": "Le rassemblement est signalé samedi soir, vers 21 h 50. Les organisateurs forcent les barrières du site puis l'entrée de l'usine, et installent un mur de son à l'intérieur. La fête démarre vraiment dans la nuit, vers 2 heures du matin dimanche, et la musique résonne une bonne partie de la nuit.\n\nLe lieu n'a pas été choisi au hasard : l'usine de béton préfabriqué Bonna Sabla, installée avenue Lavoisier depuis 1966-1967 (elle a notamment fabriqué les voussoirs des tunnels du métro rennais), est à l'arrêt depuis fin février 2026. Le site est vide, et la préfecture le décrit comme dépourvu de tout dispositif de sécurité et de secours."
+          },
+          {
+            "titre": "Entre 500 et 800 participants",
+            "contenu": "Les chiffres varient selon les sources. La préfecture parle de « plusieurs centaines » de personnes. Rennes Infos Autrement a recensé environ 200 véhicules et 500 participants ; ICI (ex-France Bleu) évoque environ 800 personnes au plus fort de la nuit.\n\nLes premiers gendarmes arrivés sur place ont été pris à partie. Le groupement de gendarmerie d'Ille-et-Vilaine, renforcé par des gendarmes mobiles, a ensuite bouclé les abords et contrôlé les participants. Les contrôles des personnes quittant les lieux se sont ensuite déroulés dans le calme. Le son a été coupé dimanche vers 17 h, et les gendarmes ont évacué la cinquantaine de personnes encore présentes. Côté voisinage, une vingtaine d'appels de riverains pour nuisances sonores ont été enregistrés."
+          },
+          {
+            "titre": "Le bilan : sept gardes à vue, plus de 400 verbalisations",
+            "contenu": "Selon le bilan relayé par la presse, sept personnes ont été placées en garde à vue : quatre pour l'organisation d'un rassemblement musical interdit, trois participants pour détention de stupéfiants. Deux autres personnes seront convoquées par la justice. Plus de 400 participants ont été verbalisés, et le matériel a été saisi, notamment les platines et un groupe électrogène ; les enceintes laissées sur place seront traitées comme des déchets.\n\nLa préfecture rappelle qu'organiser ce type de rassemblement est puni de deux ans d'emprisonnement et de 30 000 € d'amende, et que la simple participation est elle aussi verbalisée."
+          },
+          {
+            "titre": "Ce qu'a fait la commune",
+            "contenu": "Dimanche matin, la préfète de Bretagne, Emmanuelle Dubée, et le maire, Jean-René Houssin, se sont rendus sur place pour évaluer la situation et soutenir les gendarmes. Le maire a pris un arrêté interdisant les rencontres sportives prévues au complexe Siméon-Béliard, à quelques mètres de l'usine, pour éviter toute confrontation et permettre la sécurisation du site. Le terrain appartenant à Rennes Métropole, la commune a porté plainte : « Le terrain étant la propriété de la Métropole, nous avons porté plainte », a indiqué le maire à Ouest-France. L'éclairage public a été laissé allumé pour permettre aux participants de partir en sécurité.\n\nÀ ce stade, aucune source ne fait état de blessés ni ne chiffre les dégâts sur le site."
+          },
+          {
+            "titre": "Et maintenant ? La question de la friche",
+            "contenu": "Cet épisode remet en lumière une question que suit notre dossier sur la friche Bonna Sabla : que va devenir ce site industriel de 9 hectares, vide depuis la fermeture de l'usine ? Aucun projet n'a été annoncé et aucune décision publique n'a été prise à ce jour. Un grand site inoccupé, facile d'accès, peut à nouveau attirer ce type de rassemblement : sa sécurisation, puis son avenir, méritent une réponse rapide. Le maire l'a rappelé : le terrain est la propriété de Rennes Métropole, qui a donc la main sur sa protection comme sur son devenir.\n\nRestent aussi à connaître : l'état du site après la fête, qui prendra en charge le nettoyage, et les suites judiciaires données aux gardes à vue."
+          }
+        ],
+        "sources": [
+          "Préfecture d'Ille-et-Vilaine — communiqué « Rassemblement musical interdit en cours à Bruz » (06/12/2026)",
+          "Ouest-France — « Ils se sont installés dans la nuit » : une rave party avec plus de 500 personnes (06/12/2026)",
+          "ICI (ex-France Bleu) — « Une rave party installée à Bruz, au sud de Rennes » (06/12/2026)",
+          "Rennes Infos Autrement — « Bruz : 500 personnes dans une rave-party » et « Rave-party à Bruz : sept gardes à vue et plus de 400 personnes verbalisées » (06/12/2026)",
+          "France 3 Bretagne — « Rave party dans une ancienne usine de Bruz » (06/12/2026)",
+          "Seven Radio (07/12/2026)"
+        ]
+      }
+    },
+    {
       "id": "of-c1a6185c",
       "titre": "Bruz. Une nouvelle boulangerie avenue du Général-de-Gaulle",
       "date": "2026-12-02",
