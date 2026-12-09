@@ -147,6 +147,25 @@ régénère et recharge les 2 jobs (veille 17h, linkcheck lundi 8h). Le run est 
 `perl alarm 1800` (backstop 30 min) + watchdog SIGALRM par agent (300 s) dans
 `run_agents.py` — cf. piège du blocage 6 jours (26/08 → 01/09).
 
+### Récap des publications au bureau — `scripts/recap_publications.py` (depuis le 08/12)
+
+Convention « on prépare le récap », **après** revue de la veille → commit + push → déploiement :
+1. `python3 scripts/recap_publications.py` : liste ce qui est en ligne et pas encore annoncé
+   (articles, nouveaux dossiers, dossiers modifiés hors champs auto `actus_recentes`/`last_activity`,
+   brèves), et vérifie que le déploiement du HEAD poussé a réussi. Rien de nouveau → pas de mail.
+2. Claude rédige le mail : résumé + lien par publication (dossiers cités « D15 — titre »),
+   **questions que l'on pourrait poser aux élus** (demandes d'information, sans reproche),
+   **propositions de posts** Facebook/Instagram. Une modif purement technique (lien de registre
+   remplacé) ne s'annonce pas.
+3. Texte brut affiché, envoi **uniquement sur le « go » de Sylvain** — connecteur Gmail perso,
+   à Naoufal et Gilbert (adresses dans `~/.shared-context/annuaire.md`). Jamais d'envoi automatique.
+4. Après envoi : `--mark-sent`. État local dans `scripts/proposals/recap_state.json` (gitignoré).
+
+**Ton des posts : systématiquement positif** (consigne du 08/12) — on informe, on met en avant
+la bonne nouvelle ; pas de question piège (« qu'a fait la commune ? »), pas de constat de manque,
+pas de polémique. Les questions critiques vont dans la section « questions aux élus », jamais
+dans les posts.
+
 ### Validation données — `scripts/validate_data.py`
 
 Garde-fou avant commit et en CI (step avant `npm run build` dans `deploy.yml`) :
