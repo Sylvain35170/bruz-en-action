@@ -3,7 +3,7 @@
 ## 🔴 En cours
 
 - [ ] **Bascule bruzenaction.fr (05/12)** — DNS OVH, code (38fe760) et domaine GitHub Pages faits ; déploiement OK, certificat HTTPS approuvé et HTTPS forcé. Reste : (1) attendre que l'apex résolve partout vers GitHub (cache DNS ~1 h) ; (2) passe navigateur sur `https://bruzenaction.fr` (nav, carte, images, bouton Signaler) ; (3) **renouvellement du domaine affiché « Aucune »** dans le manager OVH — voir avec le président et activer le renouvellement auto ; (4) mettre à jour les liens publiés ailleurs (Facebook, Instagram, signatures, `meta.json`). **07/12 : depuis le Mac, l'apex coupe la connexion TLS (curl + Chrome), alors que DNS et certificat GitHub sont bons** — proxy auto (wpad) du réseau ? Vérifier sur téléphone en 4G, notamment `/articles/analyse-rave-bonna-sabla-2026-12`.
-- [ ] **Veille du 09/12 17h à vérifier** — accès disque du nouveau venv rétabli le 09/12 (cookies Chrome OK sous launchd en test) : confirmer dans le log que `agent_ouestfrance` lit les cookies sur un vrai run, puis supprimer `~/.venvs/bruz-en-action.cassé-3.14.5` (demander avant).
+- [ ] **Veille du 10/12 17h à vérifier** — cookies Ouest-France OK sous launchd sur un vrai run (09/12 20h04, jobs passés sur `bin/python`, d9c9c1c) : confirmer que le run part seul à 17h, puis supprimer `~/.venvs/bruz-en-action.cassé-3.14.5` (demander avant).
 
 *(rien — l'audit site fond & forme, `AUDIT_SITE_2026-07.md`, est terminé : lots 1 à 4 tous livrés, dernier en date le 17/07 avec `/histoire`, `/connaitre-bruz` et `/glossaire`. Détail dans le git log.)*
 
