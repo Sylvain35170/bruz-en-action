@@ -11,7 +11,9 @@
 #     └── uninstall.sh
 #
 # Les templates contiennent 3 placeholders substitués ici :
-#   __VENV_PYTHON__  → python du venv dédié (~/.venvs/bruz-en-action/bin/python3)
+#   __VENV_PYTHON__  → python du venv dédié (~/.venvs/bruz-en-action/bin/python)
+#                      bin/python et non bin/python3 : l'Accès complet au disque
+#                      (cookies Chrome) est accordé à ce chemin-là précisément.
 #   __REPO__         → racine du dépôt (déduite de l'emplacement de ce script)
 #   __HOME__         → $HOME
 #
@@ -23,7 +25,7 @@ set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO="$(cd "$SCRIPT_DIR/../.." && pwd)"
-VENV_PYTHON="$HOME/.venvs/bruz-en-action/bin/python3"
+VENV_PYTHON="$HOME/.venvs/bruz-en-action/bin/python"
 LAUNCH_AGENTS="$HOME/Library/LaunchAgents"
 GUI="gui/$(id -u)"
 
