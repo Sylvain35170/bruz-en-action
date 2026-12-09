@@ -3087,47 +3087,71 @@
     },
     {
       "id": "D22",
-      "titre": "Friche Bonna Sabla : une usine ferme, un foncier de 9 hectares se libère à Bruz",
+      "titre": "Friche Bonna Sabla : la Métropole rachète l'usine, que vont devenir ses 9 hectares ?",
       "categorie": "Urbanisme",
       "statut": "en_cours",
       "featured": true,
       "last_activity": "2026-10-30",
       "date_ouverture": "2026-07-17",
-      "chapeau": "L'usine Bonna Sabla (béton préfabriqué), implantée depuis 1966 dans la zone d'activités de la Bihardais, a fermé au printemps 2026. Une trentaine de salariés licenciés, un foncier industriel important libéré au nord de la commune. Ce dossier suit ce que ce site va devenir — et qui en décidera.",
+      "chapeau": "L'usine Bonna Sabla (béton préfabriqué), implantée depuis 1966 dans la zone d'activités de la Bihardais, est à l'arrêt depuis fin février 2026. Une trentaine de salariés licenciés. Rennes Métropole a racheté le site, par l'intermédiaire de l'Établissement public foncier de Bretagne, pour y accueillir des entreprises : plus de 150 emplois sont visés. Ce dossier suit la reconversion du site, et sa sécurisation en attendant.",
       "ce_quon_sait": [
         "Bonna Sabla (groupe Vicat/Consolis) fabriquait des structures en béton préfabriqué (canalisations, ouvrages d'assainissement) depuis son implantation en 1966-1967 dans la ZA de la Bihardais, au nord de Bruz",
-        "Fermeture décidée par Vicat dès 2023 dans le cadre d'une restructuration de groupe (3 usines fermées, 90 postes supprimés au global) — fermeture effective au printemps 2026",
+        "Fermeture décidée par Vicat dès 2023 dans le cadre d'une restructuration de groupe (3 usines fermées, 90 postes supprimés au global) — production arrêtée fin février 2026, outil de production démonté",
         "Quasi-totalité de la trentaine de salariés du site de Bruz licenciée, certains avec plus de 30 ans d'ancienneté (source : Ouest-France Entreprises, Lutte Ouvrière)",
-        "Le foncier de l'usine est mis en vente et suscite de l'intérêt (formulation Ouest-France : le foncier \"aiguise les appétits\")",
+        "Mis en vente au printemps 2026 (Ouest-France, 21/04/2026), le site a été racheté par Rennes Métropole, par l'intermédiaire de l'Établissement public foncier (EPF) de Bretagne, pour environ 8 M€. Objectif annoncé : y accueillir plusieurs entreprises, pour 165 à 171 emplois selon les estimations (Ouest-France, 04/06/2026). La date de l'acte et le prix définitif restent à confirmer dans les délibérations",
         "La ZA de la Bihardais (39,45 ha) est l'une des 4 zones d'activités économiques du nord de Bruz (avec Massue, Éperon, Champ Niguel), regroupant une quarantaine d'entreprises (logistique, matériaux de construction, recyclage)",
-        "Un dossier de workshop prospectif IAUR (\"BRUZ'IN — ZAE 2050\", février 2026) étudie l'avenir de ces 4 zones à horizon 2050 : le document confirme que le secteur est inscrit comme \"secteur préemptable\" dans le PLU et le SCoT, et envisage — en dernier recours après l'acquisition amiable et le droit de préemption urbain (DPU) — une procédure d'expropriation ciblant \"principalement la parcelle de l'usine Bonna Sabla\", pour préparer sa reconversion en \"parc écologique\" (coworking, restauration, espaces bien-être)",
-        "Important : ce document IAUR est un exercice prospectif d'étudiants/professionnels de l'urbanisme (workshop, horizon 2050) — ce n'est ni une délibération, ni une décision engagée par Rennes Métropole ou la commune. Aucune préemption n'a été confirmée à ce jour sur le site Bonna Sabla : la recherche sur les délibérations Mégalis (commune de Bruz) ne fait remonter aucun acte mentionnant Bonna Sabla ou une procédure de préemption/expropriation sur ce site"
+        "Un workshop prospectif de l'IAUR (\"BRUZ'IN — ZAE 2050\", février 2026) avait imaginé une reconversion en \"parc écologique\" (coworking, restauration, espaces bien-être), en passant si besoin par la préemption ou l'expropriation de la parcelle de l'usine",
+        "Ce document IAUR est un exercice d'étudiants et de professionnels de l'urbanisme, pas une décision. Le rachat par la Métropole rend la préemption sans objet, et le projet annoncé est d'abord économique (accueil d'entreprises)",
+        "Dans la nuit du 5 au 6 décembre 2026, une rave-party non autorisée a réuni plusieurs centaines de personnes dans l'usine vide. Le maire a rappelé que le terrain est la propriété de la Métropole ; la commune a porté plainte (Ouest-France, 06/12/2026)"
       ],
       "qui_decide": [
         {
           "nom": "Rennes Métropole",
-          "role": "Titulaire du droit de préemption urbain (DPU) sur les secteurs inscrits au PLUi/SCoT — peut le déléguer à la commune ou à un aménageur",
+          "role": "Propriétaire du site (rachat via l'EPF de Bretagne) — décide de sa reconversion, de sa sécurisation et du choix des entreprises accueillies",
           "niveau": "metropole"
         },
         {
+          "nom": "Établissement public foncier de Bretagne",
+          "role": "A porté l'acquisition du foncier pour le compte de la Métropole",
+          "niveau": "autre"
+        },
+        {
           "nom": "Mairie de Bruz",
-          "role": "Peut être délégataire du DPU sur son territoire — aucune décision publique à ce jour sur le site Bonna Sabla",
+          "role": "Donne son avis sur le projet et exerce la police du maire (sécurité, arrêtés) ; a porté plainte après la rave-party de décembre 2026",
           "niveau": "commune"
         },
         {
           "nom": "Territoires Rennes",
-          "role": "Aménageur public accompagnant Rennes Métropole et les communes sur les opérations de restructuration des zones d'activités (dont la Bihardais)",
+          "role": "Aménageur public accompagnant Rennes Métropole et les communes sur la restructuration des zones d'activités (dont la Bihardais)",
           "niveau": "metropole"
         }
       ],
-      "decisions": [],
+      "decisions": [
+        {
+          "date": "2026-06-04",
+          "description": "Rachat du site Bonna Sabla par Rennes Métropole via l'EPF de Bretagne, environ 8 M€, pour y accueillir des entreprises (plus de 150 emplois visés) — annoncé par Ouest-France le 04/06/2026 ; acte et date de signature à retrouver",
+          "source_url": "https://www.ouest-france.fr/bretagne/rennes-35000/rennes-metropole-rachete-un-site-industriel-a-larret-pour-8-m-euros-et-vise-la-creation-de-plus-de-150-emplois-151b9762-5ff1-11f1-b0fc-ddf25559701c"
+        }
+      ],
       "ce_quon_suit": [
-        "Une délibération de Rennes Métropole ou de la commune de Bruz sur l'exercice effectif du droit de préemption urbain (DPU) ou une procédure d'expropriation visant la parcelle Bonna Sabla",
-        "La suite donnée au scénario \"parc écologique\" esquissé par le workshop IAUR — reste-t-il une hypothèse d'étude ou est-il repris dans une démarche officielle (ZAC, étude opérationnelle) ?",
-        "Le prix et l'acquéreur effectif du foncier une fois la vente réalisée",
-        "L'intégration éventuelle du site dans la réflexion multisites plus large de Rennes Métropole/Territoires Rennes sur les ZAE Massue-Éperon-Bihardais-Champ Niguel"
+        "L'acte de rachat (délibération de Rennes Métropole ou de l'EPF de Bretagne) : date, prix définitif, conditions de portage",
+        "Le projet de reconversion : calendrier, entreprises retenues, nombre d'emplois réellement créés",
+        "La sécurisation du site vide après la rave-party de décembre 2026, et la prise en charge du nettoyage",
+        "L'intégration du site dans la réflexion d'ensemble de Rennes Métropole et Territoires Rennes sur les zones d'activités Massue-Éperon-Bihardais-Champ Niguel"
       ],
       "sources": [
+        {
+          "label": "Ouest-France — « Rennes Métropole rachète un site industriel à l'arrêt pour 8 M€ et vise la création de plus de 150 emplois » (04/06/2026)",
+          "url": "https://www.ouest-france.fr/bretagne/rennes-35000/rennes-metropole-rachete-un-site-industriel-a-larret-pour-8-m-euros-et-vise-la-creation-de-plus-de-150-emplois-151b9762-5ff1-11f1-b0fc-ddf25559701c"
+        },
+        {
+          "label": "Ouest-France — « Cette entreprise historique, qui a aidé à construire le métro, ferme et vend son juteux foncier » (21/04/2026)",
+          "url": "https://www.ouest-france.fr/economie/entreprises/cette-entreprise-historique-qui-a-aide-a-construire-le-metro-ferme-et-vend-son-juteux-foncier-au-sud-de-rennes-078d2508-3d95-11f1-ac09-2dd9a94cc119"
+        },
+        {
+          "label": "Bruz en Action — Rave-party dans l'ancienne usine Bonna Sabla (07/12/2026)",
+          "url": "/articles/analyse-rave-bonna-sabla-2026-12"
+        },
         {
           "label": "Ouest-France Entreprises — annonce de la fermeture, foncier en vente",
           "url": "https://www.facebook.com/OuestFranceEntreprises/posts/lentreprise-bonna-sabla-va-fermer-%C3%A0-bruz-au-sud-de-rennes-elle-avait-notamment-p/1717256519837189/"
@@ -3167,7 +3191,7 @@
         "friche Bonna Sabla",
         "zone Bihardais",
         "reconversion industrielle",
-        "préemption",
+        "EPF Bretagne",
         "foncier économique"
       ]
     },
