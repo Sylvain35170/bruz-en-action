@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-04",
+    "last_updated": "2026-12-09",
     "source": "Ville de Bruz, Grand Logis, Handisport, Les Trans"
   },
   "evenements": [
@@ -113,160 +113,6 @@
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie",
       "date_fin": "2026-11-27"
-    },
-    {
-      "id": "agenda-b1060e21",
-      "titre": "Semaine Haïtienne : vente du Gâteau Patate",
-      "date": "2026-10-31",
-      "categorie": "Association",
-      "lien": "https://www.ville-bruz.fr/agenda/semaine-haitienne-vente-du-gateau-patate/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie",
-      "date_fin": "2026-11-07"
-    },
-    {
-      "id": "agenda-33113fe5",
-      "titre": "Lecture musicale",
-      "date": "2026-11-04",
-      "categorie": "Médiathèque",
-      "lien": "https://www.ville-bruz.fr/agenda/lecture-musicale-et-cine-gouter/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-481d83f8",
-      "titre": "Ciné-goûter « au paradis »",
-      "date": "2026-11-04",
-      "categorie": "Mortel !",
-      "lien": "https://www.ville-bruz.fr/agenda/cine-gouter-au-paradis/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-d918d477",
-      "titre": "Lectures musicales",
-      "date": "2026-11-04",
-      "categorie": "Médiathèque",
-      "lien": "https://www.ville-bruz.fr/agenda/lectures-musicales/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-05f153f4",
-      "titre": "Atelier jeux et discussions",
-      "date": "2026-11-05",
-      "categorie": "Jeux",
-      "lien": "https://www.ville-bruz.fr/agenda/atelier-jeux-et-discussions-3/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-8e5147d2",
-      "titre": "Le procès d’une vie – Complet",
-      "date": "2026-11-05",
-      "categorie": "Théâtre",
-      "lien": "https://www.ville-bruz.fr/agenda/le-proces-dune-vie/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-9c19271b",
-      "titre": "Les Petites Cantines fêtent ses 10 ans",
-      "date": "2026-11-05",
-      "categorie": "Association",
-      "lien": "https://www.ville-bruz.fr/agenda/les-petites-cantines-fetent-ses-10-ans/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-b89f87fd",
-      "titre": "Lecture théâtrale à deux voix « Vivantes »",
-      "date": "2026-11-06",
-      "categorie": "L'Escale",
-      "lien": "https://www.ville-bruz.fr/agenda/lecture-theatrale-a-deux-voix-vivantes/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-bbb31ca7",
-      "titre": "Atelier d’arts plastiques : apprendre à utiliser la tempera",
-      "date": "2026-11-06",
-      "categorie": "Atelier",
-      "lien": "https://www.ville-bruz.fr/agenda/atelier-darts-plastiques-apprendre-a-utiliser-la-tempera-2/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-8bbca392",
-      "titre": "Exposition sur la Marqueterie",
-      "date": "2026-11-06",
-      "categorie": "Exposition",
-      "lien": "https://www.ville-bruz.fr/agenda/exposition-sur-la-marqueterie/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-a55de018",
-      "titre": "Repas d’ici et d’ailleurs sur la Thaïlande",
-      "date": "2026-11-06",
-      "categorie": "Association",
-      "lien": "https://www.ville-bruz.fr/agenda/repas-dici-et-dailleurs-sur-la-thailande/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-fe7bac30",
-      "titre": "Inscription au réveillon de la Saint Sylvestre",
-      "date": "2026-11-07",
-      "categorie": "Spectacle",
-      "lien": "https://www.ville-bruz.fr/agenda/inscription-au-reveillon-de-la-saint-sylvestre/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-dba46eba",
-      "titre": "Semaine Haïtienne : concert du groupe Strawberry Fields",
-      "date": "2026-11-07",
-      "categorie": "Concert",
-      "lien": "https://www.ville-bruz.fr/agenda/semaine-haitienne-concert-du-groupe-strawberry-fields/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-8b76b8c3",
-      "titre": "Exposition sur la Marqueterie",
-      "date": "2026-11-07",
-      "categorie": "Exposition",
-      "lien": "https://www.ville-bruz.fr/agenda/exposition-sur-la-marqueterie-2/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-cd70508c",
-      "titre": "Ateliers de marqueterie",
-      "date": "2026-11-07",
-      "categorie": "Atelier",
-      "lien": "https://www.ville-bruz.fr/agenda/ateliers-de-marqueterie/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-20eda562",
-      "titre": "Exposition sur la Marqueterie",
-      "date": "2026-11-08",
-      "categorie": "Exposition",
-      "lien": "https://www.ville-bruz.fr/agenda/exposition-sur-la-marqueterie-3/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-48be9ad7",
-      "titre": "Ateliers de marqueterie",
-      "date": "2026-11-08",
-      "categorie": "Atelier",
-      "lien": "https://www.ville-bruz.fr/agenda/ateliers-de-marqueterie-2/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
     },
     {
       "id": "agenda-1d426e89",
@@ -1045,6 +891,15 @@
       "date": "2026-12-09",
       "categorie": "Association",
       "lien": "https://www.ville-bruz.fr/agenda/marche-de-noel-a-lehpad-rene-cassin/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-9153b44f",
+      "titre": "Aimante ton Noël",
+      "date": "2026-12-09",
+      "categorie": "Atelier",
+      "lien": "https://www.ville-bruz.fr/agenda/aimante-ton-noel-2/",
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie"
     },
