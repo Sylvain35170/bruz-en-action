@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-05",
+    "last_updated": "2026-12-13",
     "version": "3.0"
   },
   "dossiers": [
@@ -3754,6 +3754,124 @@
         "place du Docteur-Joly",
         "Atlas de la biodiversité",
         "nichoirs"
+      ]
+    },
+    {
+      "id": "D27",
+      "titre": "Zones inondables : 289 logements de Bruz concernés par le futur plan de l'État",
+      "categorie": "Environnement",
+      "statut": "en_cours",
+      "featured": true,
+      "last_activity": "2026-12-07",
+      "date_ouverture": "2026-12-13",
+      "chapeau": "L'État révise le plan qui dit où, et comment, on peut construire en zone inondable : le PPRI. À Bruz, 289 logements sont dans le périmètre du projet. L'enquête publique, prévue début 2027, sera le moment pour chaque habitant de vérifier sa situation et de donner son avis.",
+      "ce_quon_sait": [
+        "Le plan de prévention du risque d'inondation (PPRI) est établi par l'État, et non par la commune. Il délimite les zones exposées aux débordements de cours d'eau et fixe ce qu'on peut y construire ou y rénover.",
+        "Le projet « Vilaine amont » couvre 56 communes, dont Bruz. Selon Rennes Métropole, 289 logements bruzois se trouvent dans l'une des zones réglementées, sur plus de 22 200 dans la métropole. Bruz est l'une des communes les plus concernées en surface.",
+        "La référence est la crue « centennale » : chaque année, elle a 1 % de risque de se produire. Un terrain peut donc être classé inondable même si personne ne l'a jamais vu sous l'eau.",
+        "En janvier 2025, la Seiche a atteint à Bruz un niveau historique, d'après la préfecture. Malgré cela, cette crue reste en dessous de la crue centennale qui sert de base au plan.",
+        "Être en zone inondable ne rend pas forcément un terrain inconstructible : les règles dépendent du niveau de risque. En zone bleue, le principe est d'autoriser sous conditions. En zones verte et rouge, les constructions neuves sont interdites par principe, avec des exceptions. Le projet compte six zones au total.",
+        "La nouvelle carte compte déjà : depuis février 2024, elle est utilisée pour instruire les permis de construire, en plus du plan en vigueur. C'est la règle la plus protectrice qui s'applique.",
+        "On peut toujours vendre ou louer un logement en zone inondable, mais il faut en informer l'acheteur ou le locataire.",
+        "Le plan peut imposer certains travaux de protection dans les logements existants. Ils sont alors plafonnés à 10 % de la valeur du bien, à réaliser sous 5 ans, et l'État en finance 80 %, dans la limite de 36 000 €.",
+        "Le 16 novembre 2026, le conseil municipal a donné à l'unanimité un avis favorable, à condition que ses demandes de modification soient prises en compte. Ces demandes figurent dans une annexe que nous n'avons pas trouvée en ligne."
+      ],
+      "qui_decide": [
+        {
+          "nom": "Préfecture d'Ille-et-Vilaine",
+          "role": "Élabore le plan, organise l'enquête publique et l'approuve par arrêté",
+          "niveau": "etat"
+        },
+        {
+          "nom": "Conseil municipal de Bruz",
+          "role": "Donne un avis sur le projet. Le maire tient compte du risque quand il délivre les permis de construire",
+          "niveau": "commune"
+        },
+        {
+          "nom": "Rennes Métropole",
+          "role": "Donne un avis, puis annexe le plan approuvé au plan local d'urbanisme (PLUi)",
+          "niveau": "metropole"
+        },
+        {
+          "nom": "Eaux & Vilaine",
+          "role": "Établissement public du bassin de la Vilaine : aide les habitants à protéger leur logement (dispositif Alabri)",
+          "niveau": "intercommunal"
+        }
+      ],
+      "decisions": [
+        {
+          "date": "2024-07-02",
+          "description": "Arrêté préfectoral lançant la révision du plan « Vilaine amont »",
+          "source_url": "https://www.ille-et-vilaine.gouv.fr/contenu/telechargement/70501/569184/file/24_07_02_Pref35_AP_prescription_ppri%20vilaine%20amont_vf.pdf"
+        },
+        {
+          "date": "2026-11-16",
+          "description": "Conseil municipal de Bruz : avis favorable à l'unanimité, sous réserve de ses demandes de modification",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1231972/c33b0ad2b14a9262cd010484ce17027b5d88a4d057429875e687e01663ef93a2.pdf"
+        },
+        {
+          "date": "2026-12-03",
+          "description": "Conseil métropolitain : avis favorable, avec des demandes d'ajustement",
+          "source_url": "https://ici.rennes.fr/actualites/2026-12-07-plan-de-prevention-du-risque-dinondation-la-ville-de-rennes-et-la-metropole-donnent-un-avis-favorabl/"
+        }
+      ],
+      "ce_quon_suit": [
+        "Le webinaire d'information de la préfecture, annoncé pour le 7 janvier 2027",
+        "Les dates de l'enquête publique, prévue en tout début d'année 2027 : c'est là que les habitants pourront consulter les cartes et déposer leurs observations",
+        "Les demandes de modification de la Ville de Bruz, et la réponse de l'État",
+        "L'approbation du plan, attendue d'ici mi-2027",
+        "Les rues et quartiers de Bruz concernés, une fois le zonage mis en ligne"
+      ],
+      "sources": [
+        {
+          "label": "Préfecture d'Ille-et-Vilaine — la révision des PPRI (mise à jour du 19/11/2026)",
+          "url": "https://www.ille-et-vilaine.gouv.fr/Actions-de-l-Etat/Risques-naturels-et-technologiques/Risques-tous-resilients/Les-risques-naturels/Inondation/La-revision-des-PPRI-en-Ille-et-Vilaine"
+        },
+        {
+          "label": "Préfecture d'Ille-et-Vilaine — questions fréquentes sur les PPRI de la Vilaine (PDF, 23/01/2026)",
+          "url": "https://www.ille-et-vilaine.gouv.fr/contenu/telechargement/83832/652911/file/26_01_23_PPRi%20Vilaine_DDTM35_FAQ_v2-3.pdf"
+        },
+        {
+          "label": "ICI Rennes Métropole — avis favorable sous conditions (07/12/2026)",
+          "url": "https://ici.rennes.fr/actualites/2026-12-07-plan-de-prevention-du-risque-dinondation-la-ville-de-rennes-et-la-metropole-donnent-un-avis-favorabl/"
+        },
+        {
+          "label": "Délibération 26-11-8 du 16/11/2026 — avis de la Ville de Bruz (Mégalis)",
+          "url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1231972/c33b0ad2b14a9262cd010484ce17027b5d88a4d057429875e687e01663ef93a2.pdf"
+        },
+        {
+          "label": "Ville de Bruz — les risques majeurs",
+          "url": "https://www.ville-bruz.fr/mon-quotidien/tranquilite-publique-et-securite/les-risques-majeurs-a-bruz/"
+        }
+      ],
+      "actus_recentes": [
+        {
+          "date": "2026-12-07",
+          "titre": "Rennes et la Métropole donnent un avis favorable, sous conditions",
+          "detail": "Les deux collectivités demandent des ajustements. L'enquête publique est prévue début 2027 et la révision doit être finalisée d'ici mi-2027.",
+          "source_url": "https://ici.rennes.fr/actualites/2026-12-07-plan-de-prevention-du-risque-dinondation-la-ville-de-rennes-et-la-metropole-donnent-un-avis-favorabl/",
+          "source_label": "ICI Rennes Métropole"
+        },
+        {
+          "date": "2026-11-16",
+          "titre": "Inondation : l'avis du conseil municipal de Bruz",
+          "detail": "Avis favorable à l'unanimité, sous réserve de la prise en compte des demandes de modification de la Ville.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1231972/c33b0ad2b14a9262cd010484ce17027b5d88a4d057429875e687e01663ef93a2.pdf",
+          "source_label": "Mégalis — Délibération"
+        }
+      ],
+      "promesses_liees": [],
+      "image": null,
+      "mots_cles_ia": [
+        "inondation",
+        "PPRI",
+        "zone inondable",
+        "crue",
+        "Seiche",
+        "Vilaine",
+        "Vilaine amont",
+        "risque inondation",
+        "Eaux & Vilaine"
       ]
     }
   ]

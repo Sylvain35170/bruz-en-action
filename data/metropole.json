@@ -1,70 +1,96 @@
 {
   "meta": {
-    "last_updated": "2026-06-21",
+    "last_updated": "2026-12-13",
     "version": "1.0",
     "description": "Dossiers sur les décisions de Rennes Métropole qui impactent Bruz"
   },
   "dossiers": [
     {
       "id": "M01",
-      "titre": "T4 Trambus : ce que Rennes Métropole impose à Bruz",
+      "titre": "Trambus T4 : ce que Rennes Métropole décide pour Bruz",
       "categorie": "Mobilités",
       "statut": "en_cours",
       "featured": true,
-      "last_activity": "2026-06-21",
+      "last_activity": "2026-07-09",
       "lien_dossiers_communaux": [
         "D01"
       ],
-      "chapeau": "Le T4 est une décision métropolitaine — Bruz ne vote pas le tracé. Rennes Métropole impose le terminus, la densité de Ker Lann, et le calendrier. Ce que la commune peut faire : négocier. Ce qu'elle doit faire : s'adapter.",
+      "chapeau": "Le T4 est un projet de Rennes Métropole : c'est elle qui vote le tracé, le budget et le calendrier. La commune donne son avis et négocie, notamment sur le terminus. Depuis l'été 2026, trois nouveaux scénarios de desserte de Bruz sont à l'étude.",
       "ce_quon_sait": [
-        "Budget total T4 estimé à ~530 M€ — financement État, Région, Métropole, communes",
-        "Tracé via Ker Lann validé par le Conseil Métropolitain en février 2026",
-        "Mise en service prévue 2031 — terminus à la gare de Bruz ou en centre-ville selon la décision finale",
-        "Rennes Métropole impose 60 logements/ha sur le secteur Ker Lann (ZAC Multisites)",
-        "La participation financière de Bruz au T4 n'a pas été communiquée publiquement"
+        "Coût de la ligne T4 voté en 2023 : 58 M€ HT, soit environ 79 M€ TTC estimés en fin d'opération. La Métropole précise qu'un chiffrage plus fiable viendra avec les études d'avant-projet",
+        "Mise en service désormais annoncée en 2031-2032, contre 2030 au départ",
+        "La ligne prévue compte 11,3 km et 21 stations, du métro Saint-Jacques – Gaîté à Bruz, avec un passage toutes les 6 minutes aux heures de pointe. Elle traverse Ker Lann et dessert le Parc Expo",
+        "Dès 2023, deux terminus étaient à l'étude à Bruz : un court, près du parc de la Herverie, et un long, vers le centre-ville. Depuis juillet 2026, la Métropole examine trois autres scénarios : arrêt à la gare, navettes depuis la gare, ou renfort des lignes 91 et 59",
+        "L'arrivée du trambus est l'une des raisons données pour construire plus dense à Ker Lann : environ 69 équivalents-logements par hectare au sud de la ZAC, contre 39 prévus en 2019",
+        "La délibération de 2023 prévoit que des participations et des subventions pourront être recherchées. Nous n'avons pas trouvé d'information publique sur une éventuelle part de Bruz"
       ],
       "qui_decide": [
         {
-          "nom": "Conseil Métropolitain de Rennes",
-          "role": "Maître d'ouvrage du T4 — tracé, financement, calendrier"
-        },
-        {
-          "nom": "SNCF Réseau / État",
-          "role": "Co-financement et approbation du projet"
+          "nom": "Conseil métropolitain de Rennes",
+          "role": "Maître d'ouvrage du T4 : tracé, budget, calendrier"
         },
         {
           "nom": "Mairie de Bruz",
-          "role": "Négociation du terminus — pas de droit de veto sur le tracé"
+          "role": "Négocie le terminus, sans droit de veto sur le tracé"
         }
       ],
       "decisions": [
         {
+          "date": "2023-11-16",
+          "description": "Conseil métropolitain : programme de la ligne T4 et enveloppe de 58 M€ HT approuvés (103 voix pour, 9 abstentions)",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/243500139/Deliberation/2023/518113/77fb497a88a80e1315cc241074077a8abd4d8912fb391a500354a767e7e2133f.pdf"
+        },
+        {
+          "date": "2025-10-16",
+          "description": "Bureau métropolitain : bilan de la concertation préalable, poursuite des études",
+          "source_url": "https://www.debatpublic.fr/sites/default/files/2025-10/D_cision%20du%20Bureau%20M_tropolitain%20n_B%202025-393%20du%202025-10-16.pdf"
+        },
+        {
           "date": "2026-02-05",
-          "description": "Conseil Métropolitain : validation du tracé T4 via Ker Lann — densité 60 lgts/ha imposée",
+          "description": "Conseil métropolitain : déclaration de projet de la ZAC Ker Lann inscrite à l'ordre du jour. Le texte, soumis pour avis à Bruz le 26 janvier, tient compte du passage du T4",
           "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1012938/b6b1dc7396fa9a9946d085d957775ce4477276f63f188b960bb4886c785ccce2.pdf"
         }
       ],
       "ce_quon_suit": [
-        "La décision finale sur le terminus (gare vs centre-ville de Bruz)",
-        "La part de financement communal de Bruz dans le T4",
-        "L'avancement du projet et les étapes d'enquête publique",
-        "Les impacts sur la ZAC Multisites (densité imposée secteur Ker Lann)"
+        "Le choix entre les scénarios de desserte, et sa date",
+        "Le coût actualisé de la ligne, attendu au stade de l'avant-projet",
+        "Les étapes de l'enquête publique",
+        "Les effets sur la ZAC Multisites (densité du secteur Ker Lann)"
       ],
       "sources": [
         {
-          "label": "Mégalis — délibération T4 Ker Lann",
-          "url": "https://data.megalis.bretagne.bzh/?siren=213500473"
+          "label": "Rennes Métropole — délibération C 23-142 du 16/11/2023 : programme et budget du T4",
+          "url": "https://data.megalis.bretagne.bzh/OpenData/243500139/Deliberation/2023/518113/77fb497a88a80e1315cc241074077a8abd4d8912fb391a500354a767e7e2133f.pdf"
         },
         {
-          "label": "Rennes Métropole — projet T4",
-          "url": "https://metropole.rennes.fr/"
+          "label": "Commission nationale du débat public — projet de trambus T4",
+          "url": "https://www.debatpublic.fr/projet-de-tram-bus-t4-rennes-6712"
+        },
+        {
+          "label": "Décision du Bureau métropolitain n° B 2025-393 du 16/10/2025 — bilan de la concertation",
+          "url": "https://www.debatpublic.fr/sites/default/files/2025-10/D_cision%20du%20Bureau%20M_tropolitain%20n_B%202025-393%20du%202025-10-16.pdf"
+        },
+        {
+          "label": "Ouest-France — les nouveaux scénarios à l'étude (09/07/2026)",
+          "url": "https://www.ouest-france.fr/bretagne/bruz-35170/trambus-a-bruz-terminus-a-la-gare-navettes-quels-sont-les-nouveaux-scenarios-a-letude-eb831686-7a22-11f1-a705-e1977a1c2ed8"
+        },
+        {
+          "label": "ZAC Ker Lann — projet de déclaration de projet, annexé à l'avis de Bruz du 26/01/2026",
+          "url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1012938/b6b1dc7396fa9a9946d085d957775ce4477276f63f188b960bb4886c785ccce2.pdf"
         }
       ],
       "actus_recentes": [
         {
+          "date": "2026-07-09",
+          "titre": "Trois nouveaux scénarios de desserte à l'étude pour Bruz",
+          "detail": "Arrêt à la gare, navettes électriques vers les quartiers ou renfort des lignes 91 et 59. Ces études repoussent la mise en service à 2031-2032.",
+          "source_url": "https://www.ouest-france.fr/bretagne/bruz-35170/trambus-a-bruz-terminus-a-la-gare-navettes-quels-sont-les-nouveaux-scenarios-a-letude-eb831686-7a22-11f1-a705-e1977a1c2ed8",
+          "source_label": "Ouest-France"
+        },
+        {
           "date": "2026-02-05",
-          "titre": "Tracé T4 via Ker Lann validé — 60 logements/ha imposés à Bruz",
-          "detail": "Le Conseil Métropolitain valide le tracé passant par Ker Lann. Conséquence directe : Rennes Métropole impose une densité de 60 lgts/ha sur ce secteur de la ZAC Multisites.",
+          "titre": "Ker Lann : un projet plus dense, en lien avec l'arrivée du T4",
+          "detail": "Le projet soumis au Conseil métropolitain prévoit environ 670 logements au sud de la ZAC Ker Lann, avec une densité relevée de 39 à 69 équivalents-logements par hectare.",
           "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1012938/b6b1dc7396fa9a9946d085d957775ce4477276f63f188b960bb4886c785ccce2.pdf",
           "source_label": "Mégalis Bretagne"
         }
@@ -125,52 +151,76 @@
     },
     {
       "id": "M03",
-      "titre": "Incinérateur de Villejean : des controverses sanitaires qui concernent aussi Bruz",
+      "titre": "Incinérateur de Villejean : pourquoi la taxe déchets a augmenté",
       "categorie": "Environnement",
       "statut": "en_cours",
       "featured": true,
-      "last_activity": "2026-06-21",
+      "last_activity": "2026-12-03",
       "lien_dossiers_communaux": [],
-      "chapeau": "L'unité d'incinération des ordures ménagères (UIOM) de Villejean, gérée par Rennes Métropole, fait l'objet de controverses sur ses émissions et leur impact sur la santé des riverains. Bruz est dans le périmètre d'influence. Ce que la mairie fait — ou ne fait pas.",
+      "chapeau": "L'usine qui brûle les ordures ménagères de la métropole, dont celles de Bruz, est en travaux depuis avril 2022. Elle devait rouvrir fin 2023. En attendant, les déchets partent dans d'autres centres, et la taxe d'enlèvement des ordures ménagères a été relevée en 2024 pour payer ce détour.",
       "ce_quon_sait": [
-        "L'UIOM de Villejean est gérée par Rennes Métropole — les déchets de Bruz y sont traités",
-        "Des associations de riverains et de défense de l'environnement ont alerté sur les émissions (dioxines, métaux lourds)",
-        "La compétence traitement des déchets appartient à Rennes Métropole — Bruz ne peut pas y mettre fin seule",
-        "Le bilan annuel des émissions est publié par l'exploitant — soumis à arrêté préfectoral",
-        "Des alternatives à l'incinération (méthanisation, compostage) existent mais nécessitent des investissements lourds"
+        "Usine arrêtée en avril 2022 pour une modernisation complète, prévue jusqu'en décembre 2023. Montant annoncé des travaux : 103 M€ HT",
+        "Chantier des chaudières suspendu en mars 2023 pour difficultés techniques. Les deux chaudières ont depuis été certifiées",
+        "Pendant l'arrêt, les ordures ménagères sont traitées dans d'autres centres agréés, en Bretagne, Pays de la Loire et Normandie. Le tri et le recyclage ne sont pas concernés",
+        "Taux de la taxe d'enlèvement des ordures ménagères (TEOM) relevé de 7,5 % à 9,85 % en mars 2024. Elle est payée avec la taxe foncière, et Rennes Métropole en fixe le taux",
+        "La Métropole annonce que cette taxe « a vocation à diminuer » après la remise en service, sans date ni montant",
+        "Essais en cours depuis juin 2026. La réception des premiers déchets était visée pour fin 2026 ; le 3 décembre, la Métropole n'a pas donné de date",
+        "Une fois relancée, l'usine doit produire 50 % de chaleur en plus pour le réseau urbain et deux fois plus d'électricité"
       ],
       "qui_decide": [
         {
           "nom": "Rennes Métropole",
-          "role": "Autorité organisatrice du traitement des déchets — finance et supervise l'UIOM"
+          "role": "Responsable du traitement des déchets : finance les travaux et vote le taux de la taxe"
         },
         {
           "nom": "Préfecture d'Ille-et-Vilaine",
-          "role": "Autorisation d'exploiter et contrôle des normes d'émissions (ICPE)"
+          "role": "Autorise le redémarrage de l'usine et contrôle les émissions"
         },
         {
           "nom": "Mairie de Bruz",
-          "role": "Peut interpeller la Métropole — représentants de Bruz au Conseil Métropolitain peuvent voter des évolutions"
+          "role": "Pas de compétence directe. Ses élus au Conseil métropolitain votent le budget et la taxe"
         }
       ],
-      "decisions": [],
+      "decisions": [
+        {
+          "date": "2024-03",
+          "description": "Rennes Métropole relève le taux de la taxe d'enlèvement des ordures ménagères de 7,5 % à 9,85 %",
+          "source_url": "https://ici.rennes.fr/actualites/2026-05-27-rennes-la-modernisation-de-luve-de-villejean-touche-a-sa-fin-place-aux-essais/"
+        }
+      ],
       "ce_quon_suit": [
-        "Les résultats des contrôles annuels d'émissions de l'UIOM de Villejean",
-        "Toute délibération métropolitaine sur l'avenir de l'incinérateur ou les alternatives",
-        "La position des représentants de Bruz au Conseil Métropolitain sur ce sujet",
-        "Les études épidémiologiques dans le périmètre d'influence (dont Bruz)"
+        "La date de remise en service et l'autorisation de l'État",
+        "Le taux de la taxe voté pour 2027 : la baisse annoncée sera-t-elle engagée ?",
+        "Le coût complet du retard et l'issue du contentieux avec la première entreprise",
+        "Les contrôles des émissions après le redémarrage"
       ],
       "sources": [
         {
-          "label": "Rennes Métropole — collecte et traitement déchets",
-          "url": "https://metropole.rennes.fr/"
+          "label": "ICI Rennes Métropole — la modernisation touche à sa fin, place aux essais (27/05/2026)",
+          "url": "https://ici.rennes.fr/actualites/2026-05-27-rennes-la-modernisation-de-luve-de-villejean-touche-a-sa-fin-place-aux-essais/"
         },
         {
-          "label": "DREAL Bretagne — installations classées (ICPE)",
-          "url": "https://www.bretagne.developpement-durable.gouv.fr/"
+          "label": "Rennes Métropole — questions fréquentes sur la taxe déchets 2024 (PDF, mairie du Rheu)",
+          "url": "https://www.lerheu.fr/wp-content/uploads/2024/03/FAQ-TEOM-2024.pdf"
+        },
+        {
+          "label": "Rennes Métropole — le projet de modernisation de l'usine",
+          "url": "https://www.uve-rennesmetropole.fr/le-projet"
+        },
+        {
+          "label": "Rennes Infos Autrement — débat au conseil métropolitain du 3 décembre 2026",
+          "url": "https://www.rennes-infos-autrement.fr/les-millions-defilent-la-date-de-remise-en-service-de-lincinerateur-de-villejean-reste-inconnue/"
         }
       ],
-      "actus_recentes": []
+      "actus_recentes": [
+        {
+          "date": "2026-12-03",
+          "titre": "Les essais se poursuivent, pas encore de date de remise en service",
+          "detail": "Au conseil métropolitain, la vice-présidente chargée des déchets indique que les essais démarrés en juin avancent. L'opposition demande le coût complet du retard.",
+          "source_url": "https://www.rennes-infos-autrement.fr/les-millions-defilent-la-date-de-remise-en-service-de-lincinerateur-de-villejean-reste-inconnue/",
+          "source_label": "Rennes Infos Autrement"
+        }
+      ]
     },
     {
       "id": "M04",
@@ -316,6 +366,96 @@
         }
       ],
       "actus_recentes": []
+    },
+    {
+      "id": "M07",
+      "titre": "MusikHall : la plus grande salle de Bretagne ouvrira à Bruz en 2028",
+      "categorie": "Culture",
+      "statut": "en_cours",
+      "featured": true,
+      "last_activity": "2026-06-12",
+      "lien_dossiers_communaux": [
+        "D21"
+      ],
+      "chapeau": "On l'appelle souvent « le Zénith de Rennes », mais il est à Bruz : le MusikHall, au Parc des expositions, est en pleine rénovation. Il pourra accueillir jusqu'à 9 000 spectateurs. La salle appartient à un groupe privé, et c'est Rennes Métropole qui la loue et en organise l'exploitation.",
+      "ce_quon_sait": [
+        "La salle correspond au hall 9 du Parc Expo. Elle a fermé aux spectacles fin 2023, à la fin du bail. Le chantier a démarré en décembre 2025 et conserve la charpente en bois d'origine",
+        "Capacité : jusqu'à 9 000 personnes debout, ou environ 4 000 assises grâce à une tribune rétractable de 2 000 places",
+        "Calendrier annoncé : première utilisation pour le Space en septembre 2028, premiers concerts à l'automne 2028",
+        "Le bâtiment est rénové par son propriétaire, Rennes Parc Expo (groupe Pigeault) : 12,5 M€ HT de travaux prévus en 2025, 17 M€ HT avec les études. Le budget des travaux est ensuite annoncé à 13 M€ HT",
+        "En échange, la salle est louée 20 ans, pour un loyer de base de 600 000 € HT par an, payé par l'exploitant. Ce loyer sert à couvrir au plus 70 % du coût des travaux",
+        "L'exploitant est Citédia Métropole, société publique détenue à 68 % par Rennes Métropole. Son contrat court jusqu'en décembre 2033, et il investit 3,55 M€ HT dans les équipements",
+        "La Métropole peut verser à l'exploitant une contribution ou une subvention d'équipement. Nous n'avons pas trouvé de montant publié",
+        "Pour les riverains, les concepteurs annoncent une double enveloppe destinée à retenir le bruit, surtout les basses",
+        "Le futur trambus T4 doit desservir le Parc Expo, mais il est annoncé pour 2031-2032, soit après l'ouverture de la salle"
+      ],
+      "qui_decide": [
+        {
+          "nom": "Rennes Métropole",
+          "role": "Responsable de la salle depuis 2025 : choisit l'exploitant et fixe ses obligations"
+        },
+        {
+          "nom": "Rennes Parc Expo (groupe Pigeault)",
+          "role": "Propriétaire privé : finance et conduit les travaux du bâtiment, et garde l'usage de la salle pour ses salons"
+        },
+        {
+          "nom": "Citédia Métropole",
+          "role": "Société publique chargée d'exploiter la salle et d'accueillir les spectacles"
+        },
+        {
+          "nom": "Mairie de Bruz",
+          "role": "Ne gère pas la salle, mais elle est la commune d'accueil"
+        }
+      ],
+      "decisions": [
+        {
+          "date": "2024-11-14",
+          "description": "Conseil métropolitain : le MusikHall devient un équipement culturel d'intérêt métropolitain (100 voix pour, 2 contre, 9 abstentions)",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/243500139/Deliberation/2024/742298/6599c8d5a1977d6433825a3c46f38c40ecc02cdd956f52b324ddb7142047f847.pdf"
+        },
+        {
+          "date": "2025-05-15",
+          "description": "Conseil métropolitain : principe d'une exploitation confiée à Citédia Métropole (99 voix pour, 9 abstentions)",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/243500139/Deliberation/2025/870444/0586a592d13971d775bd859323d901f480946d332e4479d3711c13abde243840.pdf"
+        }
+      ],
+      "ce_quon_suit": [
+        "Les accès et le stationnement les soirs de concert, entre l'ouverture en 2028 et l'arrivée du trambus",
+        "Les mesures de bruit et l'information des riverains",
+        "Le montant d'une éventuelle aide publique à l'exploitant",
+        "Les retombées pour Bruz : emplois, commerces, accès des habitants et des associations"
+      ],
+      "sources": [
+        {
+          "label": "Rennes Métropole — délibération C 2025-060 du 15/05/2025 : exploitation du MusikHall",
+          "url": "https://data.megalis.bretagne.bzh/OpenData/243500139/Deliberation/2025/870444/0586a592d13971d775bd859323d901f480946d332e4479d3711c13abde243840.pdf"
+        },
+        {
+          "label": "Rennes Métropole — délibération C 2024-177 du 14/11/2024 : intérêt métropolitain",
+          "url": "https://data.megalis.bretagne.bzh/OpenData/243500139/Deliberation/2024/742298/6599c8d5a1977d6433825a3c46f38c40ecc02cdd956f52b324ddb7142047f847.pdf"
+        },
+        {
+          "label": "Citédia — contrat d'exploitation du futur MusikHall (05/01/2026)",
+          "url": "https://www.citedia.com/qui-sommes-nous/nos-actualites/rennes-metropole-renouvelle-sa-confiance-a-citedia-pour-le-futur-musikhall/"
+        },
+        {
+          "label": "ICI Rennes Métropole — visite du chantier (12/06/2026)",
+          "url": "https://ici.rennes.fr/actualites/2026-06-12-le-musikhall-sera-la-plus-grande-salle-de-spectacles-de-bretagne/"
+        },
+        {
+          "label": "Rennes Infos Autrement — dans les coulisses du chantier (12/06/2026)",
+          "url": "https://www.rennes-infos-autrement.fr/musikhall-dans-les-coulisses-dun-chantier-hors-norme/"
+        }
+      ],
+      "actus_recentes": [
+        {
+          "date": "2026-06-12",
+          "titre": "Visite de chantier : le calendrier est confirmé",
+          "detail": "L'architecte annonce une livraison dans les temps. Inauguration prévue en septembre 2028 avec le Space, premier concert à l'automne.",
+          "source_url": "https://ici.rennes.fr/actualites/2026-06-12-le-musikhall-sera-la-plus-grande-salle-de-spectacles-de-bretagne/",
+          "source_label": "ICI Rennes Métropole"
+        }
+      ]
     }
   ]
 }
