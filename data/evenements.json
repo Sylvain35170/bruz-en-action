@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-09",
+    "last_updated": "2026-12-12",
     "source": "Ville de Bruz, Grand Logis, Handisport, Les Trans"
   },
   "evenements": [
@@ -113,51 +113,6 @@
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie",
       "date_fin": "2026-11-27"
-    },
-    {
-      "id": "agenda-1d426e89",
-      "titre": "Permanence : Cité et médiation",
-      "date": "2026-11-09",
-      "categorie": "Permanence",
-      "lien": "https://www.ville-bruz.fr/agenda/permanence-cite-et-mediation-3/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-5586fa90",
-      "titre": "Permanence CDAS",
-      "date": "2026-11-09",
-      "categorie": "Permanence",
-      "lien": "https://www.ville-bruz.fr/agenda/permanence-cdas/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-e061d237",
-      "titre": "Votre logement est chauffé au bois ?",
-      "date": "2026-11-09",
-      "categorie": "Rencontre",
-      "lien": "https://www.ville-bruz.fr/agenda/votre-logement-est-chauffe-au-bois-2/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-df294b98",
-      "titre": "Atelier mémoire en jeux",
-      "date": "2026-11-10",
-      "categorie": "Atelier",
-      "lien": "https://www.ville-bruz.fr/agenda/atelier-memoire-en-jeux/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-228e31ac",
-      "titre": "Commémoration du 11 novembre 1918",
-      "date": "2026-11-11",
-      "categorie": "Cérémonie",
-      "lien": "https://www.ville-bruz.fr/agenda/commemoration-du-11-novembre-1918/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
     },
     {
       "id": "agenda-ae1998b7",
@@ -1089,6 +1044,15 @@
       "date": "2026-12-18",
       "categorie": "Rencontre",
       "lien": "https://www.ville-bruz.fr/agenda/repas-de-noel/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-b5a444dc",
+      "titre": "Repas d’ici et d’ailleurs sur l’Ukraine",
+      "date": "2026-12-18",
+      "categorie": "Atelier",
+      "lien": "https://www.ville-bruz.fr/agenda/repas-dici-et-dailleurs-sur-lukraine/",
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie"
     },
