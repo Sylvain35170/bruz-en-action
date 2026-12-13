@@ -18,14 +18,13 @@ Aucune dépendance LLM obligatoire — fonctionne en local si pas de clé.
 import json
 import os
 import re
-import shutil
 import subprocess
 import sys
 from pathlib import Path
 from xml.etree import ElementTree
 
 sys.path.insert(0, str(Path(__file__).parent.parent))
-from utils import DATA_DIR, fetch, load_json, log, save_json, today
+from utils import claude_cli, DATA_DIR, fetch, load_json, log, save_json, today
 
 YOUTUBE_RSS = "https://www.youtube.com/feeds/videos.xml?channel_id=UCfaKRNhoJ4chuaEtWV-bWjg"
 CM_TITLE_PATTERN = re.compile(r"conseil\s+municipal", re.I)
@@ -101,7 +100,7 @@ TRANSCRIPTION :
 {transcript}
 """
 
-CLAUDE_CLI = shutil.which("claude") or "/opt/homebrew/bin/claude"  # chemin complet requis sous launchd (PATH minimal)
+CLAUDE_CLI = claude_cli()  # natif ~/.local/bin en priorité (launchd : PATH minimal)
 
 
 # ---------------------------------------------------------------------------

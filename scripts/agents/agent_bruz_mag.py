@@ -12,7 +12,6 @@ conseil municipal uniquement, voir piège 2026-07-11 dans CLAUDE.md).
 
 import json
 import re
-import shutil
 import subprocess
 import sys
 import tempfile
@@ -20,7 +19,7 @@ from pathlib import Path
 from urllib.parse import unquote
 
 sys.path.insert(0, str(Path(__file__).parent.parent))
-from utils import DATA_DIR, fetch, load_json, log, save_json, today
+from utils import claude_cli, DATA_DIR, fetch, load_json, log, save_json, today
 
 try:
     from bs4 import BeautifulSoup
@@ -32,7 +31,7 @@ except ImportError:
 AGENT_NAME = "bruz_mag"
 
 # Chemin complet nécessaire sous launchd (PATH minimal, cf. agent_select.py)
-CLAUDE_CLI = shutil.which("claude") or "/opt/homebrew/bin/claude"
+CLAUDE_CLI = claude_cli()  # natif ~/.local/bin en priorité (launchd : PATH minimal)
 CLAUDE_MODEL = "claude-haiku-4-5-20251001"
 CLAUDE_TIMEOUT_S = 150
 

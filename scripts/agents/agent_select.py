@@ -16,19 +16,18 @@ Supprime de la queue les items traités ; les batches en échec restent en queue
 """
 
 import json
-import shutil
 import subprocess
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent.parent))
-from utils import (DATA_DIR, QUEUE_FILE, is_already_published, load_json,
+from utils import (claude_cli, DATA_DIR, QUEUE_FILE, is_already_published, load_json,
                    load_registry, log, published_actus, save_registry, today)
 
 AGENT_NAME = "select"
 # Chemin complet nécessaire : sous launchd, PATH ne contient que /usr/bin:/bin:/usr/sbin:/sbin,
 # donc "claude" seul (résolu via PATH) échoue silencieusement (exit 78) hors shell interactif.
-CLAUDE_CLI = shutil.which("claude") or "/opt/homebrew/bin/claude"
+CLAUDE_CLI = claude_cli()  # natif ~/.local/bin en priorité (launchd : PATH minimal)
 MODEL = "claude-haiku-4-5-20251001"
 
 

@@ -13,6 +13,22 @@ import requests
 
 ROOT = Path(__file__).parent.parent
 DATA_DIR = ROOT / "data"
+
+
+def claude_cli() -> str:
+    """Chemin du CLI `claude`, y compris sous launchd (PATH minimal).
+
+    Ordre : PATH, puis installation native (~/.local/bin, mise à jour sans npm),
+    puis l'ancienne installation npm/Homebrew en dernier repli.
+    """
+    import os
+    import shutil
+    for cand in (shutil.which("claude"),
+                 str(Path.home() / ".local/bin/claude"),
+                 "/opt/homebrew/bin/claude"):
+        if cand and os.access(cand, os.X_OK):
+            return cand
+    return "claude"
 QUEUE_FILE = DATA_DIR / "actus_queue.json"
 PROPOSALS_DIR = ROOT / "scripts" / "proposals"
 REGISTRY_FILE = PROPOSALS_DIR / "pending.json"
