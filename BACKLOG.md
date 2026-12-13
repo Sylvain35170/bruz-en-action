@@ -3,7 +3,10 @@
 ## 🔴 En cours
 
 - [ ] **Bascule bruzenaction.fr (05/12)** — DNS OVH, code (38fe760) et domaine GitHub Pages faits ; déploiement OK, certificat HTTPS approuvé et HTTPS forcé. Reste : (1) attendre que l'apex résolve partout vers GitHub (cache DNS ~1 h) ; (2) passe navigateur sur `https://bruzenaction.fr` (nav, carte, images, bouton Signaler) ; (3) **renouvellement du domaine affiché « Aucune »** dans le manager OVH — voir avec le président et activer le renouvellement auto ; (4) mettre à jour les liens publiés ailleurs (Facebook, Instagram, signatures, `meta.json`). **07/12 : depuis le Mac, l'apex coupe la connexion TLS (curl + Chrome), alors que DNS et certificat GitHub sont bons** — proxy auto (wpad) du réseau ? Vérifier sur téléphone en 4G, notamment `/articles/analyse-rave-bonna-sabla-2026-12`.
-- [ ] **Veille du 10/12 17h à vérifier** — cookies Ouest-France OK sous launchd sur un vrai run (09/12 20h04, jobs passés sur `bin/python`, d9c9c1c) : confirmer que le run part seul à 17h, puis supprimer `~/.venvs/bruz-en-action.cassé-3.14.5` (demander avant).
+- [ ] **Veille — connexion du CLI `claude` à renouveler avant le 19/12** (elle expire entre le 19 et le 22/12, sinon la sélection retombe en panne comme du 20 au 23/10) : `claude auth login` ou `claude setup-token`. Vérifier aussi que le run du 13/12 17h a bien traité les 2 articles en attente (correctif d10b6f4).
+- [ ] **Veille — alerte trompeuse** : un `claude` introuvable ou cassé (`Exec format error`) est classé « cause réseau, rien à faire » par `run_agents.py` ; le traiter comme une vraie erreur.
+- [ ] **Supprimer `~/.venvs/bruz-en-action.cassé-3.14.5`** (demander avant) — le départ autonome de 17h est confirmé les 11 et 12/12.
+- [ ] **« À la une » de l'accueil (`components/ALaUne.tsx`, cc62c0b)** — passer la une de la rave-party au pôle santé de la rue de Gavrinis (champs `a_la_une`, `titre_court`, `impact` dans `actus.json`) ; à chaque revue, donner un `titre_court` aux actes Mégalis (intitulés bruts illisibles).
 
 *(rien — l'audit site fond & forme, `AUDIT_SITE_2026-07.md`, est terminé : lots 1 à 4 tous livrés, dernier en date le 17/07 avec `/histoire`, `/connaitre-bruz` et `/glossaire`. Détail dans le git log.)*
 
@@ -29,6 +32,7 @@
 
 ## 🟡 À faire — Agents de veille
 
+- [ ] **Pages mairie re-proposées en « (mise à jour) » sans changement visible** — « Broyage des végétaux à domicile » est revenu 4 fois depuis le 09/10 (rejets des 12/10, 09/12 et 13/12). Piste : ne re-proposer une page déjà rejetée que si son texte principal change vraiment (comparer le contenu, pas la page entière).
 - [ ] **Extraction des bulletins trop pauvre sur les travaux/équipements** : `points_cles` = ~8 lignes génériques. Le Bruz Mag n°262 contenait boulodrome (2028), centrale solaire, foyer du FC, gymnases de Ker Lann, parking Pagnol, priorité écoles ; rien n'avait été capté (rattrapé à la main le 12/11 dans `promesses.json`). Piste : passe dédiée « travaux, équipements, subventions » sur les bulletins et résumés de CM.
 - [ ] **CM du 12/10 — suivre les décisions** : publiés le 18/10 (liste des délibérations, PV du 21/09, fonds de concours Prigent/de Gaulle, marché rénovation thermique, convention Fondation étudiante). Rejetés : cession parking Pagnol, décisions du maire, CST, postes (DGS déjà couvert dans la fiche CM). Fonds de concours lié à D13 le 26/10.
 
