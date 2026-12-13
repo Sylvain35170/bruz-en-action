@@ -108,7 +108,7 @@ def scrape_agenda() -> list[dict]:
 def run() -> bool:
     scraped = scrape_agenda()
     if not scraped:
-        log("Agenda : page mairie inaccessible ou vide — evenements.json inchangé.", "WARN")
+        log("Agenda : page mairie inaccessible ou vide — evenements.json inchangé.", "ERR")
         return False
 
     data = load_json(DATA_DIR / "evenements.json")

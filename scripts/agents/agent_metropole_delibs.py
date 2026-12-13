@@ -123,7 +123,7 @@ def fetch_deliberations(days: int) -> list[dict]:
         })
         r = fetch(f"{API_URL}?{params}")
         if not r:
-            log("Métropole : API injoignable — fenêtre non analysée", "WARN")
+            log("Métropole : API injoignable — fenêtre non analysée", "ERR")
             break
         data = r.json()
         batch = data.get("results", [])

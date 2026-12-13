@@ -107,7 +107,7 @@ def _get_chrome_cookies() -> list[dict]:
             for c in cj
         ]
     except Exception as e:
-        log(f"Ouest-France : lecture cookies Chrome échouée ({e})", "WARN")
+        log(f"Ouest-France : lecture cookies Chrome échouée ({e})", "ERR")
         return []
 
 
@@ -118,7 +118,7 @@ def _scrape_with_playwright() -> list[dict]:
     OF retourne 403 sur headless Chromium mais accepte Chrome réel.
     """
     try:
-        from playwright.sync_api import sync_playwright
+        from playwright.sync_api import Error as PlaywrightError, sync_playwright
     except ImportError as e:
         raise RuntimeError(
             "Playwright manquant dans le venv — pip install playwright"
@@ -126,7 +126,7 @@ def _scrape_with_playwright() -> list[dict]:
 
     cookies = _get_chrome_cookies()
     if not cookies:
-        log("Ouest-France : aucun cookie Chrome disponible.", "WARN")
+        log("Ouest-France : aucun cookie Chrome disponible — site non lu.", "ERR")
         return []
 
     try:
@@ -142,13 +142,21 @@ def _scrape_with_playwright() -> list[dict]:
             )
             ctx.add_cookies(cookies)
             page = ctx.new_page()
-            page.goto(OF_BRUZ_URL, wait_until="domcontentloaded", timeout=20_000)
+            try:
+                page.goto(OF_BRUZ_URL, wait_until="domcontentloaded", timeout=20_000)
+            except PlaywrightError as e:
+                # Coupure passagère (changement de Wi-Fi, 13/12/2026) : un second essai.
+                log(f"Ouest-France : premier essai échoué ({str(e).splitlines()[0]}) — nouvel essai.", "WARN")
+                page.wait_for_timeout(10_000)
+                page.goto(OF_BRUZ_URL, wait_until="domcontentloaded", timeout=20_000)
             page.wait_for_timeout(2000)
             raw = page.evaluate(JS_EXTRACT)
             browser.close()
         return json.loads(raw)
     except Exception as e:
-        log(f"Ouest-France : Playwright échoué ({e})", "WARN")
+        # ERR, pas WARN : sinon le run conclut « rien de nouveau » et le mail ne dit rien.
+        motif = str(e).splitlines()[0] if str(e) else type(e).__name__
+        log(f"Ouest-France : site non lu ({motif})", "ERR")
         return []
 
 

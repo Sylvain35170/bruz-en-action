@@ -146,12 +146,12 @@ def _build_erreurs_section(erreurs: dict[str, str]) -> str:
     if not erreurs:
         return ""
     lignes = "".join(
-        f"<li><strong>{html.escape(nom)}</strong> : {html.escape(statut.removeprefix('❌').strip())[:200]}</li>"
+        f"<li><strong>{html.escape(nom)}</strong> : {html.escape(statut.removeprefix('❌').removeprefix('⚠️').strip()[:200])}</li>"
         for nom, statut in erreurs.items()
     )
     return f"""
   <div style="border:1px solid #fecaca;background:#fef2f2;border-radius:8px;padding:12px 16px;margin:16px 0">
-    <div style="font-weight:700;color:#b91c1c;margin-bottom:6px">⚠️ {len(erreurs)} agent{'s' if len(erreurs) > 1 else ''} en erreur sur ce run — la veille du jour est incomplète</div>
+    <div style="font-weight:700;color:#b91c1c;margin-bottom:6px">⚠️ {len(erreurs)} agent{'s' if len(erreurs) > 1 else ''} en échec sur ce run — la veille du jour est incomplète</div>
     <ul style="margin:0;padding-left:18px;color:#7f1d1d;font-size:13px;line-height:1.6">{lignes}</ul>
     <div style="font-size:12px;color:#7f1d1d;margin-top:6px">Détail : <code>~/Library/Logs/bruz-en-action-veille.log</code></div>
   </div>"""
@@ -162,7 +162,7 @@ def _prefixe_erreurs(sujet: str, erreurs: dict[str, str]) -> str:
     if not erreurs:
         return sujet
     n = len(erreurs)
-    return f"⚠️ {n} agent{'s' if n > 1 else ''} en erreur · {sujet}"
+    return f"⚠️ {n} agent{'s' if n > 1 else ''} en échec · {sujet}"
 
 
 def _build_email(proposals: list[dict], date_str: str, coup_de_pouce: list[dict] | None = None,

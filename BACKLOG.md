@@ -32,6 +32,7 @@
 
 ## 🟡 À faire — Agents de veille
 
+- [ ] **Alerte de panne sur la page des bulletins** (Bruz Mag, Semaine à Bruz) : si elle ne répond pas, le mail ne le dit pas encore, contrairement aux autres sources (13/12)
 - [ ] **Pages mairie re-proposées en « (mise à jour) » sans changement visible** — « Broyage des végétaux à domicile » est revenu 4 fois depuis le 09/10 (rejets des 12/10, 09/12 et 13/12). Piste : ne re-proposer une page déjà rejetée que si son texte principal change vraiment (comparer le contenu, pas la page entière).
 - [ ] **Extraction des bulletins trop pauvre sur les travaux/équipements** : `points_cles` = ~8 lignes génériques. Le Bruz Mag n°262 contenait boulodrome (2028), centrale solaire, foyer du FC, gymnases de Ker Lann, parking Pagnol, priorité écoles ; rien n'avait été capté (rattrapé à la main le 12/11 dans `promesses.json`). Piste : passe dédiée « travaux, équipements, subventions » sur les bulletins et résumés de CM.
 - [ ] **CM du 12/10 — suivre les décisions** : publiés le 18/10 (liste des délibérations, PV du 21/09, fonds de concours Prigent/de Gaulle, marché rénovation thermique, convention Fondation étudiante). Rejetés : cession parking Pagnol, décisions du maire, CST, postes (DGS déjà couvert dans la fiche CM). Fonds de concours lié à D13 le 26/10.

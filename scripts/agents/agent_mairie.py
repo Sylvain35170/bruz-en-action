@@ -43,6 +43,8 @@ SOURCES = [
 def scrape_source(source: dict) -> list[dict]:
     r = fetch(source["url"])
     if not r:
+        # ERR : remonte dans le mail, sinon la panne passe pour « rien de nouveau ».
+        log(f"Mairie : page non lue ({source['url']})", "ERR")
         return []
     soup = BeautifulSoup(r.text, "html.parser")
     items = []

@@ -71,7 +71,8 @@ def _network_ok() -> bool:
 # de l'agent : elle se rattrape seule au run suivant (Mégalis relit 15 j, la
 # Sélection garde sa queue). On la classe en ⚠️, cause nommée, pas en ❌.
 NETWORK_ERR_MARKERS = ("Errno 49", "Errno 8", "Errno 50", "Errno 51", "NameResolution",
-                       "Network is unreachable", "Failed to resolve")
+                       "Network is unreachable", "Failed to resolve", "ERR_NETWORK_CHANGED",
+                       "ERR_INTERNET_DISCONNECTED", "ERR_NAME_NOT_RESOLVED")
 CAUSE_RESEAU = "réseau local indisponible (Mac en veille ?) — rattrapé au prochain run"
 
 
@@ -166,15 +167,17 @@ def main() -> None:
             mod = importlib.import_module(module_path)
             if name == "Mailer":
                 # Le mail doit dire quand la veille du jour est incomplète.
-                updated = mod.run(erreurs={n: st for n, st in agent_steps.items() if st.startswith("❌")})
+                updated = mod.run(erreurs={n: st for n, st in agent_steps.items()
+                                           if st.startswith(("❌", "⚠️"))})
             else:
                 updated = mod.run()
             errs = errors_logged()
+            if updated:
+                any_updated = True  # une collecte partielle reste une collecte
             if errs:
                 # L'agent a échoué sans lever : ne surtout pas le compter en succès.
                 echec = errs[0]
             elif updated:
-                any_updated = True
                 agent_steps[name] = "✅ mis à jour"
                 log(f"Agent {name} : données mises à jour.", "OK")
             else:

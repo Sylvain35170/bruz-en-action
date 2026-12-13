@@ -253,12 +253,14 @@ def run() -> bool:
     existing = known_urls()
     existing_ids = known_ids()
     nouvelles = []
+    non_lues = []
 
     # RSS
     for src in RSS_SOURCES:
         log(f"RSS {src['label']}…")
         r = fetch(src["url"])
         if not r:
+            non_lues.append(src["label"])
             continue
         items = parse_rss(r.content, src["label"])
         for item in items:
@@ -269,6 +271,10 @@ def run() -> bool:
                 existing.add(item["source_url"])
                 existing_ids.add(item["id"])
                 log(f"  🆕 {item['titre'][:70]}", "NEW")
+
+    if non_lues:
+        log(f"Presse : {len(non_lues)} recherche(s) sur {len(RSS_SOURCES)} non lue(s) : "
+            f"{', '.join(non_lues)}", "ERR")
 
     # Web scraping (fallback)
     if not nouvelles:
