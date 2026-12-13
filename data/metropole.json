@@ -159,12 +159,15 @@
       "lien_dossiers_communaux": [],
       "chapeau": "L'usine qui brûle les ordures ménagères de la métropole, dont celles de Bruz, est en travaux depuis avril 2022. Elle devait rouvrir fin 2023. En attendant, les déchets partent dans d'autres centres, et la taxe d'enlèvement des ordures ménagères a été relevée en 2024 pour payer ce détour.",
       "ce_quon_sait": [
-        "Usine arrêtée en avril 2022 pour une modernisation complète, prévue jusqu'en décembre 2023. Montant annoncé des travaux : 103 M€ HT",
-        "Chantier des chaudières suspendu en mars 2023 pour difficultés techniques. Les deux chaudières ont depuis été certifiées",
-        "Pendant l'arrêt, les ordures ménagères sont traitées dans d'autres centres agréés, en Bretagne, Pays de la Loire et Normandie. Le tri et le recyclage ne sont pas concernés",
-        "Taux de la taxe d'enlèvement des ordures ménagères (TEOM) relevé de 7,5 % à 9,85 % en mars 2024. Elle est payée avec la taxe foncière, et Rennes Métropole en fixe le taux",
-        "La Métropole annonce que cette taxe « a vocation à diminuer » après la remise en service, sans date ni montant",
+        "L'usine est à l'arrêt depuis avril 2022 pour être entièrement modernisée. Elle devait rouvrir fin 2023. Le chantier des chaudières a été suspendu en mars 2023",
+        "Pourquoi ce blocage : les experts de la Métropole et un expert demandé par l'État ont relevé des défauts sur les chaudières, dont 88 jugés majeurs. Le fabricant, Ruths, et l'expert désigné par le tribunal affirment au contraire qu'elles étaient conformes. Le différend se poursuit",
+        "Une autre entreprise a repris les chaudières, pour 20,7 M€ HT. Elles ont depuis été certifiées",
+        "Le budget de l'opération est passé de 121,6 à 146,6 M€ HT en décembre 2023. Avec la hausse des prix, la Métropole estimait alors le coût final à 181,7 M€ HT. Ce montant ne comprend pas le transport et le traitement des déchets ailleurs",
+        "En 2024, 92 500 tonnes de déchets de la métropole ont été envoyées vers 19 sites en Bretagne, Pays de la Loire et Normandie. Plus de la moitié (55 %) a été enfouie, faute de place dans les autres incinérateurs",
+        "La taxe d'enlèvement des ordures ménagères (TEOM) est passée de 7,5 % à 9,85 % en 2024, puis est restée à ce taux en 2025. Elle devait rapporter 68,6 M€ en 2025. Elle est payée avec la taxe foncière",
+        "La Métropole annonce que cette taxe « a vocation à diminuer » après la remise en service, sans date ni montant. Sa dette liée aux déchets devait culminer en 2026, à 169,4 M€",
         "Essais en cours depuis juin 2026. La réception des premiers déchets était visée pour fin 2026 ; le 3 décembre, la Métropole n'a pas donné de date",
+        "Un coût total de 116 M€ pour la Métropole, attribué à l'expert du tribunal, est cité par Ruths et par l'opposition métropolitaine. Nous n'avons pas pu consulter ce rapport",
         "Une fois relancée, l'usine doit produire 50 % de chaleur en plus pour le réseau urbain et deux fois plus d'électricité"
       ],
       "qui_decide": [
@@ -183,18 +186,45 @@
       ],
       "decisions": [
         {
-          "date": "2024-03",
-          "description": "Rennes Métropole relève le taux de la taxe d'enlèvement des ordures ménagères de 7,5 % à 9,85 %",
-          "source_url": "https://ici.rennes.fr/actualites/2026-05-27-rennes-la-modernisation-de-luve-de-villejean-touche-a-sa-fin-place-aux-essais/"
+          "date": "2023-12-21",
+          "description": "Conseil métropolitain : budget de l'opération porté à 146,6 M€ HT (78 voix pour, 25 contre, 6 abstentions)",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/243500139/Deliberation/2023/549035/bfff8adb41e92ade32a675bb40198651676273b2ec6fceb3422c93c4a82a3442.pdf"
+        },
+        {
+          "date": "2024-03-21",
+          "description": "Conseil métropolitain : taux de la taxe d'enlèvement des ordures ménagères fixé à 9,85 %, contre 7,5 % auparavant",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/243500139/Deliberation/2024/600183/3f0780e81f3b7bb6ac20be50149a0f450af4fce6ac880e4c49269bfde9b1f747.pdf"
+        },
+        {
+          "date": "2025-01-30",
+          "description": "Conseil métropolitain : débat sur le rapport de la mission d'information, composée de 15 élus de toutes tendances et adopté à l'unanimité de ses membres",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/243500139/Deliberation/2025/794078/e3067880d592b86d91724df9955ddedccc0ff8248513c277fd7a52021c416784.pdf"
         }
       ],
       "ce_quon_suit": [
         "La date de remise en service et l'autorisation de l'État",
         "Le taux de la taxe voté pour 2027 : la baisse annoncée sera-t-elle engagée ?",
-        "Le coût complet du retard et l'issue du contentieux avec la première entreprise",
+        "Le coût complet : travaux, déchets traités ailleurs, gaz acheté pour le chauffage urbain",
+        "L'issue du contentieux avec Ruths : qui paiera, au final ?",
         "Les contrôles des émissions après le redémarrage"
       ],
       "sources": [
+        {
+          "label": "Rennes Métropole — rapport de la mission d'information sur l'usine (délibération du 30/01/2025)",
+          "url": "https://data.megalis.bretagne.bzh/OpenData/243500139/Deliberation/2025/794078/e3067880d592b86d91724df9955ddedccc0ff8248513c277fd7a52021c416784.pdf"
+        },
+        {
+          "label": "Rennes Métropole — budget de l'opération (délibération du 21/12/2023)",
+          "url": "https://data.megalis.bretagne.bzh/OpenData/243500139/Deliberation/2023/549035/bfff8adb41e92ade32a675bb40198651676273b2ec6fceb3422c93c4a82a3442.pdf"
+        },
+        {
+          "label": "Rennes Métropole — rapport d'activité 2024 de l'exploitant (décision du 04/12/2025)",
+          "url": "https://data.megalis.bretagne.bzh/OpenData/243500139/Deliberation/2025/983061/d0f955c8c9ef2e3588c3ae11c2b8091843583e954c9848058a9dec526320cf00.pdf"
+        },
+        {
+          "label": "Rennes Métropole — taux des taxes 2025, dont la taxe déchets",
+          "url": "https://data.megalis.bretagne.bzh/OpenData/243500139/Deliberation/2025/856222/30bab9a40640e603d143a40e79d380129678477d83cc17608e7d0d92cf1afe63.pdf"
+        },
         {
           "label": "ICI Rennes Métropole — la modernisation touche à sa fin, place aux essais (27/05/2026)",
           "url": "https://ici.rennes.fr/actualites/2026-05-27-rennes-la-modernisation-de-luve-de-villejean-touche-a-sa-fin-place-aux-essais/"
@@ -204,12 +234,16 @@
           "url": "https://www.lerheu.fr/wp-content/uploads/2024/03/FAQ-TEOM-2024.pdf"
         },
         {
-          "label": "Rennes Métropole — le projet de modernisation de l'usine",
-          "url": "https://www.uve-rennesmetropole.fr/le-projet"
-        },
-        {
           "label": "Rennes Infos Autrement — débat au conseil métropolitain du 3 décembre 2026",
           "url": "https://www.rennes-infos-autrement.fr/les-millions-defilent-la-date-de-remise-en-service-de-lincinerateur-de-villejean-reste-inconnue/"
+        },
+        {
+          "label": "TVR — un retard coûteux et des contentieux en perspective (27/01/2026)",
+          "url": "https://www.tvr.bzh/article/85a7725-incinerateur-de-villejean-ca-va-couter-cher"
+        },
+        {
+          "label": "Rennes Infos Autrement — les positions de Ruths et de l'opposition (29/09/2026)",
+          "url": "https://www.rennes-infos-autrement.fr/incinerateur-de-villejean-vivre-rennes-rallume-la-bataille-politique/"
         }
       ],
       "actus_recentes": [
@@ -454,6 +488,106 @@
           "detail": "L'architecte annonce une livraison dans les temps. Inauguration prévue en septembre 2028 avec le Space, premier concert à l'automne.",
           "source_url": "https://ici.rennes.fr/actualites/2026-06-12-le-musikhall-sera-la-plus-grande-salle-de-spectacles-de-bretagne/",
           "source_label": "ICI Rennes Métropole"
+        }
+      ]
+    },
+    {
+      "id": "M08",
+      "titre": "ZAC Ker Lann : un nouveau quartier d'environ 670 logements à Bruz",
+      "categorie": "Urbanisme",
+      "statut": "en_cours",
+      "featured": true,
+      "last_activity": "2026-02-05",
+      "lien_dossiers_communaux": [
+        "D20",
+        "D10",
+        "D02"
+      ],
+      "chapeau": "Au sud du campus de Ker Lann, Rennes Métropole prévoit un nouveau quartier de 670 à 700 logements, autour du 4e groupe scolaire de Bruz. C'est un projet métropolitain, distinct de la ZAC Multisites portée par la commune : les deux programmes s'additionnent.",
+      "ce_quon_sait": [
+        "La ZAC Ker Lann existe depuis 1991 et couvre 165 hectares. Le centre et l'ouest sont aménagés. Restent le sud, surtout des logements, et le nord, surtout des activités et de la formation",
+        "Au sud : environ 600 logements collectifs ou intermédiaires et 70 maisons individuelles, des espaces de jeux et le groupe scolaire. La densité passe de 39 à 69 équivalents-logements par hectare",
+        "Ces logements s'ajoutent aux 1 700 de la ZAC Multisites : environ 2 400 logements au total sur les deux opérations",
+        "Les chantiers doivent s'étaler sur 15 ans environ. En juillet 2026, la construction des logements n'avait pas commencé, a indiqué le maire en conseil municipal",
+        "Les étangs du campus doivent disparaître : le ruisseau du Mortrais retrouverait un cours plus naturel, bordé de zones humides",
+        "Le projet supprime 1,4 hectare de zones humides et 300 mètres de haies, avec des compensations prévues. L'étude signale plus de 50 chênes abritant le Grand Capricorne, un insecte protégé, que le plan prévoit de préserver",
+        "Le stationnement public au sud est calculé sur 0,2 place par logement, en comptant sur l'arrivée du trambus T4, désormais annoncée pour 2031-2032",
+        "Une partie des terrains dépend du départ de la station d'épuration de Bruz, qui se trouve dans la ZAC. La nouvelle station métropolitaine est annoncée pour 2028",
+        "Le budget d'aménagement était de 50,8 M€ HT fin 2023, financé surtout par la vente des terrains, avec 5,4 M€ attendus de Rennes Métropole",
+        "L'aménageur, Terre & Toit, doit cesser son activité fin 2028 selon Ouest-France. Nous n'avons pas trouvé d'information sur celui qui prendra la suite"
+      ],
+      "qui_decide": [
+        {
+          "nom": "Rennes Métropole",
+          "role": "Responsable de la ZAC depuis 2013 : programme, densité, budget"
+        },
+        {
+          "nom": "Terre & Toit",
+          "role": "Aménageur choisi par la Métropole : achète, viabilise et vend les terrains"
+        },
+        {
+          "nom": "Préfecture d'Ille-et-Vilaine",
+          "role": "Délivre l'autorisation environnementale nécessaire aux travaux"
+        },
+        {
+          "nom": "Mairie de Bruz",
+          "role": "Donne un avis, délivre les permis de construire et réalise le groupe scolaire"
+        }
+      ],
+      "decisions": [
+        {
+          "date": "2019-12-19",
+          "description": "Conseil métropolitain : programme précédent de la ZAC approuvé",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/243500139/Deliberation/2024/757135/5efa7a2925a6b742c560c4f6442e150915c7886b099710bb8fbc28a93ca73d36.pdf"
+        },
+        {
+          "date": "2025-11-28",
+          "description": "Fin de l'enquête publique environnementale. Avis favorable sans réserve de la commissaire enquêtrice",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1012938/b6b1dc7396fa9a9946d085d957775ce4477276f63f188b960bb4886c785ccce2.pdf"
+        },
+        {
+          "date": "2026-01-26",
+          "description": "Conseil municipal de Bruz : avis favorable sur la déclaration de projet",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1012938/b6b1dc7396fa9a9946d085d957775ce4477276f63f188b960bb4886c785ccce2.pdf"
+        },
+        {
+          "date": "2026-02-05",
+          "description": "Conseil métropolitain : déclaration d'intérêt général du projet inscrite à l'ordre du jour",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1012938/b6b1dc7396fa9a9946d085d957775ce4477276f63f188b960bb4886c785ccce2.pdf"
+        }
+      ],
+      "ce_quon_suit": [
+        "L'autorisation environnementale de la préfecture et le début des travaux",
+        "Qui remplacera Terre & Toit après 2028, et avec quel effet sur le calendrier",
+        "Le rythme des logements par rapport à l'ouverture du groupe scolaire",
+        "Le stationnement et les bus entre l'arrivée des habitants et celle du trambus",
+        "Le suivi des compensations : zones humides, haies, arbres protégés"
+      ],
+      "sources": [
+        {
+          "label": "ZAC Ker Lann — déclaration de projet soumise au Conseil métropolitain du 05/02/2026 (annexée à l'avis de Bruz)",
+          "url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1012938/b6b1dc7396fa9a9946d085d957775ce4477276f63f188b960bb4886c785ccce2.pdf"
+        },
+        {
+          "label": "Rennes Métropole — compte rendu financier de la ZAC au 31/12/2023",
+          "url": "https://data.megalis.bretagne.bzh/OpenData/243500139/Deliberation/2024/757135/5efa7a2925a6b742c560c4f6442e150915c7886b099710bb8fbc28a93ca73d36.pdf"
+        },
+        {
+          "label": "Autorité environnementale — avis du 08/08/2025 sur la ZAC Multisites (station d'épuration)",
+          "url": "https://www.mrae.developpement-durable.gouv.fr/IMG/pdf/12419_avis_zac_bruz_35_2025apb75.pdf"
+        },
+        {
+          "label": "Ouest-France — la fin annoncée de Terre & Toit",
+          "url": "https://www.ouest-france.fr/bretagne/ille-et-vilaine/il-ny-a-plus-de-perspectives-en-ille-et-vilaine-lamenageur-terre-toit-va-tirer-le-rideau-dici-deux-ans-121abc70-d37b-11f1-81f2-0d14b9f9c452"
+        }
+      ],
+      "actus_recentes": [
+        {
+          "date": "2026-02-05",
+          "titre": "Le projet soumis au Conseil métropolitain",
+          "detail": "Après l'enquête publique de l'automne 2025, la Métropole est appelée à déclarer le projet d'intérêt général.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1012938/b6b1dc7396fa9a9946d085d957775ce4477276f63f188b960bb4886c785ccce2.pdf",
+          "source_label": "Mégalis Bretagne"
         }
       ]
     }

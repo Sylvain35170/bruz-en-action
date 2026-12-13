@@ -660,7 +660,7 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
                 { label: "Surface de terrain par logement", detail: "10 000 m² ÷ 60 lgts = 167 m² de terrain par logement — toutes circulations, parkings et espaces verts compris.", couleur: "#0369a1" },
                 { label: "Maison individuelle ? Impossible", detail: "Une maison avec jardin nécessite 400 à 600 m² minimum. À 60 lgts/ha, on est structurellement en habitat collectif.", couleur: "#dc2626" },
                 { label: "Hauteur attendue : R+2 à R+4", detail: "Le calcul réel donne 2 à 3 niveaux sur une emprise de 20-25 % (scénario courant dans les ZAC bretonnes), ou jusqu'à R+4-5 au plus près de la station T4 pour dégager plus d'espaces au sol. Pas de tours, mais aucun pavillon.", couleur: "#7c3aed" },
-                { label: "À l'échelle de Ker Lann", detail: "Si Ker Lann concentre ~30 % des 1 700 logements (soit ~510 lgts) sur 8,5 ha, on obtient exactement 60 lgts/ha — soit ~1 170 habitants sur cette zone, l'équivalent d'un petit quartier.", couleur: "#E8A040" },
+                { label: "À l'échelle de Ker Lann", detail: "Le projet prévoit 670 à 700 logements au sud de Ker Lann, en plus des 1 700 de la ZAC Multisites. La densité visée y est d'environ 69 équivalents-logements par hectare.", couleur: "#E8A040" },
               ].map(({ label, detail, couleur }) => (
                 <div key={label} style={{ display: "flex", gap: 14, paddingBottom: 14, marginBottom: 14, borderBottom: "1px solid #f1f5f9" }}>
                   <div style={{ flexShrink: 0, width: 4, background: couleur, borderRadius: 2, alignSelf: "stretch" }} />
