@@ -16,7 +16,7 @@
       "ce_quon_sait": [
         "Mise en service désormais annoncée en 2031–2032 (initialement 2030–2031) — maîtrise d'ouvrage Rennes Métropole ; la ligne part du terminus de la ligne b du métro (Saint-Jacques–Gaîté)",
         "T4 = trambus guidé sur voie propre, ~100–150 places/rame — moins coûteux qu'un tram sur rail",
-        "5 fév. 2026 : Rennes Métropole valide le tracé via Ker Lann, imposant 60 logements/ha sur ce secteur",
+        "Le passage du T4 par Ker Lann figure dans le programme voté par Rennes Métropole en novembre 2023. En février 2026, le projet de la ZAC Ker Lann en tient compte et prévoit un quartier plus dense",
         "Position Jean-René Houssin : terminus à la gare SNCF + navettes électriques vers les quartiers résidentiels",
         "Avr. 2026 : Patrick Roullé nommé délégué municipal aux mobilités",
         "Concertation préalable Rennes Métropole (24 mars-24 juin 2025) : ~170 personnes aux ateliers, 453 contributions, 6 809 visiteurs sur La Fabrique Citoyenne. Bilan adopté par le Bureau Métropolitain le 16/10/2025 (avant les municipales) : abandon de la variante « Gavrinis », abandon du tracé via le secteur Mons, et surtout — le terminus est acté « au-delà de la gare » (pas à la gare elle-même), pour desservir plus loin sur la commune et répondre aux contraintes techniques de recharge du matériel",
@@ -47,7 +47,7 @@
         },
         {
           "date": "2026-02-05",
-          "description": "Conseil Métropolitain : tracé T4 via Ker Lann validé — densité 60 lgts/ha imposée",
+          "description": "Conseil métropolitain : déclaration de projet de la ZAC Ker Lann à l'ordre du jour, avec une densité relevée en lien avec le passage du T4",
           "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1012938/b6b1dc7396fa9a9946d085d957775ce4477276f63f188b960bb4886c785ccce2.pdf"
         },
         {
@@ -189,8 +189,8 @@
         },
         {
           "date": "2026-02-05",
-          "titre": "Rennes Métropole valide le tracé T4 via Ker Lann (60 lgts/ha)",
-          "detail": "Le Conseil Métropolitain du 5 février approuve l'autorisation environnementale de la ZAC Ker Lann et fixe la densité à 60 logements/ha autour du corridor T4. Cette décision entre en tension avec la promesse de Houssin (terminus gare).",
+          "titre": "Ker Lann : un quartier plus dense, en lien avec l'arrivée du T4",
+          "detail": "Le Conseil métropolitain du 5 février examine la déclaration de projet de la ZAC Ker Lann. Le texte prévoit 670 à 700 logements au sud du campus et une densité relevée, en tenant compte du futur passage du T4.",
           "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1012938/b6b1dc7396fa9a9946d085d957775ce4477276f63f188b960bb4886c785ccce2.pdf",
           "source_label": "Délibération Conseil Métropolitain 5 fév. 2026 (Mégalis)"
         },
@@ -258,11 +258,11 @@
       "chapeau": "La ZAC Multisites prévoit 1 700 nouveaux logements sur plusieurs secteurs de Bruz d'ici 2035. Un projet structurant voté en décembre 2025, mais qui soulève des questions concrètes : où exactement, à quelle densité, et avec quels équipements en face ?",
       "ce_quon_sait": [
         "ZAC Multisites : création votée le 15/12/2025 (24 voix pour, 7 contre) — six secteurs (la Gare, le Grand Pâtis, la Haye de Pan, la Maison des Associations, la Noë, Mons), environ 31 ha, 92 000 m² de surface de plancher, environ 1 700 logements ; mixité visée : 30 % locatif social, 15 % accession sociale, 20 % prix encadrés, 35 % libres (délibération de création, Mégalis)",
-        "Ker Lann est une ZAC distincte de la ZAC Multisites : sur le tracé du T4, Rennes Métropole y impose 60 logements/ha (fév. 2026) et prévoit environ 600 logements. Les secteurs de la ZAC Multisites relèvent des densités minimales du PLH : 67 logements/ha en renouvellement urbain, 41 en extension",
+        "Ker Lann est une ZAC distincte de la ZAC Multisites. Rennes Métropole y prévoit 670 à 700 logements au sud du campus, avec une densité visée d'environ 69 équivalents-logements par hectare. Les secteurs de la ZAC Multisites relèvent des densités minimales du PLH : 67 logements/ha en renouvellement urbain, 41 en extension",
         "Juillet 2025 (Ouest-France) : 67 logements annoncés au Vert-Buisson. Le Vert-Buisson n'est pas nommé parmi les six secteurs de la délibération de création — rattachement à la ZAC à vérifier",
         "Réunion publique 2025 : 170 habitants mobilisés — tension principale sur la densité et la mixité",
         "Une charte de bonnes pratiques a été présentée pour l'intégration dans les quartiers existants",
-        "Les 60 logements/ha imposés sur le secteur Ker Lann se situent dans la fourchette des grandes ZAC rennaises récentes : Baud-Chardonnet (~74 lgts/ha, 2 580 logements sur 35 ha) est plus dense, La Courrouze (~42-43 lgts/ha, ~4 800-5 000 logements sur 115 ha dont 40 ha d'espaces verts) l'est moins — la densité de Bruz n'est pas hors norme métropolitaine",
+        "La densité visée au sud de Ker Lann (environ 69 équivalents-logements/ha) se situe dans la fourchette des grandes ZAC rennaises récentes : Baud-Chardonnet (~74 lgts/ha, 2 580 logements sur 35 ha) est plus dense, La Courrouze (~42-43 lgts/ha, ~4 800-5 000 logements sur 115 ha dont 40 ha d'espaces verts) l'est moins — la densité de Bruz n'est pas hors norme métropolitaine",
         "Aménageur : la délibération de création évoque un « aménageur futur », qui financera les voies, réseaux et espaces verts internes ; la part communale de la taxe d'aménagement ne sera pas perçue dans la ZAC. L'aménageur et le programme des équipements publics seront fixés au stade du dossier de réalisation"
       ],
       "qui_decide": [
@@ -283,7 +283,7 @@
         },
         {
           "nom": "Rennes Métropole (43 communes)",
-          "role": "Impose 60 lgts/ha sur Ker Lann via le T4 — contrainte juridiquement opposable. Pilote aussi le PLUi intercommunal.",
+          "role": "Pilote la ZAC Ker Lann, voisine et distincte, et en fixe la densité. Pilote aussi le plan local d'urbanisme intercommunal (PLUi).",
           "niveau": "metropole"
         },
         {
@@ -300,7 +300,7 @@
         },
         {
           "date": "2026-02-05",
-          "description": "Rennes Métropole : impose 60 lgts/ha sur Ker Lann dans le cadre du tracé T4",
+          "description": "Conseil métropolitain : déclaration de projet de la ZAC Ker Lann, voisine, à l'ordre du jour, avec une densité relevée",
           "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1012938/b6b1dc7396fa9a9946d085d957775ce4477276f63f188b960bb4886c785ccce2.pdf"
         }
       ],
@@ -379,7 +379,7 @@
         },
         {
           "date": "2026-02-05",
-          "titre": "Rennes Métropole valide le tracé T4 via Ker Lann — 60 lgts/ha imposés",
+          "titre": "Ker Lann : un quartier plus dense, en lien avec l'arrivée du T4",
           "detail": "Délibération qui contraint directement la densité du secteur Ker Lann dans la ZAC.",
           "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1012938/b6b1dc7396fa9a9946d085d957775ce4477276f63f188b960bb4886c785ccce2.pdf",
           "source_label": "Mégalis"

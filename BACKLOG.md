@@ -46,6 +46,10 @@
 
 ## 🟡 À faire — Dossiers à instruire
 
+- [ ] **Ker Lann (M08)** : retrouver le vote du Conseil métropolitain du 05/02/2026 et confirmer la fin de Terre & Toit (seule source : Ouest-France, résumé)
+- [ ] **PPRI (D27)** : annexe des demandes de Bruz et carte des zones à trouver ; webinaire préfecture le 07/01/2027, enquête publique début 2027
+- [ ] **Incinérateur (M03)** : date de remise en service et taux de TEOM 2027 à suivre
+- [ ] **Illustration D27** à créer (`image: null`)
 - [ ] **Registre ADS (Mégalis, 27/11) — suites** : identifier le bâtiment de la démolition totale rue du Huit-Mai-1944 (PD 035 047 26 00014, commune, D24) ; suivre la décision sur la station d'épuration ; relire contre le PDF les lignes versées le 01/12 (OCR en colonnes). Prochains registres : même traitement — exploiter dans les dossiers plutôt que publier en actu.
 - [ ] **D12** — City stade Siméon Belliard : toujours aucune délibération budgétaire trouvée pour la reconstruction (250-300k€ annoncés) ni avancée sur la procédure judiciaire riverains — re-vérifié le 05/09 (WebSearch), rien de neuf — re-vérifier périodiquement
 - [ ] **D21 (Culture)** — Grand Logis : programmation, événement d'ampleur et évolution de jauge évoqués par la mairie (OF 10/07) mais aucun détail concret trouvé — re-vérifié le 05/09, la saison 2026-2027 est en ligne (legrandlogis-bruz.fr) mais toujours aucune trace de l'événement d'ampleur/jauge annoncé — re-creuser dès que la mairie communique

@@ -220,7 +220,7 @@
           "capacite": "50 places assises"
         }
       ],
-      "note": "Le Musikhall (Parc Expo Rennes Aéroport, Bruz) accueille jusqu'à 7 000 personnes — salle d'envergure nationale, distincte des équipements municipaux.",
+      "note": "Le Musikhall (Parc Expo Rennes Aéroport, Bruz) est fermé aux spectacles pour rénovation. Il pourra accueillir jusqu'à 9 000 personnes à sa réouverture, prévue en 2028. Il ne fait pas partie des équipements municipaux.",
       "source": "agendaculturel.fr + legrandlogis-bruz.fr"
     }
   },
@@ -229,14 +229,16 @@
       "logements_prevus": 1700,
       "horizon": "2035",
       "date_creation_officielle": "2025-12",
-      "description": "ZAC répartie sur plusieurs secteurs de la commune, dont Ker Lann Sud",
+      "description": "ZAC répartie sur six secteurs de la commune. Ker Lann n'en fait pas partie : c'est une ZAC distincte, pilotée par Rennes Métropole",
       "impact_scolaire_estime": "~850 enfants scolarisables supplémentaires (base 0,5 enfant/logement)"
     },
     "secteurs_principaux": [
-      "Ker Lann",
-      "Vert Buisson",
-      "Cicé-Blossac",
-      "Centre-ville"
+      "Gare",
+      "Grand Pâtis",
+      "Haye de Pan",
+      "Maison des Associations",
+      "La Noë",
+      "Mons"
     ]
   },
   "transports": {

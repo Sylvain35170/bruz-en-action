@@ -458,7 +458,7 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
               Cinq sont en renouvellement urbain, un seul en extension (environ 9 ha). Densités minimales du programme local de l&apos;habitat :
               67 logements/ha en renouvellement, 41 en extension.
               <strong> Ker Lann n&apos;en fait pas partie</strong> : c&apos;est une ZAC distincte, sur le tracé du T4, où Rennes Métropole
-              impose 60 logements à l&apos;hectare et prévoit environ 600 logements.
+              prévoit 670 à 700 logements, avec une densité visée d&apos;environ 69 équivalents-logements à l&apos;hectare.
             </InfoBox>
             <InfoBox icon="⚖️" titre="Bruz décide — mais pas seule">
               La ZAC Multisites est une initiative communale. Mais ses densités découlent du programme local de l&apos;habitat
@@ -534,7 +534,7 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
                 <div style={{ fontSize: 12, color: "#7c3aed", marginBottom: 14 }}>EPCI — compétences : urbanisme, mobilités, habitat intercommunal</div>
                 <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
                   {[
-                    { label: "Sur Ker Lann", detail: "Impose 60 logements/ha dans le cadre du tracé T4. C'est une densité minimale contraignante, pas une recommandation — Bruz doit s'y conformer pour obtenir les financements T4 et la desserte." },
+                    { label: "Sur Ker Lann", detail: "Pilote cette ZAC, distincte de la ZAC Multisites, et en fixe la densité. Le projet de 2026 la relève en tenant compte de l'arrivée du T4. La commune donne un avis." },
                     { label: "Sur le PLUi", detail: "Pilote le Plan Local d'Urbanisme intercommunal qui s'imposera à toutes les communes du territoire. La révision en cours fixe les règles de densité pour les années à venir." },
                     { label: "Point clé", detail: "Bruz est membre de Rennes Métropole et y vote au Conseil Métropolitain. La Métropole n'est pas un acteur extérieur — les élus bruzois y siègent et peuvent peser sur les décisions." },
                   ].map(({ label, detail }) => (
@@ -571,7 +571,7 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
           <section style={{ marginBottom: 48 }}>
             <SectionTitle>La densité : ce que 60 lgts/ha signifie vraiment</SectionTitle>
             <p style={{ fontSize: 14, color: "#64748b", lineHeight: 1.7, marginBottom: 24 }}>
-              Le chiffre de 60 logements par hectare, imposé à Ker Lann, est mentionné dans les délibérations — mais rarement expliqué.
+              Le chiffre de 60 logements par hectare est cité comme objectif dans le projet de Ker Lann, mais rarement expliqué.
               C&apos;est aussi le bon ordre de grandeur pour les secteurs de la ZAC Multisites (41 à 67 logements/ha). Que signifie-t-il
               concrètement pour les habitants ?
             </p>
@@ -674,7 +674,7 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
 
             {/* ZAN */}
             <div style={{ background: "#f0f9ff", border: "1px solid #bae6fd", borderLeft: "4px solid #0369a1", borderRadius: 12, padding: "20px 24px", marginBottom: 16 }}>
-              <div style={{ fontSize: 13, fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.06em", color: "#0369a1", marginBottom: 12 }}>Pourquoi 60 lgts/ha est un minimum, pas un maximum</div>
+              <div style={{ fontSize: 13, fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.06em", color: "#0369a1", marginBottom: 12 }}>Pourquoi construire plus dense</div>
               <p style={{ margin: "0 0 16px", fontSize: 14, color: "#0c4a6e", lineHeight: 1.75 }}>
                 Pendant des décennies, construire de nouveaux logements à Bruz signifiait prendre de nouvelles terres : champs, prairies, lisières de forêt.
                 Ce modèle est désormais interdit par la loi <strong>Zéro Artificialisation Nette (ZAN)</strong> votée en 2021.
@@ -696,7 +696,7 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
               </div>
               <div style={{ background: "#0369a1", borderRadius: 8, padding: "12px 16px" }}>
                 <div style={{ fontSize: 13, color: "#fff", lineHeight: 1.65 }}>
-                  <strong>Ordre de grandeur, à Ker Lann :</strong> à 17 lgts/ha (pavillonnaire), les quelque 500 à 600 logements prévus occuperaient ~30 ha ; à 60 lgts/ha, une dizaine d&apos;hectares suffisent. D&apos;où la densité imposée par la Métropole. Et d&apos;ici 2035-2050, les révisions du PLUi pousseront probablement encore plus haut.
+                  <strong>Ordre de grandeur, à Ker Lann :</strong> à 17 lgts/ha (pavillonnaire), les quelque 670 logements prévus occuperaient près de 40 ha ; à 60 lgts/ha, une dizaine d&apos;hectares suffisent.
                 </div>
               </div>
             </div>
@@ -716,7 +716,7 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
                     densite: "~62 lgts/ha",
                     hauteur: "R+3 à R+7 (plus haut près du métro)",
                     logements: "~3 000 logements sur ~48 ha",
-                    note: "La référence la plus proche de Ker Lann : même densité, même métropole, déjà habité. Un mix de collectif moyen (R+3-4) et de quelques immeubles plus hauts sur les axes structurants.",
+                    note: "La référence la plus proche de Ker Lann : densité comparable, même métropole, déjà habité. Un mix de collectif moyen (R+3-4) et de quelques immeubles plus hauts sur les axes structurants.",
                     couleur: "#0E2F62",
                   },
                   {
@@ -825,7 +825,7 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
                 et une ville dynamique doit accueillir de nouveaux habitants. La ZAC Multisites est une réponse légitime à ce besoin.
               </p>
               <p style={{ margin: "0 0 12px", fontSize: 14, color: "#334155", lineHeight: 1.75 }}>
-                La densité de 60 lgts/ha imposée sur Ker Lann, à côté de la ZAC Multisites, est une condition du T4 — on ne peut pas avoir la ligne sans la densité.
+                À Ker Lann, à côté de la ZAC Multisites, la Métropole lie la densité du futur quartier à l&apos;arrivée du T4.
                 C'est un choix politique clair : <strong>accepter la densification en échange d'une desserte en transport en commun</strong>.
                 Ce choix mérite d'être assumé publiquement, pas présenté comme une contrainte subie de la Métropole.
               </p>
@@ -850,7 +850,7 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
                 { periode: "2026–2027", description: "Besoins scolaires de la ZAC au-delà du 4e groupe scolaire de Ker Lann : extension ou nouvelle école ?", importance: "haute" },
                 { periode: "2026–2028", description: "Dépôts de permis de construire secteur par secteur — le calendrier réel va se révéler.", importance: "moyenne" },
                 { periode: "2027–2030", description: "Premiers chantiers — impact sur la circulation et la qualité de vie des riverains.", importance: "neutre" },
-                { periode: "2031+", description: "Arrivée du T4 : les logements Ker Lann auront-ils la densité promise à Rennes Métropole ?", importance: "neutre" },
+                { periode: "2031+", description: "Arrivée du T4 : où en seront les logements de Ker Lann ?", importance: "neutre" },
               ].map((item, i) => (
                 <div key={i} style={{ display: "flex", gap: 16, background: "#fff", border: "1px solid #e2e8f0", borderRadius: 10, padding: "14px 18px", alignItems: "flex-start" }}>
                   <div style={{ flexShrink: 0, minWidth: 80 }}>
@@ -914,7 +914,7 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
               {[
                 { icon: "👥", titre: "2ème ville de la métropole", texte: "20 461 habitants (population légale en vigueur au 1er janvier 2026) et 1,3 % de croissance par an depuis 2017. La ville grandit plus vite que sa desserte vers Rennes." },
                 { icon: "🚆", titre: "Gare TER déjà là", texte: "Bruz a une gare SNCF en service (lignes vers Redon et Messac-Guipry, une vingtaine de trains par jour, 12 à 15 minutes jusqu'à Rennes), à environ 500 m du centre-bourg. Un terminus T4 à la gare en ferait un pôle d'échanges train + trambus." },
-                { icon: "🏗️", titre: "Ker Lann en développement", texte: "Le secteur de Ker Lann concentre emplois, campus et logements futurs. Le T4 conditionne sa densification : 60 logements à l'hectare le long du corridor, selon la délibération de février 2026." },
+                { icon: "🏗️", titre: "Ker Lann en développement", texte: "Le secteur de Ker Lann concentre emplois, campus et logements futurs. L'arrivée du T4 est l'une des raisons données par la Métropole pour y construire plus dense." },
                 { icon: "🚗", titre: "Un trafic à construire", texte: "Le projet table à terme sur 16 000 voyages par jour, contre environ 4 600 aujourd'hui à Bruz. C'est un fait. L'avis est celui d'un élu : Patrick Roullé, délégué municipal aux mobilités, juge l'objectif irréaliste au vu des comptages municipaux (Ouest-France, 09/07/2026)." },
               ].map(({ icon, titre, texte }) => (
                 <div key={titre} style={{ background: "#fff", border: "1px solid #e2e8f0", borderRadius: 12, padding: "18px 20px" }}>
