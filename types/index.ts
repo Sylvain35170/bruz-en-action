@@ -36,6 +36,14 @@ export interface Actu {
   source_url?: string;
   source_url_expiree?: boolean;
   lien_expire_risque?: boolean;
+  /** Actu principale de l'accueil (21 jours max, cf. components/ALaUne.tsx) */
+  a_la_une?: boolean;
+  /** Titre réécrit en français courant pour l'accueil */
+  titre_court?: string;
+  /** « Ce que ça change à Bruz », affiché sous l'actu principale */
+  impact?: string;
+  /** Image de l'actu principale ; à défaut, celle du dossier lié */
+  image?: string;
 }
 
 export interface SourceSurvellee {

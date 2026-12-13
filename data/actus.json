@@ -6,6 +6,9 @@
   "actus": [
     {
       "id": "analyse-rave-bonna-sabla-2026-12",
+      "a_la_une": true,
+      "titre_court": "Rave-party à Bonna Sabla : ce qui s'est passé dans la nuit du 5 au 6 décembre",
+      "impact": "La friche appartient à Rennes Métropole, qui veut y accueillir des entreprises, avec plus de 150 emplois visés. Nous suivons la sécurisation du site et le calendrier du projet.",
       "titre": "Rave-party dans l'ancienne usine Bonna Sabla : ce qui s'est passé le week-end du 5-6 décembre",
       "source_url": "https://www.ille-et-vilaine.gouv.fr/Actualites/Espace-presse/Communiques-de-presse/2026/Rassemblement-musical-interdit-en-cours-a-Bruz",
       "source_label": "Préfecture d'Ille-et-Vilaine",
