@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-14",
     "version": "3.0"
   },
   "dossiers": [
@@ -3758,16 +3758,20 @@
     },
     {
       "id": "D27",
-      "titre": "Zones inondables : 289 logements de Bruz concernés par le futur plan de l'État",
+      "titre": "Zones inondables : près de 300 logements de Bruz concernés par le futur plan de l'État",
       "categorie": "Environnement",
       "statut": "en_cours",
       "featured": true,
-      "last_activity": "2026-12-07",
+      "last_activity": "2026-12-13",
       "date_ouverture": "2026-12-13",
-      "chapeau": "L'État révise le plan qui dit où, et comment, on peut construire en zone inondable : le PPRI. À Bruz, 289 logements sont dans le périmètre du projet. L'enquête publique, prévue début 2027, sera le moment pour chaque habitant de vérifier sa situation et de donner son avis.",
+      "chapeau": "L'État révise le plan qui dit où, et comment, on peut construire en zone inondable : le PPRI. À Bruz, près de 300 logements sont dans le périmètre du projet, dont une centaine qui n'étaient pas classés jusqu'ici. L'enquête publique, prévue début 2027, sera le moment pour chaque habitant de vérifier sa situation et de donner son avis.",
       "ce_quon_sait": [
         "Le plan de prévention du risque d'inondation (PPRI) est établi par l'État, et non par la commune. Il délimite les zones exposées aux débordements de cours d'eau et fixe ce qu'on peut y construire ou y rénover.",
-        "Le projet « Vilaine amont » couvre 56 communes, dont Bruz. Selon Rennes Métropole, 289 logements bruzois se trouvent dans l'une des zones réglementées, sur plus de 22 200 dans la métropole. Bruz est l'une des communes les plus concernées en surface.",
+        "Le projet « Vilaine amont » couvre 56 communes, dont Bruz. Ouest-France, qui cite les données de Rennes Métropole, compte 297 logements bruzois en zone réglementée (13 décembre 2026), soit 106 de plus que dans le plan de 2007. La Métropole avait d'abord communiqué le chiffre de 289 : nous n'avons pas trouvé l'explication de cet écart.",
+        "Ces 297 logements se répartissent en trois couleurs : 159 en zone bleue, 90 en zone verte et 48 en zone rouge, celle où le risque est le plus fort.",
+        "Cicé-Blossac est le quartier où la carte change le plus : 45 logements supplémentaires y passent en zone bleue. Le maire cite aussi 17 logements de plus du côté du parc de l'An 2000, 15 à Pont-Réan et 15 dans une bande verte peu urbanisée. La maison de l'enfance de Carcé entre également dans le périmètre.",
+        "Pour la ZAC Multisites, seule une partie du quartier du Grand Pâtis est concernée, selon le maire. Il juge l'effet « marginal » pour le développement de la ville, mais « pas anodin » pour les propriétaires.",
+        "Une première réunion publique a eu lieu le 11 décembre 2026 à Rennes Métropole. Des habitants de Cicé-Blossac y ont contesté leur classement.",
         "La référence est la crue « centennale » : chaque année, elle a 1 % de risque de se produire. Un terrain peut donc être classé inondable même si personne ne l'a jamais vu sous l'eau.",
         "En janvier 2025, la Seiche a atteint à Bruz un niveau historique, d'après la préfecture. Malgré cela, cette crue reste en dessous de la crue centennale qui sert de base au plan.",
         "Être en zone inondable ne rend pas forcément un terrain inconstructible : les règles dépendent du niveau de risque. En zone bleue, le principe est d'autoriser sous conditions. En zones verte et rouge, les constructions neuves sont interdites par principe, avec des exceptions. Le projet compte six zones au total.",
@@ -3820,9 +3824,14 @@
         "Les dates de l'enquête publique, prévue en tout début d'année 2027 : c'est là que les habitants pourront consulter les cartes et déposer leurs observations",
         "Les demandes de modification de la Ville de Bruz, et la réponse de l'État",
         "L'approbation du plan, attendue d'ici mi-2027",
-        "Les rues et quartiers de Bruz concernés, une fois le zonage mis en ligne"
+        "Le détail du classement rue par rue, une fois le zonage mis en ligne",
+        "Les réponses apportées aux habitants de Cicé-Blossac qui contestent leur classement"
       ],
       "sources": [
+        {
+          "label": "Ouest-France — 297 maisons classées en zone inondable à Bruz (13/12/2026, réservé aux abonnés)",
+          "url": "https://www.ouest-france.fr/bretagne/rennes-35000/jai-du-mal-a-comprendre-a-bruz-297-maisons-classees-en-zone-inondable-dapres-la-nouvelle-carte-de-letat-b222f8d2-f616-11f1-b219-3f5f3696a494"
+        },
         {
           "label": "Préfecture d'Ille-et-Vilaine — la révision des PPRI (mise à jour du 19/11/2026)",
           "url": "https://www.ille-et-vilaine.gouv.fr/Actions-de-l-Etat/Risques-naturels-et-technologiques/Risques-tous-resilients/Les-risques-naturels/Inondation/La-revision-des-PPRI-en-Ille-et-Vilaine"
@@ -3845,6 +3854,13 @@
         }
       ],
       "actus_recentes": [
+        {
+          "date": "2026-12-13",
+          "titre": "« J’ai du mal à comprendre » : à Bruz, 297 maisons classées en zone inondable d’après la nouvelle carte de l’État",
+          "detail": "Le projet de plan de l'État classe 297 logements bruzois en zone inondable, soit 106 de plus qu'en 2007. Cicé-Blossac est le quartier le plus touché par le changement, avec 45 logements supplémentaires. Des habitants contestent leur classement ; l'enquête publique est prévue début 2027.",
+          "source_url": "https://www.ouest-france.fr/bretagne/rennes-35000/jai-du-mal-a-comprendre-a-bruz-297-maisons-classees-en-zone-inondable-dapres-la-nouvelle-carte-de-letat-b222f8d2-f616-11f1-b219-3f5f3696a494",
+          "source_label": "Ouest-France"
+        },
         {
           "date": "2026-12-07",
           "titre": "Rennes et la Métropole donnent un avis favorable, sous conditions",

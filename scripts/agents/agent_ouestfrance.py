@@ -42,17 +42,22 @@ MOTS_EXCLUS = [
     "météo", "horoscope",
 ]
 
+# Tous les articles de la page, quelle que soit leur rubrique : Ouest-France classe
+# souvent les grands sujets bruzois sous /rennes-35000/ ou /societe/ (14/12/2026 :
+# « 297 maisons classées en zone inondable » ratée car seul /bruz-35170/bruz-… était lu).
+# Le tri se fait ensuite dans _filter. Un article se reconnaît à l'UUID de son URL.
 JS_EXTRACT = """
 (function() {
   const results = [];
   const seen = new Set();
-  const links = document.querySelectorAll('a[href*="/bretagne/bruz-35170/bruz-"]');
+  const links = document.querySelectorAll('a[href]');
   for (const a of links) {
     const url = a.href.split('?')[0].split('#')[0];
+    if (!/^https:\\/\\/www\\.ouest-france\\.fr\\/.+-[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/.test(url)) continue;
     if (seen.has(url)) continue;
-    seen.add(url);
     const titre = a.textContent.trim().replace(/\\s+/g, ' ');
-    if (titre.length < 8) continue;
+    if (titre.length < 8) continue;  // lien-image : le lien-titre suit, ne pas le marquer vu
+    seen.add(url);
     const container = a.closest('article') || a.closest('li') || a.parentElement;
     const time = container ? container.querySelector('time') : null;
     const dateStr = time ? (time.getAttribute('datetime') || '').substring(0,10) : '';
@@ -76,8 +81,9 @@ def _filter(articles: list[dict]) -> list[dict]:
         except ValueError:
             pass
         texte = (a.get("titre", "") + " " + a.get("resume", "")).lower()
-        titre_lower = a.get("titre", "").lower()
-        if not any(k in titre_lower for k in MOTS_SUJET) and not any(k in texte for k in MOTS_THEME):
+        # Bruz peut n'apparaître que dans le chapô ou dans la rubrique de l'URL.
+        rubrique_bruz = "/bruz-35170/" in a.get("url", "")
+        if not rubrique_bruz and not any(k in texte for k in MOTS_SUJET + MOTS_THEME):
             continue
         if any(k in texte for k in MOTS_EXCLUS):
             continue
