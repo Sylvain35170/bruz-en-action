@@ -249,3 +249,46 @@ une continuité écologique lisible de gauche à droite.*
 > du prompt. Format 1456 × 720. Après génération :
 > `python3 scripts/integre_illustration.py` puis repasser `image` de `null` à
 > `/bruz-en-action/illus-d26-biodiversite.webp` dans `data/dossiers.json`.
+
+---
+
+### D27 — Zones inondables
+`public/illus-d27-inondation.webp` *(ajouté le 2026-12-14 — dossier ouvert sans illustration)*
+
+```
+A wide horizontal scene of a small French town beside a river in winter. On the
+left, the river has calmly spilled over its banks into a flat meadow, with bare
+willow trees and a wooden fence standing in shallow still water. In the middle,
+the ground rises gently in three clearly separated flat bands of blue, from
+medium to very pale, like zones on a map. On the right, on higher dry ground, a
+row of white houses with dark slate roofs; the lowest house stands just at the
+edge of the palest band. Two residents on a raised footpath look at the river,
+one holding a folded map. Calm, explanatory atmosphere — no disaster, no
+rescue, no damaged houses, no rain.
+```
+*Intention : expliquer un zonage (PPRI), pas montrer une catastrophe. Les bandes
+de bleu = les zones réglementées ; la maison en limite = les 289 logements concernés.*
+
+> Coller le **bloc de style** à la fin du prompt. Après génération :
+> `python3 scripts/integre_illustration.py D27 inondation <image>` (renseigne aussi `image`).
+
+---
+
+### Eau — dossier à créer (numéro à attribuer)
+`public/illus-dXX-eau.webp` *(ajouté le 2026-12-14 — en avance sur le dossier)*
+
+```
+A wide horizontal scene showing the journey of water through a small French
+town, read from left to right. On the left, a low river with visible dry banks
+and a few reeds. In the middle, a simple water tower and a street of white
+houses with dark slate roofs, with a cutaway of the ground revealing one
+continuous pipe running underneath; in a kitchen window, a person fills a glass
+at the tap. On the right, a small wastewater treatment plant with two round
+settling basins seen from a slight angle, and a clean stream flowing back to
+the river. A single gold line follows the water along the whole route. Calm,
+clear, educational atmosphere.
+```
+*Intention : ressource (sécheresse) → robinet → station d'épuration, les deux
+premières pièces du dossier étant la sortie de crise sécheresse et le permis de la station.*
+
+> Coller le **bloc de style** à la fin du prompt. À intégrer seulement une fois le dossier créé.
