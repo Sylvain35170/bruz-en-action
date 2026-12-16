@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-15",
     "source": "Ville de Bruz, Grand Logis, Handisport, Les Trans"
   },
   "evenements": [
@@ -115,78 +115,6 @@
       "date_fin": "2026-11-27"
     },
     {
-      "id": "agenda-ae1998b7",
-      "titre": "Projection du film « c’est la vie Ginette »",
-      "date": "2026-11-13",
-      "categorie": "Médiathèque",
-      "lien": "https://www.ville-bruz.fr/agenda/projection-du-film-cest-la-vie-ginette/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-663053ee",
-      "titre": "Atelier d’arts plastiques : apprendre à utiliser la tempera",
-      "date": "2026-11-13",
-      "categorie": "Atelier",
-      "lien": "https://www.ville-bruz.fr/agenda/atelier-darts-plastiques-apprendre-a-utiliser-la-tempera-3/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-7b70a4fb",
-      "titre": "Concours de belote sans annonce",
-      "date": "2026-11-13",
-      "categorie": "Jeux",
-      "lien": "https://www.ville-bruz.fr/agenda/concours-de-belote-sans-annonce/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-86431521",
-      "titre": "Exposition sur la Marqueterie",
-      "date": "2026-11-13",
-      "categorie": "Exposition",
-      "lien": "https://www.ville-bruz.fr/agenda/exposition-sur-la-marqueterie-4/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-8ed4a174",
-      "titre": "Coup de pouce informatique",
-      "date": "2026-11-14",
-      "categorie": "Atelier",
-      "lien": "https://www.ville-bruz.fr/agenda/coup-de-pouce-informatique-2/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-45919088",
-      "titre": "Espace de Gratuité",
-      "date": "2026-11-14",
-      "categorie": "Association",
-      "lien": "https://www.ville-bruz.fr/agenda/espace-de-gratuite/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-33af0a6b",
-      "titre": "Ateliers de marqueterie",
-      "date": "2026-11-14",
-      "categorie": "Atelier",
-      "lien": "https://www.ville-bruz.fr/agenda/ateliers-de-marqueterie-3/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-fdb1ac24",
-      "titre": "Le Salon de l’Etudiant",
-      "date": "2026-11-14",
-      "categorie": "Enfance - jeunesse",
-      "lien": "https://www.ville-bruz.fr/agenda/le-salon-de-letudiant/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
       "id": "agenda-596b2552",
       "titre": "Shooting photo au profit du Téléthon",
       "date": "2026-11-14",
@@ -195,24 +123,6 @@
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie",
       "date_fin": "2026-11-15"
-    },
-    {
-      "id": "agenda-7597151a",
-      "titre": "Troc aux plants",
-      "date": "2026-11-14",
-      "categorie": "Association",
-      "lien": "https://www.ville-bruz.fr/agenda/troc-aux-plants/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-c1b323d6",
-      "titre": "Exposition sur la Marqueterie",
-      "date": "2026-11-14",
-      "categorie": "Exposition",
-      "lien": "https://www.ville-bruz.fr/agenda/exposition-sur-la-marqueterie-5/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
     },
     {
       "id": "agenda-a554ca05",
@@ -265,24 +175,6 @@
       "date": "2026-11-18",
       "categorie": "Rencontre",
       "lien": "https://www.ville-bruz.fr/agenda/rencontre-comment-accompagner-la-fin-de-vie/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-3ac4c340",
-      "titre": "Crok’histoires",
-      "date": "2026-11-18",
-      "categorie": "Médiathèque",
-      "lien": "https://www.ville-bruz.fr/agenda/crokhistoires-3/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-bacadcf4",
-      "titre": "P’tites oreilles, grandes questions",
-      "date": "2026-11-18",
-      "categorie": "Médiathèque",
-      "lien": "https://www.ville-bruz.fr/agenda/ptites-oreilles-grandes-questions-2/",
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie"
     },
@@ -368,15 +260,6 @@
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie",
       "date_fin": "2026-12-04"
-    },
-    {
-      "id": "agenda-ce4ca46e",
-      "titre": "Crok’histoires",
-      "date": "2026-11-25",
-      "categorie": "Médiathèque",
-      "lien": "https://www.ville-bruz.fr/agenda/crokhistoires/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
     },
     {
       "id": "agenda-e14480b9",
@@ -1012,6 +895,24 @@
       "source": "agenda_mairie"
     },
     {
+      "id": "agenda-3ac4c340",
+      "titre": "Crok’histoires",
+      "date": "2026-12-16",
+      "categorie": "Médiathèque",
+      "lien": "https://www.ville-bruz.fr/agenda/crokhistoires-3/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-bacadcf4",
+      "titre": "P’tites oreilles, grandes questions",
+      "date": "2026-12-16",
+      "categorie": "Médiathèque",
+      "lien": "https://www.ville-bruz.fr/agenda/ptites-oreilles-grandes-questions-2/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
       "id": "agenda-a86ab142",
       "titre": "Randonnée pédestre",
       "date": "2026-12-16",
@@ -1057,6 +958,15 @@
       "source": "agenda_mairie"
     },
     {
+      "id": "agenda-117de0b6",
+      "titre": "Inter+Café : Histoires bretilliennes",
+      "date": "2026-12-18",
+      "categorie": "Rencontre",
+      "lien": "https://www.ville-bruz.fr/agenda/intercafe-histoires-bretilliennes/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
       "id": "agenda-364494fe",
       "titre": "Histoires au creux des bras",
       "date": "2026-12-19",
@@ -1071,6 +981,15 @@
       "date": "2026-12-19",
       "categorie": "Danse",
       "lien": "https://www.ville-bruz.fr/agenda/bal-des-enfants/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-4fd9e022",
+      "titre": "Jury Prix Ados",
+      "date": "2026-12-19",
+      "categorie": "Médiathèque",
+      "lien": "https://www.ville-bruz.fr/agenda/jury-prix-ados/",
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie"
     },
@@ -1103,6 +1022,15 @@
       "date_fin": "2026-12-23"
     },
     {
+      "id": "agenda-ce4ca46e",
+      "titre": "Crok’histoires",
+      "date": "2026-12-30",
+      "categorie": "Médiathèque",
+      "lien": "https://www.ville-bruz.fr/agenda/crokhistoires/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
       "id": "agenda-44f32dc7",
       "titre": "Ala.ni – Sunshine music – Complet",
       "date": "2027-01-08",
@@ -1127,6 +1055,15 @@
       "date": "2027-01-13",
       "categorie": "Concert",
       "lien": "https://www.ville-bruz.fr/agenda/cine-concert-jemima-johnny/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-376ef6f8",
+      "titre": "Crok’histoires",
+      "date": "2027-01-13",
+      "categorie": "Médiathèque",
+      "lien": "https://www.ville-bruz.fr/agenda/crokhistoires-2/",
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie"
     },

@@ -1,9 +1,30 @@
 {
   "meta": {
-    "last_updated": "2026-12-05",
+    "last_updated": "2026-12-16",
     "note": "Actus de suivi des promesses — une actu = un événement daté lié à une ou plusieurs promesses"
   },
   "actus": [
+    {
+      "id": "of-7bab3a7c",
+      "titre": "Cicé-Blossac : fin des dépôts de couches sales, un suspect interpellé",
+      "date": "2026-12-15",
+      "detail": "Le soulagement à Cicé-Blossac. Depuis plus de trois ans, des couches souillées étaient déposées à répétition dans le quartier. Un suspect a été interpellé au terme d'une longue enquête. Le problème empoisonnait le quotidien des riverains et mobilisait du monde depuis des années.",
+      "source_url": "https://www.ouest-france.fr/societe/faits-divers/un-vrai-soulagement-il-semait-des-couches-sales-dans-ce-quartier-huppe-pendant-des-annees-en-bretagne-un-suspect-interpelle-10a78a30-f88d-11f1-8d3c-6c4c1e8f88a2",
+      "source_label": "Ouest-France",
+      "type": "presse",
+      "dossier": "D07"
+    },
+    {
+      "id": "megalis-3a30d252",
+      "titre": "Finances — Subvention d'équilibre 2026 — Budget annexe restauration",
+      "date": "2026-12-14",
+      "detail": "Le Conseil municipal a autorisé à l'unanimité le versement d'une subvention d'équilibre de 335 000 € au budget annexe Restauration pour l'exercice 2026. Cette allocation contribue à l'équilibre budgétaire du service municipal de restauration.",
+      "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1253685/0b13ede911f268d07a481d07dc8abbae4468ad8047f968b0df78e0d4fe930aa6.pdf",
+      "source_label": "Mégalis — Délibération",
+      "type": "megalis",
+      "dossier": "D03",
+      "titre_court": "Restauration municipale : 335 000 € de subvention d'équilibre"
+    },
     {
       "id": "analyse-rave-bonna-sabla-2026-12",
       "a_la_une": true,

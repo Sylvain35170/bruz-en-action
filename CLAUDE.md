@@ -223,6 +223,14 @@ jamais déclencher `flow.run_local_server()` sous launchd, cf. incident 6 j du 2
 ---
 
 ## Pièges connus
+### 2026-12-14 — Illustrations générées par IA : cadre blanc et bandeau très étroit
+- Les images reçues (1408 × 704) ont un cadre blanc de 36 à 52 px : le rogner avant `scripts/integre_illustration.py`, qui ne le fait pas.
+- Sur ordinateur, le bandeau d'un dossier fait 1200 × 260 px en `object-fit: cover` : seule une bande centrale est visible (les enfants de D25 sont presque hors cadre). Demander dans le prompt les personnages et sujets clés à mi-hauteur, et contrôler la page rendue, pas seulement l'image.
+
+### 2026-12-14 — Échéances (connexion `claude`, domaine) : les lire à la source
+- Connexion du CLI : `~/.local/bin/claude auth status` → `loginExpiresAt` (22/12/2026 à 13h55 heure de Paris au 14/12), au lieu d'une fourchette estimée.
+- Domaine : `whois -h whois.nic.fr bruzenaction.fr` → échéance 04/12/2029. « Renouvellement : Aucune » chez OVH avait été pris à tort pour une urgence.
+
 ### 2026-12-07 — Registre ADS Mégalis : chaque publication supprime la précédente
 - Le registre des autorisations du droit des sols est republié à chaque mise à jour sous un nouvel ID (`Hors_prefecture/2026/<id>/<hash>.pdf`) et l'ancien passe en 404 : le lien du 27/11 (1239190) est mort le 05/12, remplacé par 1244390. **À chaque nouvelle version : remplacer toutes les URL de l'ancienne dans `data/dossiers.json`** (D05, D10, D15, D24) et comparer les décisions plutôt que publier une actu.
 
