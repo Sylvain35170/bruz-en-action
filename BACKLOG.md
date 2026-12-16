@@ -6,7 +6,7 @@
 - [ ] **Veille — connexion du CLI `claude` à renouveler avant le 22/12 à 13h55** (date exacte lue le 14/12 avec `claude auth status` ; sinon la sélection retombe en panne comme du 20 au 23/10) : `claude auth login` ou `claude setup-token`, puis revérifier `loginExpiresAt`.
 - [ ] **Veille — alerte trompeuse** : un `claude` introuvable ou cassé (`Exec format error`) est classé « cause réseau, rien à faire » par `run_agents.py` ; le traiter comme une vraie erreur.
 - [ ] **Supprimer `~/.venvs/bruz-en-action.cassé-3.14.5`** (demander avant) — le départ autonome de 17h est confirmé les 11 et 12/12.
-- [ ] **« À la une » de l'accueil (`components/ALaUne.tsx`, cc62c0b)** — passer la une de la rave-party au pôle santé de la rue de Gavrinis (champs `a_la_une`, `titre_court`, `impact` dans `actus.json`) ; à chaque revue, donner un `titre_court` aux actes Mégalis (intitulés bruts illisibles).
+- [ ] **« À la une » de l'accueil (`components/ALaUne.tsx`, cc62c0b)** — une passée le 16/12 sur Cicé-Blossac (`of-7bab3a7c`) ; reste le pôle santé de la rue de Gavrinis, à épingler quand son actu sera prête (champs `a_la_une`, `titre_court`, `impact` dans `actus.json`) ; à chaque revue, donner un `titre_court` aux actes Mégalis (intitulés bruts illisibles).
 
 *(rien — l'audit site fond & forme, `AUDIT_SITE_2026-07.md`, est terminé : lots 1 à 4 tous livrés, dernier en date le 17/07 avec `/histoire`, `/connaitre-bruz` et `/glossaire`. Détail dans le git log.)*
 
