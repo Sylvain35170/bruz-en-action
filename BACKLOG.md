@@ -32,7 +32,6 @@
 
 ## 🟡 À faire — Agents de veille
 - [ ] **Sélection — résumés Mégalis encore faux malgré le texte du PDF** : revue du 17/12 (CM du 14/12), 5 résumés sur 13 retenus corrigés à la main, les erreurs portant sur qui paie et le sens de la décision : quote-part EPF de 425 k€ présentée comme celle de la Ville, avenant Plan B lu à l'envers, acompte de L'Escale (72 k€) pris pour la subvention (144 k€), dérogation de la semaine de 4 jours présentée comme accordée. En cause, probablement l'extrait de 1 800 caractères (montants et dispositif au-delà) et les dernières pages scannées (vote invisible sans OCR). Pistes : élargir l'extrait autour de « délibéré », passer en OCR les pages sans couche texte.
-- [ ] **Presse — erreurs 429 de Google News** (1re fois le 17/12 : 2 recherches sur 9 non lues) : les 9 requêtes partent en 4 s, sans pause ni nouvel essai. Correctif proposé : une pause de 2 s entre les requêtes et un nouvel essai après 30 s en cas de 429 (`agent_presse.run`).
 
 - [ ] **Alerte de panne sur la page des bulletins** (Bruz Mag, Semaine à Bruz) : si elle ne répond pas, le mail ne le dit pas encore, contrairement aux autres sources (13/12)
 - [ ] **Pages mairie re-proposées en « (mise à jour) » sans changement visible** — « Broyage des végétaux à domicile » est revenu 4 fois depuis le 09/10 (rejets des 12/10, 09/12 et 13/12). Piste : ne re-proposer une page déjà rejetée que si son texte principal change vraiment (comparer le contenu, pas la page entière).

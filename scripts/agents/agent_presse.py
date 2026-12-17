@@ -10,15 +10,52 @@ Ouest-France a un RSS par commune : on l'utilise en priorité (pas de scraping H
 """
 
 import sys
+import time
 from datetime import datetime, date, timedelta
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 from xml.etree import ElementTree
 
+import requests
+
 sys.path.insert(0, str(Path(__file__).parent.parent))
-from utils import DATA_DIR, fetch, load_json, log, save_json, stable_id, today, dedup, known_ids, known_urls, append_to_queue
+from utils import DATA_DIR, HEADERS, fetch, load_json, log, save_json, stable_id, today, dedup, known_ids, known_urls, append_to_queue
 
 AGENT_NAME = "presse"
+
+# Google News limite le débit (429) : les 9 recherches partaient en 4 s (2 non lues le 17/12).
+# Une pause entre recherches, et un seul nouvel essai après attente par run : si Google
+# refuse encore, il bloque pour de bon et attendre sur chaque recherche ferait dépasser
+# le watchdog de 300 s de run_agents.py (pire cas ici : 9 × 2 s + 30 s).
+PAUSE_ENTRE_RECHERCHES_S = 2
+ATTENTE_APRES_429_S = 30
+
+
+def _fetch_rss(url: str, reessayer_429: bool) -> tuple[requests.Response | None, bool]:
+    """Lit un flux RSS Google News, avec un nouvel essai après attente sur un 429.
+
+    Args:
+        url: adresse du flux.
+        reessayer_429: si False, un 429 est un échec immédiat (Google bloque déjà ce run).
+
+    Returns:
+        (réponse, ou None si la lecture a échoué ; True si Google a renvoyé 429 sans
+        qu'un nouvel essai ne passe).
+    """
+    try:
+        r = requests.get(url, headers=HEADERS, timeout=15)
+        if r.status_code == 429 and reessayer_429:
+            log(f"Google News limite le débit (429) — nouvel essai dans {ATTENTE_APRES_429_S} s", "WARN")
+            time.sleep(ATTENTE_APRES_429_S)
+            r = requests.get(url, headers=HEADERS, timeout=15)
+        if r.status_code == 429:
+            log(f"fetch {url} → 429 Too Many Requests", "WARN")
+            return None, True
+        r.raise_for_status()
+        return r, False
+    except requests.RequestException as e:
+        log(f"fetch {url} → {e}", "WARN")
+        return None, False
 
 # Flux RSS publics — Google News RSS (fiable, pas d'auth requise)
 import urllib.parse as _urlparse
@@ -256,9 +293,13 @@ def run() -> bool:
     non_lues = []
 
     # RSS
-    for src in RSS_SOURCES:
+    google_bloque = False
+    for i, src in enumerate(RSS_SOURCES):
+        if i:
+            time.sleep(PAUSE_ENTRE_RECHERCHES_S)
         log(f"RSS {src['label']}…")
-        r = fetch(src["url"])
+        r, refus_429 = _fetch_rss(src["url"], reessayer_429=not google_bloque)
+        google_bloque = google_bloque or refus_429
         if not r:
             non_lues.append(src["label"])
             continue
