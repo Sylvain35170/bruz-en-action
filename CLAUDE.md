@@ -223,6 +223,12 @@ jamais déclencher `flow.run_local_server()` sous launchd, cf. incident 6 j du 2
 ---
 
 ## Pièges connus
+### 2026-12-17 — Revue Mégalis : relire tout le PDF ; Google News 429 ; questions et posts dans le Drive
+- 5 résumés de la sélection sur 13 retenus étaient faux (qui paie, sens de la décision, acompte pris pour le total) malgré l'extrait PDF. **Relire chaque acte retenu en entier**, et parcourir aussi ceux qu'on rejette : des faits utiles sont hors de leur sujet (fin des repas pour Sainte-Rose-de-Lima dans la convention MCE, poste de responsable de PM vacant dans le tableau des effectifs).
+- Dernière page souvent scannée, donc vote invisible sans OCR : `pdftoppm -r 300 -png` + `tesseract -l eng` (modèle `fra` absent).
+- Google News renvoie 429 dès la 1re requête certains soirs : `agent_presse` fait une pause de 2 s et un seul nouvel essai après 30 s par run (6f90030).
+- Questions aux élus et propositions de posts : Google Sheet « Questions aux élus - Bruz en Action » (onglets « Questions », « Posts »), mis à jour à chaque récap. Une actu n'a qu'un lien source : un procès-verbal se publie comme actu à part.
+
 ### 2026-12-14 — Illustrations générées par IA : cadre blanc et bandeau très étroit
 - Les images reçues (1408 × 704) ont un cadre blanc de 36 à 52 px : le rogner avant `scripts/integre_illustration.py`, qui ne le fait pas.
 - Sur ordinateur, le bandeau d'un dossier fait 1200 × 260 px en `object-fit: cover` : seule une bande centrale est visible (les enfants de D25 sont presque hors cadre). Demander dans le prompt les personnages et sujets clés à mi-hauteur, et contrôler la page rendue, pas seulement l'image.
