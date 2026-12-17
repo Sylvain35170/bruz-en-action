@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-11-19",
+    "last_updated": "2026-12-17",
     "source_principale": "Transcriptions YouTube (Ville de Bruz) + Bruz Mag n°260 + délibérations Mégalis",
     "youtube": "https://www.youtube.com/playlist?list=PLnSe2hJFinqpupninWlKBHSmzmwLW-8i7",
     "deliberations_megalis": "https://data.megalis.bretagne.bzh/?siren=213500473",
@@ -8,6 +8,23 @@
     "dernier_bruz_mag": 259
   },
   "seances": [
+    {
+      "id": "CM-2026-12-14",
+      "date": "2026-12-14",
+      "titre": "Conseil Municipal du lundi 14 décembre 2026",
+      "youtube_id": "u1lg6PzCBKE",
+      "youtube_url": "https://youtu.be/u1lg6PzCBKE",
+      "points_cles": [],
+      "sources": [
+        {
+          "label": "Vidéo YouTube",
+          "url": "https://youtu.be/u1lg6PzCBKE"
+        }
+      ],
+      "deliberations_url": "https://data.megalis.bretagne.bzh/?siren=213500473",
+      "source_label": "Ville de Bruz — YouTube",
+      "date_publication": "2026-12-17"
+    },
     {
       "id": "CM-2026-11-16",
       "date": "2026-11-16",

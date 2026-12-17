@@ -1,9 +1,207 @@
 {
   "meta": {
-    "last_updated": "2026-12-16",
+    "last_updated": "2026-12-17",
     "note": "Actus de suivi des promesses — une actu = un événement daté lié à une ou plusieurs promesses"
   },
   "actus": [
+    {
+      "id": "megalis-3721f0ea",
+      "titre": "Proces verbal conseil municipal du 16/11/2026",
+      "date": "2026-12-14",
+      "detail": "Le procès-verbal du conseil municipal du 16 novembre 2026 est publié. Il retranscrit les débats, dont trois votes divisés. Le règlement budgétaire et financier est adopté par 26 voix et 7 abstentions, après le refus de la majorité d'y inscrire une démarche participative annuelle pour préparer le budget, comme le proposait l'opposition. La vente de places du parking Pagnol à 8 300 € est adoptée par 26 voix contre 7 : l'opposition juge ce prix trop bas (14 000 € auparavant). Le tableau des indemnités des élus est adopté par 26 voix contre 7 : l'opposition estime que le maire n'a pas tenu son engagement, relayé par la presse, de revoir la répartition de son indemnité.",
+      "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Hors_prefecture/2026/1255797/0c355932c30b0b1bce3a805c038fb958d6f4a0ba9a4e827a5267f13df4027a68.pdf",
+      "source_label": "Mégalis — Acte hors préfecture",
+      "type": "megalis",
+      "dossier": "D23",
+      "titre_court": "Conseil du 16 novembre : le procès-verbal des débats est publié"
+    },
+    {
+      "id": "megalis-3c3e55a9",
+      "titre": "Éducation — Crèche associative « le jardin des lutins » : convention dobjectifs et de financement, convention de mise à disposition de locaux, convention de mise à disposition de mobilier et matériel - 2027-2029",
+      "date": "2026-12-14",
+      "detail": "La Ville renouvelle pour 2027-2029 son soutien à la crèche associative « Le Jardin des Lutins » : une subvention annuelle de 102 000 €, des locaux aménagés mis à disposition gratuitement, ainsi que du mobilier et du matériel. Adopté à l'unanimité.",
+      "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1254488/5ef6d3389acdca8ea026a3e9a13a47e916954221a13a073f40097181db30dc01.pdf",
+      "source_label": "Mégalis — Délibération",
+      "type": "megalis",
+      "dossier": "D10",
+      "titre_court": "Crèche Le Jardin des Lutins : 102 000 € par an de 2027 à 2029"
+    },
+    {
+      "id": "megalis-751eef45",
+      "titre": "Finances — Franchise en base de TVA — Recettes des repas — Restaurant municipal — La cuisine centrale",
+      "date": "2026-12-14",
+      "detail": "Les repas de la cuisine centrale vendus aux enseignants et aux agents municipaux rapportent moins de 15 000 € par an, loin du seuil de 93 500 € de la franchise de TVA. Après un échange avec la DRFIP, la Ville cesse d'assujettir cette activité à la TVA. Elle indique contribuer jusqu'ici à hauteur d'environ 55 000 € de TVA par an, alors que l'essentiel de l'activité (la restauration scolaire) n'y est pas soumis. Adopté à l'unanimité.",
+      "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1254450/e94db486784c795c74ade1dba983cf4f810a6bd32c3542c5dbe19345309fc8ea.pdf",
+      "source_label": "Mégalis — Délibération",
+      "type": "megalis",
+      "dossier": "D03",
+      "titre_court": "Cuisine centrale : la Ville sort de la TVA, qui lui coûtait environ 55 000 € par an"
+    },
+    {
+      "id": "megalis-742a56b3",
+      "titre": "Personnel — Suppressions et creations de postes et modification du tableau des effectifs",
+      "date": "2026-12-14",
+      "detail": "Le poste de responsable de la police municipale est vacant. Pour le pourvoir, le Conseil municipal crée au 1er janvier 2027 un poste de chef de service de police municipale (catégorie B), ouvert uniquement aux fonctionnaires titulaires en raison des missions de police judiciaire. La même délibération remplace trois agents des espaces verts (un technicien, deux adjoints techniques) et le secrétariat des élus. Il s'agit de remplacements : l'effectif total ne change pas.",
+      "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1254496/7cc023b1fd238451c3e5583643fc17d2532a1e4b0b9176496a19105818ac0642.pdf",
+      "source_label": "Mégalis — Délibération",
+      "type": "megalis",
+      "dossier": "D07",
+      "titre_court": "Police municipale : le poste de responsable est vacant, un recrutement est lancé"
+    },
+    {
+      "id": "megalis-d6360f3a",
+      "titre": "Assemblee — Projet de pacte de gouvernance de Rennes metropole avis du conseil municipal de Bruz",
+      "date": "2026-12-14",
+      "detail": "Rennes Métropole soumet aux 43 conseils municipaux son projet de pacte de gouvernance pour 2026-2032, qui sera voté au conseil métropolitain en février 2027. À Bruz, la majorité (26 voix) rend un avis favorable assorti de réserves : plus d'autonomie et de moyens pour les communes (une enveloppe annuelle de travaux programmée par chaque maire, des enveloppes déconcentrées par secteur), la transmission aux maires de tout projet de décision les concernant au moins 10 jours avant le vote, la possibilité de former un groupe politique dès 8 conseillers, et des documents de commission envoyés dans des délais stricts. Les 7 élus de l'opposition votent un avis favorable sans réserve.",
+      "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1254436/32ef589f23e78fa126ecc968bcb01ae9c979d43ce5df21ad0df86616a12bed99.pdf",
+      "source_label": "Mégalis — Délibération",
+      "type": "megalis",
+      "dossier": "D23",
+      "titre_court": "Pacte de gouvernance métropolitain : Bruz réclame plus d'autonomie pour les communes"
+    },
+    {
+      "id": "of-016543f0",
+      "titre": "Où en est le projet de construction de 1 700 logements dans cette commune de la première couronne rennaise ?",
+      "date": "2026-12-17",
+      "detail": "Bruz envisage de construire 1 700 logements d'ici une quinzaine d'années. Ce projet majeur, hérité de la mandature précédente, a connu des retards et a suscité des débats au conseil municipal le 14 décembre 2026.",
+      "source_url": "https://www.ouest-france.fr/bretagne/bruz-35170/ou-en-est-le-projet-de-construction-de-1-700-logements-dans-cette-commune-de-la-premiere-couronne-rennaise-2c809b98-f964-11f1-8d3c-6c4c1e8f88a2",
+      "source_label": "Ouest-France",
+      "type": "presse",
+      "dossier": "D02",
+      "titre_court": "1 700 logements : où en est le projet, débattu au conseil du 14 décembre"
+    },
+    {
+      "id": "megalis-5c3228bb",
+      "titre": "Aménagement — Conventions de servitudes enedis cl 248 et cl 620",
+      "date": "2026-12-14",
+      "detail": "Au golf de Cicé-Blossac, Enedis va rehausser les coffrets de deux postes électriques basse tension situés sur des terrains communaux (parcelles CL 248 et CL 620), pour les protéger des inondations. Le Conseil municipal a autorisé à l'unanimité la signature des conventions de servitude ; les frais sont à la charge d'Enedis.",
+      "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1254458/7247f98981920fcc38954ff8e847374e145f19e57bdd3037e9cff4e4f1061381.pdf",
+      "source_label": "Mégalis — Délibération",
+      "type": "megalis",
+      "dossier": "D27",
+      "titre_court": "Cicé-Blossac : Enedis met des coffrets électriques à l'abri des crues"
+    },
+    {
+      "id": "megalis-9267850c",
+      "titre": "Amenagement — Convention enedis relative a la mise en oeuvre dune operation dautoconsommation collective.",
+      "date": "2026-12-14",
+      "detail": "La Ville va partager entre ses bâtiments municipaux l'électricité produite par ses propres panneaux solaires : ombrières de la place de Bretagne, toiture de l'Hôtel de Ville et groupe scolaire Louis-Lemonnier. Le Conseil municipal a autorisé à l'unanimité le maire à signer avec Enedis la convention de cette opération d'autoconsommation collective, dont la Ville est l'organisatrice.",
+      "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1254473/c62c0ae8ffd3a5f17ae16ce388d829f612f4ed70d90e0e11475b97102823d533.pdf",
+      "source_label": "Mégalis — Délibération",
+      "type": "megalis",
+      "dossier": "D13",
+      "titre_court": "L'électricité solaire de la Ville partagée entre ses bâtiments"
+    },
+    {
+      "id": "megalis-1c76cecb",
+      "titre": "Sport convention de partenariat entre la ville de Bruz et la féderation d'entrainement naturel (fen) methode hebert",
+      "date": "2026-12-14",
+      "detail": "La Ville s'associe à la Fédération d'entraînement naturel (méthode Hébert) pour créer des parcours sportifs de plein air, libres et gratuits. La fédération conçoit, aménage et met en ligne les parcours ; la Ville donne les autorisations et verse une subvention exceptionnelle de 6 000 €. Adopté à l'unanimité.",
+      "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1254495/ba968de178e40792784eafdf4d1a627a02cb8539b0d505116b96d9c35df38a7c.pdf",
+      "source_label": "Mégalis — Délibération",
+      "type": "megalis",
+      "dossier": "D12",
+      "titre_court": "Des parcours sportifs gratuits en plein air, avec la méthode Hébert"
+    },
+    {
+      "id": "megalis-70f685b4",
+      "titre": "Vie associative — Convention dobjectifs avec lassociation lescale 2027",
+      "date": "2026-12-14",
+      "detail": "Le Conseil municipal a approuvé à l'unanimité la convention d'objectifs 2027 avec l'association l'Escale (animation de la vie sociale, parentalité, lien entre générations). La participation de la Ville s'élève à 144 000 € pour 2027, dont un acompte de 50 % (72 000 €) versé le 29 janvier.",
+      "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1254476/6e050be26f3249e0ffb7b37b9f2025ca28d95d862102664dec182c19637df05c.pdf",
+      "source_label": "Mégalis — Délibération",
+      "type": "megalis",
+      "dossier": "D25",
+      "titre_court": "L'Escale : 144 000 € de la Ville pour 2027"
+    },
+    {
+      "id": "megalis-8588b385",
+      "titre": "Éducation — Avis préalable de la commune sur le projet de création d'un établissement d'accueil du jeune enfant (eaje) dans le cadre du service public de la petite enfance (sppe)",
+      "date": "2026-12-14",
+      "detail": "Un projet privé de micro-crèche de 12 places est déposé au 11 avenue Lavoisier (ouverture du lundi au vendredi, 7h30-18h30, 47 semaines par an, enfants de 10 semaines à 3 ans). La commune, autorité organisatrice de la petite enfance, en prend acte à l'unanimité ; l'autorisation d'ouverture relève du Département, après instruction par la PMI.",
+      "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1254486/3f3bde7b9bca2a6ed8a026999ca5f377db93750fa91b5179bd796094314f8203.pdf",
+      "source_label": "Mégalis — Délibération",
+      "type": "megalis",
+      "dossier": "D10",
+      "titre_court": "Une micro-crèche privée de 12 places en projet avenue Lavoisier"
+    },
+    {
+      "id": "megalis-68c62bbb",
+      "titre": "Éducation — Schéma pluriannuel de maintien et de développement de l'offre d'accueil du jeune enfant — Période 2027-2031",
+      "date": "2026-12-14",
+      "detail": "Le Conseil municipal a approuvé à l'unanimité le schéma pluriannuel 2027-2031 de maintien et de développement de l'offre d'accueil des enfants de moins de 3 ans, que la commune doit établir depuis qu'elle est autorité organisatrice du service public de la petite enfance (2025). Il est à transmettre à l'État avant le 31 décembre 2026.",
+      "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1254484/81af5a8e0974907e574e4755f7da8c3a9d085d3c0357e0cb960b0026ba792d1d.pdf",
+      "source_label": "Mégalis — Délibération",
+      "type": "megalis",
+      "dossier": "D10",
+      "titre_court": "Petite enfance : un schéma 2027-2031 pour l'offre d'accueil des moins de 3 ans"
+    },
+    {
+      "id": "megalis-a894d456",
+      "titre": "Éducation — Organisation des temps scolaires - années scolaires 2027-2030",
+      "date": "2026-12-14",
+      "detail": "Les écoles publiques de Bruz sont à la semaine de quatre jours depuis 2024, par dérogation au cadre national (quatre jours et demi). Cette dérogation, valable trois ans, arrive à échéance : le Conseil municipal autorise à l'unanimité le maire à en demander le renouvellement pour trois ans à partir de la rentrée 2027. Les conseils d'école seront consultés ; la décision revient au directeur académique (DASEN).",
+      "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1254491/fa1a18ec689e0f674c9209b8e50144317060ec71d75f7b61b5ae8d823bfa0563.pdf",
+      "source_label": "Mégalis — Délibération",
+      "type": "megalis",
+      "dossier": "D10",
+      "titre_court": "Semaine de quatre jours : la Ville demande à la prolonger à partir de 2027"
+    },
+    {
+      "id": "megalis-f1eec08e",
+      "titre": "Finances — Revision et modification des autorisations de programme et credits de paiement (ap/cp)",
+      "date": "2026-12-14",
+      "detail": "La rénovation de l'Hôtel de Ville a pris du retard dans l'exécution des travaux : son autorisation de programme (2,25 M€, montant inchangé) est prolongée d'un an, jusqu'au 31 décembre 2027. Environ 1,14 M€ ont été réalisés en 2025-2026, le reste des crédits est reporté sur 2027. Adopté à l'unanimité.",
+      "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1254445/3c038222cf6d9aaf0e0cd61a034c352cb8d8a88753c1dff8df3b2a19071502c0.pdf",
+      "source_label": "Mégalis — Délibération",
+      "type": "megalis",
+      "dossier": "D03",
+      "titre_court": "Hôtel de Ville : la rénovation (2,25 M€) prend un an de retard"
+    },
+    {
+      "id": "megalis-48bf6136",
+      "titre": "Finances — Participation 2027 syndicat intercommunal piscine de la Conterie chartres de Bretagne.",
+      "date": "2026-12-14",
+      "detail": "La Ville versera en janvier 2027 un premier acompte de 237 391 € maximum au syndicat intercommunal de la piscine de la Conterie (Chartres-de-Bretagne), soit la moitié de sa participation 2026 (474 783 €). Le solde suivra la notification du montant définitif par le comité syndical. Adopté à l'unanimité.",
+      "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1254455/1b14282173a4dff1d50efffdc90d40ee00bbce94c53f82e31970df39f544c4ea.pdf",
+      "source_label": "Mégalis — Délibération",
+      "type": "megalis",
+      "dossier": "D06",
+      "titre_court": "Piscine de la Conterie : 474 783 € de participation en 2026, premier acompte 2027 voté"
+    },
+    {
+      "id": "megalis-b942d204",
+      "titre": "Vie associative — Avenant a la convention doccupation precaire du manoir de la noe avec lassociation plan b",
+      "date": "2026-12-14",
+      "detail": "La convention d'occupation précaire du Manoir de la Noë par l'association Plan B prévoyait une interruption chaque été, pour laisser la commune y tenir une guinguette. L'avenant voté à l'unanimité supprime cette interruption : Plan B pourra occuper le Manoir en continu jusqu'au terme de la convention, le 1er janvier 2031.",
+      "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1254472/13b6b5e77f648c3df49cf10af7bf4a1f5ec7781346ddeed195eae6ec8f6e95cb.pdf",
+      "source_label": "Mégalis — Délibération",
+      "type": "megalis",
+      "dossier": "D11",
+      "titre_court": "Manoir de la Noë : Plan B pourra l'occuper aussi l'été, jusqu'en 2031"
+    },
+    {
+      "id": "megalis-6a8ac227",
+      "titre": "Aménagement — Avenant N°3 convention opérationnelle établissement public foncier de Bretagne",
+      "date": "2026-12-14",
+      "detail": "Avenant n°3 à la convention avec l'EPF de Bretagne pour la ZAC « Bruz Gare » : le plafond des acquisitions et travaux portés par l'EPF passe de 4,4 M€ à 4,8 M€ et le portage est prolongé jusqu'au 31 décembre 2027. En cause, les travaux de désamiantage, curage et démolition prévus entre mars et juin 2027, chiffrés à 488 100 € HT : environ 425 000 € HT pour la part de l'EPF et 62 000 € HT pour celle de la Ville. Adopté à l'unanimité.",
+      "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1254480/fd4146dd337d0d9938c1b6f6006924f65752e9130ac4f8bb7d046bf7d67aaaf9.pdf",
+      "source_label": "Mégalis — Délibération",
+      "type": "megalis",
+      "dossier": "D02",
+      "titre_court": "ZAC de la gare : démolitions prévues de mars à juin 2027, plafond EPF porté à 4,8 M€"
+    },
+    {
+      "id": "megalis-3fb5699c",
+      "titre": "Aménagement — Convention de groupement de commandes — Travaux ZAC multisites secteur gare",
+      "date": "2026-12-14",
+      "detail": "Le Conseil municipal a approuvé à l'unanimité une convention de groupement de commandes avec l'Établissement public foncier (EPF) de Bretagne, désigné coordonnateur, pour désamianter, curer et démolir les bâtiments acquis rues Émile-Gernigon, Champion-de-Cicé et Toullier. Ces travaux préparent le renouvellement urbain du secteur gare de la ZAC multisites. Jean-Patrick Desguerets représente la Ville au comité du groupement, Patrick Roullé est suppléant.",
+      "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1254469/41a1da004d517c9e44a724947e4f5746592197be9c6db7651c0b578ea99e4de1.pdf",
+      "source_label": "Mégalis — Délibération",
+      "type": "megalis",
+      "dossier": "D02",
+      "titre_court": "Secteur gare : la Ville et l'EPF s'associent pour démolir les bâtiments acquis"
+    },
     {
       "id": "of-7bab3a7c",
       "titre": "Cicé-Blossac : fin des dépôts de couches sales, un suspect interpellé",

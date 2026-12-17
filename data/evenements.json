@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-15",
+    "last_updated": "2026-12-17",
     "source": "Ville de Bruz, Grand Logis, Handisport, Les Trans"
   },
   "evenements": [
@@ -115,52 +115,6 @@
       "date_fin": "2026-11-27"
     },
     {
-      "id": "agenda-596b2552",
-      "titre": "Shooting photo au profit du Téléthon",
-      "date": "2026-11-14",
-      "categorie": "Association",
-      "lien": "https://www.ville-bruz.fr/agenda/shooting-photo-au-profit-du-telethon/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie",
-      "date_fin": "2026-11-15"
-    },
-    {
-      "id": "agenda-a554ca05",
-      "titre": "Exposition sur la Marqueterie",
-      "date": "2026-11-15",
-      "categorie": "Exposition",
-      "lien": "https://www.ville-bruz.fr/agenda/exposition-sur-la-marqueterie-6/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-441ebdf7",
-      "titre": "Permanence « La Plume » accompagnement administratif",
-      "date": "2026-11-16",
-      "categorie": "Permanence",
-      "lien": "https://www.ville-bruz.fr/agenda/permanence-accompagnement-administratif-3/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-d00583fe",
-      "titre": "Atelier d’expression écrite et orale",
-      "date": "2026-11-16",
-      "categorie": "Atelier",
-      "lien": "https://www.ville-bruz.fr/agenda/atelier-dexpression-ecrite-et-orale-4/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-211de9e2",
-      "titre": "Distribution gratuite de composteurs",
-      "date": "2026-11-16",
-      "categorie": "Mairie",
-      "lien": "https://www.ville-bruz.fr/agenda/distribution-gratuite-de-composteurs-3/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
       "id": "agenda-6d8135c7",
       "titre": "Louise Thomas",
       "date": "2026-11-17",
@@ -223,15 +177,6 @@
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie",
       "date_fin": "2026-12-11"
-    },
-    {
-      "id": "agenda-7527de3a",
-      "titre": "Atelier « mémoire en jeux »",
-      "date": "2026-11-24",
-      "categorie": "Jeux",
-      "lien": "https://www.ville-bruz.fr/agenda/atelier-jouons-avec-les-mots/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
     },
     {
       "id": "agenda-3589911b",
@@ -470,15 +415,6 @@
       "source": "agenda_mairie"
     },
     {
-      "id": "agenda-2f4f90fe",
-      "titre": "Activité physique adaptée pour sénior",
-      "date": "2026-12-03",
-      "categorie": "Sport",
-      "lien": "https://www.ville-bruz.fr/agenda/activite-physique-adaptee-pour-senior/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
       "id": "agenda-6002b90c",
       "titre": "Atelier jeux et discussions",
       "date": "2026-12-03",
@@ -634,15 +570,6 @@
       "source": "agenda_mairie"
     },
     {
-      "id": "agenda-8c565e98",
-      "titre": "Atelier d’expression écrite et orale",
-      "date": "2026-12-07",
-      "categorie": "Atelier",
-      "lien": "https://www.ville-bruz.fr/agenda/atelier-dexpression-ecrite-et-orale-2/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
       "id": "agenda-a183f8d1",
       "titre": "Ateliers décorations de Noël",
       "date": "2026-12-07",
@@ -742,15 +669,6 @@
       "source": "agenda_mairie"
     },
     {
-      "id": "agenda-d862496d",
-      "titre": "Activité physique adaptée pour sénior",
-      "date": "2026-12-10",
-      "categorie": "Sport",
-      "lien": "https://www.ville-bruz.fr/agenda/activite-physique-adaptee-pour-senior-3/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
       "id": "agenda-bd205637",
       "titre": "Repas d’ici et d’ailleurs sur l’Argentine",
       "date": "2026-12-11",
@@ -801,15 +719,6 @@
       "date": "2026-12-11",
       "categorie": "L'Escale",
       "lien": "https://www.ville-bruz.fr/agenda/ateliers-decorations-de-noel-2/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-e24c710a",
-      "titre": "Repair Café",
-      "date": "2026-12-12",
-      "categorie": "Association",
-      "lien": "https://www.ville-bruz.fr/agenda/repair-cafe/",
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie"
     },
@@ -967,6 +876,15 @@
       "source": "agenda_mairie"
     },
     {
+      "id": "agenda-b0fc1067",
+      "titre": "Marché de Noël Albia Café",
+      "date": "2026-12-18",
+      "categorie": "Braderie",
+      "lien": "https://www.ville-bruz.fr/agenda/marche-de-noel-albia-cafe/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
       "id": "agenda-364494fe",
       "titre": "Histoires au creux des bras",
       "date": "2026-12-19",
@@ -1022,6 +940,24 @@
       "date_fin": "2026-12-23"
     },
     {
+      "id": "agenda-9677d96c",
+      "titre": "Parcours « Rennes en lumière »",
+      "date": "2026-12-21",
+      "categorie": "Sénior",
+      "lien": "https://www.ville-bruz.fr/agenda/parcours-rennes-en-lumiere/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-86e08d0d",
+      "titre": "Sortie Famille à Rennes",
+      "date": "2026-12-22",
+      "categorie": "L'Escale",
+      "lien": "https://www.ville-bruz.fr/agenda/sortie-famille-tropical-parc/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
       "id": "agenda-ce4ca46e",
       "titre": "Crok’histoires",
       "date": "2026-12-30",
@@ -1029,6 +965,61 @@
       "lien": "https://www.ville-bruz.fr/agenda/crokhistoires/",
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-441ebdf7",
+      "titre": "Permanence « La Plume » accompagnement administratif",
+      "date": "2027-01-04",
+      "categorie": "Permanence",
+      "lien": "https://www.ville-bruz.fr/agenda/permanence-accompagnement-administratif-3/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-d00583fe",
+      "titre": "Atelier d’expression écrite et orale",
+      "date": "2027-01-04",
+      "categorie": "Atelier",
+      "lien": "https://www.ville-bruz.fr/agenda/atelier-dexpression-ecrite-et-orale-4/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-7527de3a",
+      "titre": "Atelier « mémoire en jeux »",
+      "date": "2027-01-05",
+      "categorie": "Jeux",
+      "lien": "https://www.ville-bruz.fr/agenda/atelier-jouons-avec-les-mots/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-b0429d78",
+      "titre": "Atelier fabrique ta galette des rois",
+      "date": "2027-01-05",
+      "categorie": "L'Escale",
+      "lien": "https://www.ville-bruz.fr/agenda/atelier-fabrique-ton-pain/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-4a610efa",
+      "titre": "Don du sang",
+      "date": "2027-01-06",
+      "categorie": "Solidarité",
+      "lien": "https://www.ville-bruz.fr/agenda/don-du-sang-3/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-2f4f90fe",
+      "titre": "Activité physique adaptée pour sénior",
+      "date": "2027-01-07",
+      "categorie": "Sport",
+      "lien": "https://www.ville-bruz.fr/agenda/activite-physique-adaptee-pour-senior/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie",
+      "date_fin": "2027-01-14"
     },
     {
       "id": "agenda-44f32dc7",
@@ -1050,6 +1041,33 @@
       "date_fin": "2027-01-09"
     },
     {
+      "id": "agenda-e24c710a",
+      "titre": "Repair Café",
+      "date": "2027-01-09",
+      "categorie": "Association",
+      "lien": "https://www.ville-bruz.fr/agenda/repair-cafe/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-45919088",
+      "titre": "Espace de Gratuité",
+      "date": "2027-01-09",
+      "categorie": "Association",
+      "lien": "https://www.ville-bruz.fr/agenda/espace-de-gratuite/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-8c565e98",
+      "titre": "Atelier d’expression écrite et orale",
+      "date": "2027-01-11",
+      "categorie": "Atelier",
+      "lien": "https://www.ville-bruz.fr/agenda/atelier-dexpression-ecrite-et-orale-2/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
       "id": "agenda-f2903366",
       "titre": "Ciné concert : Jemima & Johnny",
       "date": "2027-01-13",
@@ -1068,11 +1086,29 @@
       "source": "agenda_mairie"
     },
     {
+      "id": "agenda-d862496d",
+      "titre": "Activité physique adaptée pour sénior",
+      "date": "2027-01-14",
+      "categorie": "Sport",
+      "lien": "https://www.ville-bruz.fr/agenda/activite-physique-adaptee-pour-senior-3/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
       "id": "agenda-2b096bef",
       "titre": "Accueil des nouveaux habitants",
       "date": "2027-01-16",
       "categorie": "Rencontre",
       "lien": "https://www.ville-bruz.fr/agenda/accueil-des-nouveaux-habitants/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-c1b45279",
+      "titre": "39e bourse multicollections",
+      "date": "2027-01-17",
+      "categorie": "Braderie",
+      "lien": "https://www.ville-bruz.fr/agenda/38e-bourse-multicollections/",
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie"
     },

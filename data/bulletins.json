@@ -1,11 +1,33 @@
 {
   "meta": {
-    "last_updated": "2026-12-03",
+    "last_updated": "2026-12-17",
     "note": "Bulletins municipaux (Bruz Mag, Semaine à Bruz) — distincts des séances de conseil municipal (cms.json)",
     "dernier_bruz_mag": 262,
-    "derniere_semaine_bruz": 866
+    "derniere_semaine_bruz": 867
   },
   "bulletins": [
+    {
+      "id": "SAB-867",
+      "date": "2026-12-17",
+      "titre": "Semaine à Bruz n°867 — du jeudi 17 décembre 2026 au jeudi 7 janvier 2027",
+      "points_cles": [
+        "Concours de dessin « Vœux 2027 » sur le thème de l'espace et des planètes, jusqu'au 4 janvier 2027, résultats et remise des lots le 15 janvier à 18h30 en mairie",
+        "Semaine du cinéma britannique et irlandais du 23 au 30 janvier 2027 à la salle du Grand Logis, avec 14 films, masterclasses et ateliers pour enfants et parents",
+        "Réception pour les nouveaux habitants le samedi 16 janvier 2027 de 11h à 12h30 au bar du Grand Logis, destinée à ceux arrivés depuis octobre 2025",
+        "Inscriptions scolaires 2027-2028 ouvertes à partir du 4 janvier 2027, dates variables selon la section (petite section au CM2 jusqu'au 30 juin, TPS et dérogations avant le 31 mars)",
+        "Travaux de rénovation des réseaux et circulation modifiée boulevard Pasteur de janvier à mi-février 2027, déviation mise en place",
+        "Alerte renforcée sécheresse en Ille-et-Vilaine depuis novembre 2026, restrictions d'eau à respecter",
+        "Conseil municipal le lundi 25 janvier 2027 à 19h à l'Hôtel de Ville, ouvert au public",
+        "Voyages gratuits avec le réseau STAR le samedi 19 décembre pour profiter de la période festive de Noël"
+      ],
+      "sources": [
+        {
+          "label": "Télécharger le PDF",
+          "url": "https://www.ville-bruz.fr/wp-content/uploads/2026/12/Semaine-a-Bruz-n°867-du-jeudi-17-decembre-2026-au-jeudi-7-janvier-2027.pdf"
+        }
+      ],
+      "type": "semaine_bruz"
+    },
     {
       "id": "SAB-866",
       "date": "2026-12-03",
