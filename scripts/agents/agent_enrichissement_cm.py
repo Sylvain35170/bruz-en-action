@@ -54,14 +54,16 @@ THEMES = {
     "Animation": ["association", "fête", "événement", "convention", "partenariat"],
 }
 
-MAX_TRANSCRIPT_CHARS = 80_000
+# CM du 14/12/2026 : 168 713 caractères. À 80 000, la fiche s'arrêtait à la 21e
+# délibération sur 45 sans le signaler.
+MAX_TRANSCRIPT_CHARS = 400_000
 
 PROMPT_CLAUDE = """Tu es un analyste politique spécialisé dans les affaires municipales françaises.
 Voici la transcription automatique (reconnaissance vocale, avec erreurs) d'un Conseil Municipal de la ville de Bruz (35).
 
 La transcription est brute : mots mal retranscrits, noms propres déformés, ponctuation absente.
-Corrige avec bon sens : "lulzou/tulzo/leulzou/lutulzo" = Letulzo, "ossin/houssin" = Houssin,
-"désguérets" = Désguérets, "lorissard/lorissart" = Lorissard, etc.
+Corrige avec bon sens : "lulzou/tulzo/leulzou/lutulzo" = Le Tulzo, "ossin/houssin" = Houssin,
+"désguérets" = Desguérets, "rouillé/roulé" = Roullé, "lorissard/lorissart" = Lerussard, etc.
 
 Extrais les informations suivantes au format JSON strict :
 
@@ -88,9 +90,9 @@ Extrais les informations suivantes au format JSON strict :
   "a_surveiller": ["3-5 points à suivre lors des prochains CMs"]
 }}
 
-Élus majorité : Houssin (maire), Letulzo (finances), Désguérets (urbanisme), Briend (RH),
-Daron (vie asso), Lorissard (social), Daniel (économie), Pagès (sécurité), Loton (éducation), Viter (culture)
-Opposition : Salmon, Duran, Diaz, Chevalier, Delaunay, Chevet
+Élus majorité : Houssin (maire), Le Tulzo (finances), Desguérets (urbanisme), Briend (RH),
+Daron (vie asso), Lerussard (social), Daniel (économie), Pagès (sécurité), Lotton (éducation), Vitter (culture), Roullé (mobilités)
+Opposition : Durand, Chevé, Diaz, Chevalier, Delaunay, Collonge, Pierre
 
 Ne retourne QUE le JSON, sans commentaire ni markdown.
 
@@ -158,7 +160,11 @@ def _get_transcript(video_id: str) -> str | None:
         from youtube_transcript_api import YouTubeTranscriptApi
         api = YouTubeTranscriptApi()
         t = api.fetch(video_id, languages=["fr"])
-        return " ".join(s.text for s in t)[:MAX_TRANSCRIPT_CHARS]
+        texte = " ".join(s.text for s in t)
+        if len(texte) > MAX_TRANSCRIPT_CHARS:
+            log(f"  Transcription {video_id} coupée : {MAX_TRANSCRIPT_CHARS} caractères sur "
+                f"{len(texte)} — la fiche sera incomplète.", "WARN")
+        return texte[:MAX_TRANSCRIPT_CHARS]
     except Exception as e:
         log(f"  Transcription {video_id} : {e}", "WARN")
         return None

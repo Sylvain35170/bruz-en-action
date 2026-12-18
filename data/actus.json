@@ -1,9 +1,42 @@
 {
   "meta": {
-    "last_updated": "2026-12-17",
+    "last_updated": "2026-12-18",
     "note": "Actus de suivi des promesses — une actu = un événement daté lié à une ou plusieurs promesses"
   },
   "actus": [
+    {
+      "id": "of-36d2f552",
+      "titre": "Bruz compte 19 856 habitants, 3e commune de Rennes Métropole",
+      "date": "2026-12-18",
+      "detail": "L'Insee a publié le 17 décembre les nouveaux chiffres de population. Bruz compte 19 856 habitants en 2025 (population municipale), contre 18 905 en 2019, soit 5 % de plus en six ans. La commune devient la 3e de Rennes Métropole, derrière Rennes et Cesson-Sévigné (20 171 habitants), et la 5e d'Ille-et-Vilaine.",
+      "source_url": "https://www.ouest-france.fr/bretagne/rennes-35000/pace-en-baisse-noyal-chatillon-en-forte-hausse-et-cesson-passe-un-cap-ce-quil-faut-retenir-des-chiffres-de-population-a-rennes-metropole-73ddef8a-fa3c-11f1-bc35-f5b0b2963f67",
+      "source_label": "Ouest-France",
+      "type": "presse",
+      "dossier": "D25",
+      "titre_court": "Bruz compte 19 856 habitants"
+    },
+    {
+      "id": "of-c1724d6a",
+      "titre": "« Quelles sont les technologies derrière ces caméras ? » une réflexion pour étendre la vidéoprotection à Bruz",
+      "date": "2026-12-18",
+      "detail": "Au conseil municipal du 14 décembre, le maire a indiqué vouloir doubler la police municipale d'ici la fin du mandat : de trois agents à six. Un quatrième vient d'être recruté. La gendarmerie, dans un diagnostic remis à la Ville, propose aussi seize caméras supplémentaires, surtout sur des axes non équipés. La Ville chiffre le projet et fixera des priorités, car tout ne pourra pas être installé en même temps ; rien n'est voté. Interrogé sur la reconnaissance faciale, l'adjoint Philippe Pagès répond que la réglementation sera respectée (elle ne l'autorise pas aujourd'hui pour la vidéoprotection). La minorité demande à être associée à la réflexion.",
+      "source_url": "https://www.ouest-france.fr/bretagne/bruz-35170/bruz-la-municipalite-reflechit-a-etendre-la-videoprotection-1da68f6a-fa22-11f1-8d3c-6c4c1e8f88a2",
+      "source_label": "Ouest-France",
+      "type": "presse",
+      "dossier": "D07",
+      "titre_court": "Police municipale et caméras : ce que prévoit la Ville"
+    },
+    {
+      "id": "of-191635bb",
+      "titre": "Après la crise, la fréquentation va un peu mieux à la piscine de la Conterie, près de Rennes",
+      "date": "2026-12-17",
+      "detail": "La piscine de la Conterie a accueilli 168 101 usagers au 30 novembre 2026, déjà plus que sur toute l'année 2025 (164 112), mais loin des 260 000 de 2019. André Le Tulzo, adjoint aux finances de Bruz et vice-président du syndicat, s'attend à une « diminution notable » de la participation de la commune en 2027. Le montant reste à voter par le syndicat. La fermeture annoncée de la piscine Bréquigny, à Rennes, pendant deux ans à partir de 2028 pourrait aussi lui amener du public.",
+      "source_url": "https://www.ouest-france.fr/bretagne/rennes-35000/apres-la-crise-la-frequentation-va-un-peu-mieux-a-la-piscine-de-la-conterie-pres-de-rennes-ba61fbd2-f9f0-11f1-8d3c-6c4c1e8f88a2",
+      "source_label": "Ouest-France",
+      "type": "presse",
+      "dossier": "D06",
+      "titre_court": "Piscine de la Conterie : la fréquentation repart à la hausse"
+    },
     {
       "id": "megalis-3721f0ea",
       "titre": "Proces verbal conseil municipal du 16/11/2026",

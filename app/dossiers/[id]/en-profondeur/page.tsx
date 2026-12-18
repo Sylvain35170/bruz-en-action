@@ -912,7 +912,7 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
             <SectionTitle>Pourquoi c'est crucial pour Bruz ?</SectionTitle>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px,1fr))", gap: 16, marginBottom: 24 }}>
               {[
-                { icon: "👥", titre: "2ème ville de la métropole", texte: "20 461 habitants (population légale en vigueur au 1er janvier 2026) et 1,3 % de croissance par an depuis 2017. La ville grandit plus vite que sa desserte vers Rennes." },
+                { icon: "👥", titre: "3ème ville de la métropole", texte: "19 856 habitants en 2025 (Insee, population municipale), soit 5 % de plus qu'en 2019. La ville grandit plus vite que sa desserte vers Rennes." },
                 { icon: "🚆", titre: "Gare TER déjà là", texte: "Bruz a une gare SNCF en service (lignes vers Redon et Messac-Guipry, une vingtaine de trains par jour, 12 à 15 minutes jusqu'à Rennes), à environ 500 m du centre-bourg. Un terminus T4 à la gare en ferait un pôle d'échanges train + trambus." },
                 { icon: "🏗️", titre: "Ker Lann en développement", texte: "Le secteur de Ker Lann concentre emplois, campus et logements futurs. L'arrivée du T4 est l'une des raisons données par la Métropole pour y construire plus dense." },
                 { icon: "🚗", titre: "Un trafic à construire", texte: "Le projet table à terme sur 16 000 voyages par jour, contre environ 4 600 aujourd'hui à Bruz. C'est un fait. L'avis est celui d'un élu : Patrick Roullé, délégué municipal aux mobilités, juge l'objectif irréaliste au vu des comptages municipaux (Ouest-France, 09/07/2026)." },

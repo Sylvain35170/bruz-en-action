@@ -336,8 +336,8 @@
     },
     {
       "id": "MDEL",
-      "nom": "Marion Delaunay",
-      "role": "Conseillère municipale",
+      "nom": "Bruno Delaunay",
+      "role": "Conseiller municipal",
       "groupe": "opposition",
       "type": "conseiller",
       "delegation": null,
@@ -346,8 +346,8 @@
     },
     {
       "id": "BC",
-      "nom": "Bruno Chevalier",
-      "role": "Conseiller municipal",
+      "nom": "Marion Chevalier",
+      "role": "Conseillère municipale",
       "groupe": "opposition",
       "type": "conseiller",
       "delegation": null,

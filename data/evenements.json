@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-17",
+    "last_updated": "2026-12-18",
     "source": "Ville de Bruz, Grand Logis, Handisport, Les Trans"
   },
   "evenements": [
@@ -113,15 +113,6 @@
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie",
       "date_fin": "2026-11-27"
-    },
-    {
-      "id": "agenda-6d8135c7",
-      "titre": "Louise Thomas",
-      "date": "2026-11-17",
-      "categorie": "Concert",
-      "lien": "https://www.ville-bruz.fr/agenda/louise-thomas/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
     },
     {
       "id": "agenda-8296b8d1",
@@ -1059,6 +1050,24 @@
       "source": "agenda_mairie"
     },
     {
+      "id": "agenda-176ed65b",
+      "titre": "Théâtre : « Le fil à la patte »",
+      "date": "2027-01-09",
+      "categorie": "Théâtre",
+      "lien": "https://www.ville-bruz.fr/agenda/theatre-le-fil-a-la-patte/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-59f07c10",
+      "titre": "Théâtre : « Le fil à la patte »",
+      "date": "2027-01-10",
+      "categorie": "Théâtre",
+      "lien": "https://www.ville-bruz.fr/agenda/theatre-le-fil-a-la-patte-2/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
       "id": "agenda-8c565e98",
       "titre": "Atelier d’expression écrite et orale",
       "date": "2027-01-11",
@@ -1113,6 +1122,15 @@
       "source": "agenda_mairie"
     },
     {
+      "id": "agenda-a8e6749f",
+      "titre": "En echo : projection du film « I swear » (plus fort que moi)",
+      "date": "2027-01-22",
+      "categorie": "Semaine du Cinéma Britannique et Irlandais",
+      "lien": "https://www.ville-bruz.fr/agenda/en-echo-projection-du-film-i-swear-plus-fort-que-moi/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
       "id": "agenda-0ab4a396",
       "titre": "Semaine du cinéma britannique et irlandais",
       "date": "2027-01-23",
@@ -1121,6 +1139,233 @@
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie",
       "date_fin": "2027-01-30"
+    },
+    {
+      "id": "agenda-1a7dcada",
+      "titre": "Calendar Girls",
+      "date": "2027-01-23",
+      "categorie": "Semaine du Cinéma Britannique et Irlandais",
+      "lien": "https://www.ville-bruz.fr/agenda/calendar-girls/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-590a4d8b",
+      "titre": "Madfabulous",
+      "date": "2027-01-23",
+      "categorie": "Semaine du Cinéma Britannique et Irlandais",
+      "lien": "https://www.ville-bruz.fr/agenda/madfabulous/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-8242becd",
+      "titre": "All that glitters",
+      "date": "2027-01-23",
+      "categorie": "Semaine du Cinéma Britannique et Irlandais",
+      "lien": "https://www.ville-bruz.fr/agenda/all-that-glitters/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-71660266",
+      "titre": "Masterclass : Qu’est-ce qu’une palme d’or ?",
+      "date": "2027-01-23",
+      "categorie": "Semaine du Cinéma Britannique et Irlandais",
+      "lien": "https://www.ville-bruz.fr/agenda/masterclass-quest-ce-quune-palme-dor/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-6adc43ff",
+      "titre": "Le Filmographe",
+      "date": "2027-01-23",
+      "categorie": "Semaine du Cinéma Britannique et Irlandais",
+      "lien": "https://www.ville-bruz.fr/agenda/le-filmographe/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie",
+      "date_fin": "2027-01-30"
+    },
+    {
+      "id": "agenda-92643cc9",
+      "titre": "Chinez, essayez et filmez-vous…",
+      "date": "2027-01-23",
+      "categorie": "Semaine du Cinéma Britannique et Irlandais",
+      "lien": "https://www.ville-bruz.fr/agenda/chinez-essayez-et-filmez-vous/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie",
+      "date_fin": "2027-01-30"
+    },
+    {
+      "id": "agenda-c273c22e",
+      "titre": "Trad (Une balade Irlandaise)",
+      "date": "2027-01-24",
+      "categorie": "Semaine du Cinéma Britannique et Irlandais",
+      "lien": "https://www.ville-bruz.fr/agenda/trad-une-balade-irlandaise/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-673b7ce0",
+      "titre": "I see buildings fall like lightning",
+      "date": "2027-01-24",
+      "categorie": "Semaine du Cinéma Britannique et Irlandais",
+      "lien": "https://www.ville-bruz.fr/agenda/i-see-buildings-fall-like-lightning/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-94956c75",
+      "titre": "Winter of the Crow",
+      "date": "2027-01-25",
+      "categorie": "Semaine du Cinéma Britannique et Irlandais",
+      "lien": "https://www.ville-bruz.fr/agenda/winter-of-the-crow/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-7b446ff0",
+      "titre": "Wasteman (En sursis)",
+      "date": "2027-01-25",
+      "categorie": "Semaine du Cinéma Britannique et Irlandais",
+      "lien": "https://www.ville-bruz.fr/agenda/wasteman-en-sursis/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-996cdac7",
+      "titre": "Extra Geography",
+      "date": "2027-01-25",
+      "categorie": "Semaine du Cinéma Britannique et Irlandais",
+      "lien": "https://www.ville-bruz.fr/agenda/extra-geography/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-e56e0d7b",
+      "titre": "Carte blanche au festival Short Up",
+      "date": "2027-01-26",
+      "categorie": "Semaine du Cinéma Britannique et Irlandais",
+      "lien": "https://www.ville-bruz.fr/agenda/carte-blanche-au-festival-short-up/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-2bcd688f",
+      "titre": "Skintown",
+      "date": "2027-01-26",
+      "categorie": "Semaine du Cinéma Britannique et Irlandais",
+      "lien": "https://www.ville-bruz.fr/agenda/skintown/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-c527ed80",
+      "titre": "The Education of Jane Cumming",
+      "date": "2027-01-26",
+      "categorie": "Semaine du Cinéma Britannique et Irlandais",
+      "lien": "https://www.ville-bruz.fr/agenda/the-education-of-jane-cumming/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-b47595cb",
+      "titre": "Trad (Une balade Irlandaise)",
+      "date": "2027-01-27",
+      "categorie": "Semaine du Cinéma Britannique et Irlandais",
+      "lien": "https://www.ville-bruz.fr/agenda/trad-une-balade-irlandaise-2/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-92394054",
+      "titre": "Educating Rita (L’éducation de Rita)",
+      "date": "2027-01-27",
+      "categorie": "Semaine du Cinéma Britannique et Irlandais",
+      "lien": "https://www.ville-bruz.fr/agenda/educating-rita-leducation-de-rita/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-bb9261b3",
+      "titre": "Wasteman (En sursis)",
+      "date": "2027-01-28",
+      "categorie": "Semaine du Cinéma Britannique et Irlandais",
+      "lien": "https://www.ville-bruz.fr/agenda/wasteman-en-sursis-2/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-e6af24c7",
+      "titre": "Broken English",
+      "date": "2027-01-28",
+      "categorie": "Semaine du Cinéma Britannique et Irlandais",
+      "lien": "https://www.ville-bruz.fr/agenda/broken-english/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-a06302bf",
+      "titre": "Madfabulous",
+      "date": "2027-01-29",
+      "categorie": "Semaine du Cinéma Britannique et Irlandais",
+      "lien": "https://www.ville-bruz.fr/agenda/madfabulous-2/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-6016ba50",
+      "titre": "Skintown",
+      "date": "2027-01-29",
+      "categorie": "Semaine du Cinéma Britannique et Irlandais",
+      "lien": "https://www.ville-bruz.fr/agenda/skintown-2/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-bb0027cf",
+      "titre": "The Education of Jane Cumming",
+      "date": "2027-01-29",
+      "categorie": "Semaine du Cinéma Britannique et Irlandais",
+      "lien": "https://www.ville-bruz.fr/agenda/the-education-of-jane-cumming-2/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-b13a6be3",
+      "titre": "Masterclass : Time after time… Le traitement du temps au cinéma",
+      "date": "2027-01-29",
+      "categorie": "Semaine du Cinéma Britannique et Irlandais",
+      "lien": "https://www.ville-bruz.fr/agenda/masterclass-time-after-time-le-traitement-du-temps-au-cinema/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-67ad8b24",
+      "titre": "Winter of the Crow",
+      "date": "2027-01-30",
+      "categorie": "Semaine du Cinéma Britannique et Irlandais",
+      "lien": "https://www.ville-bruz.fr/agenda/winter-of-the-crow-2/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-ed2f63ff",
+      "titre": "Billy Elliot",
+      "date": "2027-01-30",
+      "categorie": "Semaine du Cinéma Britannique et Irlandais",
+      "lien": "https://www.ville-bruz.fr/agenda/billy-elliot/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-e47e1189",
+      "titre": "Soirée de clôture de la Semaine du Cinéma Britannique et Irlandais",
+      "date": "2027-01-30",
+      "categorie": "Semaine du Cinéma Britannique et Irlandais",
+      "lien": "https://www.ville-bruz.fr/agenda/soiree-de-cloture-de-la-semaine-du-cinema-britannique-et-irlandais/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
     },
     {
       "id": "agenda-a942373a",

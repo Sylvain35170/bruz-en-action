@@ -2,7 +2,7 @@
 """Import reproductible des séries longues INSEE dans data/bruz.json.
 
 Source : « Historique des populations communales » (INSEE, recensements
-1876-2023) — https://www.insee.fr/fr/statistiques/3698339
+1876-2025) — https://www.insee.fr/fr/statistiques/3698339
 
 Le fichier xlsx est téléchargé dans scripts/cache/ (gitignoré) puis la ligne
 de Bruz (CODGEO 35047) est extraite et écrite dans bruz.json sous
@@ -32,9 +32,9 @@ CODGEO_BRUZ = "35047"
 INSEE_PAGE = "https://www.insee.fr/fr/statistiques/3698339"
 INSEE_XLSX = (
     "https://www.insee.fr/fr/statistiques/fichier/3698339/"
-    "base-pop-historiques-1876-2023.xlsx"
+    "base-pop-historiques-1876-2025.xlsx"
 )
-SHEET = "pop_1876_2023"
+SHEET = "pop_1876_2025"
 HEADER_ROW_IDX = 5  # ligne des codes colonnes (CODGEO, REG, DEP, LIBGEO, PMUN…)
 
 # Points antérieurs à 1876 (hors couverture du fichier INSEE), fiche Bruz n°6178 —
@@ -88,6 +88,7 @@ def extraire_serie_population(xlsx: Path) -> dict[str, int]:
 
     wb = openpyxl.load_workbook(xlsx, read_only=True)
     ws = wb[SHEET]
+    ws.reset_dimensions()  # fichier 2025 : dimensions déclarées fausses, 0 ligne lue sinon
     header: tuple | None = None
     ligne_bruz: tuple | None = None
     for i, row in enumerate(ws.iter_rows(values_only=True)):
@@ -115,7 +116,7 @@ def ecrire_bruz_json(serie: dict[str, int]) -> None:
     """Écrit la série sous series_longues.population dans bruz.json.
 
     Fusionne les points Cassini/EHESS (1793-1872 + 1946) avant l'INSEE
-    (1876-2023) — sans ça, cette étape écraserait `series_longues.population`
+    (1876-2025) — sans ça, cette étape écraserait `series_longues.population`
     à chaque run et perdrait les points antérieurs à 1876.
     """
     valeurs_completes = {**CASSINI_1793_1946, **serie}
@@ -123,14 +124,14 @@ def ecrire_bruz_json(serie: dict[str, int]) -> None:
 
     data = json.loads(BRUZ_JSON.read_text(encoding="utf-8"))
     data.setdefault("series_longues", {})["population"] = {
-        "source": "Cassini/EHESS (1793-1872, 1946) + INSEE, Historique des populations communales (1876-2023, hors 1946)",
+        "source": "Cassini/EHESS (1793-1872, 1946) + INSEE, Historique des populations communales (1876-2025, hors 1946)",
         "source_url": INSEE_PAGE,
         "source_url_cassini": CASSINI_EHESS_URL,
         "derniere_maj": date.today().isoformat(),
         "unite": "habitants",
         "note": (
             "Concepts selon les époques : population totale (1876-1954), "
-            "sans doubles comptes (1962-1999), municipale (2006-2023) — "
+            "sans doubles comptes (1962-1999), municipale (2006-2025) — "
             "colonnes PTOT/PSDC/PMUN du fichier INSEE ; population totale au "
             "recensement pour les points Cassini/EHESS (1793-1872, 1946). "
             "Import : scripts/fetch_insee.py"

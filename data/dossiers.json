@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-17",
+    "last_updated": "2026-12-18",
     "version": "3.0"
   },
   "dossiers": [
@@ -336,6 +336,13 @@
         },
         {
           "date": "2026-12-14",
+          "titre": "Pacte métropolitain, ZAC Multisites et conventions 2027",
+          "detail": "Tarifs municipaux 2027 : +1,5 %, sauf quelques menus services, essentiellement à la médiathèque | ZAC Multisites (1 700 logements) : portages fonciers en cours de négociation ; celui du 107 avenue Alphonse Legault est prolongé jusqu'à fin 2031 au plus tard | Secteur gare : désamiantage, curage et…",
+          "source_url": "https://youtu.be/u1lg6PzCBKE",
+          "source_label": "Vidéo YouTube"
+        },
+        {
+          "date": "2026-12-14",
           "titre": "Aménagement — Convention de groupement de commandes — Travaux ZAC multisites secteur gare",
           "detail": "Le Conseil municipal a approuvé à l'unanimité une convention de groupement de commandes avec l'Établissement public foncier (EPF) de Bretagne, désigné coordonnateur, pour désamianter, curer et démolir les bâtiments acquis rues Émile-Gernigon, Champion-de-Cicé et Toullier. Ces travaux préparent le…",
           "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1254469/41a1da004d517c9e44a724947e4f5746592197be9c6db7651c0b578ea99e4de1.pdf",
@@ -459,13 +466,6 @@
           "detail": "Premier permis d'envergure dans un des secteurs de la ZAC — 67 logements au Vert-Buisson.",
           "source_url": null,
           "source_label": "Ouest-France"
-        },
-        {
-          "date": "2025-06-30",
-          "titre": "Conseil communautaire, PCAET métropolitain et bilan du centre social l'Escale",
-          "detail": "Accord local : 111 sièges au conseil métropolitain 2026-2032, Bruz conserve son nombre de sièges (vote à l'unanimité) | Centre social l'Escale : 253 adhérents au 25/02/2024, proche de 300 fin juin 2025, 53 bénévoles (3500h de bénévolat, soit 2,5 ETP) | Subvention municipale à l'Escale : 144 000 €, s",
-          "source_url": "https://youtu.be/2VIBj3YqgJI",
-          "source_label": "Vidéo YouTube"
         }
       ],
       "promesses_liees": [],
@@ -1520,7 +1520,7 @@
       "categorie": "Équipements",
       "statut": "en_cours",
       "featured": true,
-      "last_activity": "2026-12-14",
+      "last_activity": "2026-12-17",
       "date_ouverture": "2026-06-18",
       "chapeau": "La piscine intercommunale de la Conterie (12 communes, gérée à Chartres-de-Bretagne) traverse une double crise financière et sociale depuis la fin du Covid. La contribution de Bruz, principale contributrice, est passée de 162 800 € en 2019 à 477 886 € en 2025 — une hausse de +64 % rien qu'entre 2024 et 2025. Une nouvelle présidence a été élue en avril 2026 avec un plan de redressement à 420 000 € d'investissements. Ce dossier suit si la trajectoire s'inverse vraiment.",
       "ce_quon_sait": [
@@ -1528,6 +1528,8 @@
         "Participation Bruz : ~162 800 € (2019-2022, stable depuis 2007 selon la formule RPK) → 227 272 € (votée juin 2024) → 237 100,50 € (ajustée sept. 2024) → 389 434,50 € (budget voté avril 2025) → 477 886 € (déc. 2025, après une rallonge de 88 452 €) — soit une multiplication par ~3 en 5 ans",
         "Participation totale des 12 communes : 640 000 €/an stable jusqu'en 2022 → 965 000 € (2024) → 1 585 000 € (budget initial 2025) → 1 945 000 € (2025 final, après deux rallonges de 620 000 € et 360 000 €) → ~1,9 M€ (2026, quasi stable)",
         "Fréquentation en baisse structurelle : 260 000 entrées (2019, avant travaux) → 209 608 (2022, rapport d'activité officiel du syndicat) → recettes historiquement basses en 2025 (880 000 € contre 1 000 060 € en 2024), pénalisées par un mois de fermeture",
+        "Fréquentation récente : 203 729 entrées en 2023, 179 426 en 2024, 164 112 en 2025, puis 168 101 au 30 novembre 2026 — la baisse est enrayée, loin encore du niveau de 2019 (Ouest-France, 17/12/2026)",
+        "Participation 2026 de Bruz : 474 783 €. Pour 2027, un premier acompte de 237 391 € maximum est voté ; André Le Tulzo s'attend à une « diminution notable » sur l'année, à confirmer par le vote du syndicat (conseil municipal du 14/12/2026)",
         "En janvier-février 2025, la piscine a fermé un mois entier après une alerte du syndicat national des maîtres-nageurs sur la qualité de l'air et de l'eau — les mesures n'ont finalement détecté aucun problème",
         "Crise sociale en parallèle : grèves des maîtres-nageurs en mai 2024 pour dénoncer des conditions de travail dégradées, plusieurs arrêts de travail contraignant à fermer des bassins",
         "Le budget 2025 du syndicat a nécessité un délai exceptionnel de la préfecture pour être voté, faute d'accord entre les 12 communes — deux propositions initiales (1 585 000 € puis 2 330 000 €) ont été rejetées avant qu'une version « a minima » ne passe le 30 avril 2025",
@@ -1592,12 +1594,11 @@
         }
       ],
       "ce_quon_suit": [
-        "La participation de Bruz au budget 2026/2027 du syndicat redescend-elle réellement, comme l'annonce la nouvelle présidente ?",
+        "La participation 2027 de Bruz au syndicat baissera-t-elle réellement, comme l'espère André Le Tulzo ?",
         "Le plan d'investissement de 420 000 € (2026) suffit-il à enrayer la panne technique récurrente et à faire remonter la fréquentation ?",
         "Le climat social se stabilise-t-il durablement après les grèves de 2024 et les créations de postes annoncées (comptabilité/RH, directeur adjoint) ?",
         "L'audit chiffrant 360 000 € de travaux (révélé par Vern-sur-Seiche) est-il confirmé et budgété par le nouveau comité syndical ?",
-        "La majorité de Jean-René Houssin, aujourd'hui aux commandes à Bruz après avoir réclamé un audit complet en opposition, engage-t-elle cet audit ou une réforme de gouvernance du syndicat ?",
-        "Participation 2026 de Bruz au syndicat intercommunal de la piscine de la Conterie : à l'ordre du jour du CM du 3 juillet 2026 — montant voté à confirmer (PV en attente)"
+        "La majorité de Jean-René Houssin, aujourd'hui aux commandes à Bruz après avoir réclamé un audit complet en opposition, engage-t-elle cet audit ou une réforme de gouvernance du syndicat ?"
       ],
       "sources": [
         {
@@ -1640,9 +1641,20 @@
           "label": "Piscine de la Conterie — inscriptions (mairie)",
           "url": "https://www.ville-bruz.fr/actualites/ouverture-des-inscriptions-a-la-natation-piscine-de-la-conterie/",
           "url_expiree": true
+        },
+        {
+          "label": "Ouest-France — la fréquentation va un peu mieux (17/12/2026)",
+          "url": "https://www.ouest-france.fr/bretagne/rennes-35000/apres-la-crise-la-frequentation-va-un-peu-mieux-a-la-piscine-de-la-conterie-pres-de-rennes-ba61fbd2-f9f0-11f1-8d3c-6c4c1e8f88a2"
         }
       ],
       "actus_recentes": [
+        {
+          "date": "2026-12-17",
+          "titre": "Après la crise, la fréquentation va un peu mieux à la piscine de la Conterie, près de Rennes",
+          "detail": "La piscine de la Conterie a accueilli 168 101 usagers au 30 novembre 2026, déjà plus que sur toute l'année 2025 (164 112), mais loin des 260 000 de 2019. André Le Tulzo, adjoint aux finances de Bruz et vice-président du syndicat, s'attend à une « diminution notable » de la participation de la…",
+          "source_url": "https://www.ouest-france.fr/bretagne/rennes-35000/apres-la-crise-la-frequentation-va-un-peu-mieux-a-la-piscine-de-la-conterie-pres-de-rennes-ba61fbd2-f9f0-11f1-8d3c-6c4c1e8f88a2",
+          "source_label": "Ouest-France"
+        },
         {
           "date": "2026-12-14",
           "titre": "Finances — Participation 2027 syndicat intercommunal piscine de la Conterie chartres de Bretagne.",
@@ -1751,15 +1763,16 @@
       "categorie": "Sécurité",
       "statut": "en_cours",
       "featured": true,
-      "last_activity": "2026-12-15",
+      "last_activity": "2026-12-18",
       "date_ouverture": "2026-06-18",
       "chapeau": "Bruz reste sous régime de gendarmerie nationale, mais sa police municipale grandit : effectif porté à 8 agents, un poste supplémentaire en cours de recrutement, agents désormais armés (catégories B et D) et équipés de caméras-piétons. Ce dossier suit l'ensemble de la chaîne sécurité locale — police municipale, gendarmerie, vidéoprotection, statistiques de délinquance — et si le renforcement promis par la majorité de Jean-René Houssin se traduit dans les faits.",
       "ce_quon_sait": [
         "L'équipe de police municipale de Bruz compte actuellement 8 agents : 1 responsable, 3 policiers municipaux, 2 ASVP (agents de surveillance de la voie publique), 1 secrétaire et 2 agents de surveillance du passage des écoles",
         "Un poste supplémentaire d'agent de police municipale est en cours de recrutement (création de poste, offre publiée en 2026, candidatures closes le 09/07/2026, entretiens le 20/07/2026) — l'effectif passerait à 9 agents s'il est pourvu",
+        "Objectif précisé par le maire au conseil municipal du 14/12/2026 : passer de trois policiers municipaux à six d'ici la fin du mandat. Un 4e agent est recruté, un 5e est visé",
         "Les policiers municipaux de Bruz sont habilités au port d'armes des catégories B et D et portent un gilet pare-balles — équipement nettement renforcé par rapport à une police municipale non armée",
         "Équipement de patrouille : véhicules, VTT/VAE, radios, caméras-piétons, terminal de verbalisation électronique (PVe), cinémomètre",
-        "Un dispositif de vidéoprotection existe déjà sur la commune — les agents en assurent le suivi selon la fiche de poste 2026 — mais sa date d'installation et la délibération d'origine ne sont pas documentées publiquement. La majorité annonce un audit avec la gendarmerie pour redéployer les caméras (Bruz Mag n°262, novembre-décembre 2026), sans nouvelles caméras annoncées à ce stade",
+        "Un dispositif de vidéoprotection existe déjà sur la commune — les agents en assurent le suivi selon la fiche de poste 2026 — mais sa date d'installation et la délibération d'origine ne sont pas documentées publiquement. La gendarmerie a remis à la Ville un diagnostic de sûreté qui propose 16 caméras supplémentaires, surtout sur des axes non équipés ; la Ville chiffre le projet et fixera des priorités, rien n'est voté (conseil municipal du 14/12/2026). Les images ne sont pas regardées en direct : elles sont consultées sur réquisition de la gendarmerie",
         "Délégation municipale « Prévention et sécurité » attribuée à Philippe Pagès, 8ème adjoint, pour le mandat 2026-2032",
         "Le programme de la liste « Un nouvel élan pour Bruz » (Jean-René Houssin) s'engage à « doubler les effectifs de la police municipale » (programme, page 5 ; promesse S1) et à renforcer la vidéoprotection dans les zones sensibles (S3), sans préciser la base de référence du doublement ni le budget",
         "Bruz dépend de la brigade de gendarmerie nationale pour la sécurité publique et la police judiciaire — une brigade territoriale mobile a été déployée mi-février 2026 sur les 37 communes de la compagnie de Chartres-de-Bretagne (fourgon aménagé), avec un effectif passant de 4 à 6 militaires au 1er août 2026",
@@ -1806,9 +1819,10 @@
       "ce_quon_suit": [
         "Le poste créé (clôture des candidatures le 09/07/2026) sera-t-il pourvu, et l'effectif PM passera-t-il réellement de 8 à 9 agents ?",
         "Le budget alloué à la police municipale dans les comptes 2026/2027 — en hausse mesurable ou stable ?",
-        "Depuis quand et sous quelle délibération le dispositif de vidéoprotection existant a-t-il été installé — une extension est-elle prévue ?",
+        "Combien de caméras seront retenues sur les 16 proposées par la gendarmerie, à quels endroits, pour quel coût et avec quelle technologie ?",
         "L'effectif réel de la brigade territoriale mobile de gendarmerie atteint-il les 6 militaires annoncés au 1er août 2026 ?",
-        "Le conseil municipal réagira-t-il à la hausse des cambriolages (68 en 2025, +28 % sur un an) — renforcement de la vidéoprotection, prévention ciblée ?"
+        "Le conseil municipal réagira-t-il à la hausse des cambriolages (68 en 2025, +28 % sur un an) — renforcement de la vidéoprotection, prévention ciblée ?",
+        "Depuis quand et sous quelle délibération le dispositif de vidéoprotection existant a-t-il été installé ?"
       ],
       "sources": [
         {
@@ -1835,15 +1849,37 @@
         {
           "label": "Données délinquance communes — data.gouv.fr",
           "url": "https://www.data.gouv.fr/fr/datasets/crimes-et-delits-enregistres-par-les-services-de-gendarmerie-et-de-police-depuis-2012/"
+        },
+        {
+          "label": "Ouest-France — réflexion sur l'extension de la vidéoprotection (18/12/2026)",
+          "url": "https://www.ouest-france.fr/bretagne/bruz-35170/bruz-la-municipalite-reflechit-a-etendre-la-videoprotection-1da68f6a-fa22-11f1-8d3c-6c4c1e8f88a2"
+        },
+        {
+          "label": "Conseil municipal du 14/12/2026 (vidéo)",
+          "url": "https://youtu.be/u1lg6PzCBKE"
         }
       ],
       "actus_recentes": [
+        {
+          "date": "2026-12-18",
+          "titre": "« Quelles sont les technologies derrière ces caméras ? » une réflexion pour étendre la vidéoprotection à Bruz",
+          "detail": "Au conseil municipal du 14 décembre, le maire a indiqué vouloir doubler la police municipale d'ici la fin du mandat : de trois agents à six. Un quatrième vient d'être recruté. La gendarmerie, dans un diagnostic remis à la Ville, propose aussi seize caméras supplémentaires, surtout sur des axes non…",
+          "source_url": "https://www.ouest-france.fr/bretagne/bruz-35170/bruz-la-municipalite-reflechit-a-etendre-la-videoprotection-1da68f6a-fa22-11f1-8d3c-6c4c1e8f88a2",
+          "source_label": "Ouest-France"
+        },
         {
           "date": "2026-12-15",
           "titre": "Cicé-Blossac : fin des dépôts de couches sales, un suspect interpellé",
           "detail": "Le soulagement à Cicé-Blossac. Depuis plus de trois ans, des couches souillées étaient déposées à répétition dans le quartier. Un suspect a été interpellé au terme d'une longue enquête. Le problème empoisonnait le quotidien des riverains et mobilisait du monde depuis des années.",
           "source_url": "https://www.ouest-france.fr/societe/faits-divers/un-vrai-soulagement-il-semait-des-couches-sales-dans-ce-quartier-huppe-pendant-des-annees-en-bretagne-un-suspect-interpelle-10a78a30-f88d-11f1-8d3c-6c4c1e8f88a2",
           "source_label": "Ouest-France"
+        },
+        {
+          "date": "2026-12-14",
+          "titre": "Pacte métropolitain, ZAC Multisites et conventions 2027",
+          "detail": "Tarifs municipaux 2027 : +1,5 %, sauf quelques menus services, essentiellement à la médiathèque | ZAC Multisites (1 700 logements) : portages fonciers en cours de négociation ; celui du 107 avenue Alphonse Legault est prolongé jusqu'à fin 2031 au plus tard | Secteur gare : désamiantage, curage et…",
+          "source_url": "https://youtu.be/u1lg6PzCBKE",
+          "source_label": "Vidéo YouTube"
         },
         {
           "date": "2026-12-14",
@@ -3564,11 +3600,11 @@
       "categorie": "Solidarité",
       "statut": "en_cours",
       "featured": true,
-      "last_activity": "2026-12-14",
+      "last_activity": "2026-12-18",
       "date_ouverture": "2026-09-07",
       "chapeau": "Bruz a franchi les 20 000 habitants et grandit de 1,3 % par an. La commune est jeune — 17,7 % de moins de 15 ans — et vieillit en même temps : 15,6 % de 65 ans et plus, et 44 % des ménages vivent seuls. Le programme municipal 2026-2032 y consacre un pilier entier, « Accompagner tous les âges de la vie et garantir l'accès aux services » : cinq engagements, du guichet unique France Services à l'accessibilité des bâtiments publics. Ce dossier suit ce qui se met en place pour toutes les générations — et ce qui reste au stade de l'intention.",
       "ce_quon_sait": [
-        "Bruz compte 20 461 habitants (population de référence 2023, en vigueur au 1er janvier 2026) et croît de 1,3 % par an depuis 2017, portée surtout par le solde migratoire (+0,9 %/an) davantage que par le solde naturel (+0,3 %/an). La commune a franchi le seuil des 20 000 habitants avec ce recensement.",
+        "Bruz compte 19 856 habitants en 2025 (population municipale, Insee, décembre 2026), contre 18 905 en 2019. Sa population légale, qui ajoute les personnes comptées à part (des étudiants logés ailleurs, par exemple), est de 20 461 habitants (référence 2023, en vigueur en 2026). Entre 2017 et 2023, elle a grandi de 1,3 % par an, portée surtout par le solde migratoire (+0,9 %/an) davantage que par le solde naturel (+0,3 %/an). La population légale dépasse 20 000 habitants depuis la référence 2023.",
         "La structure par âge est celle d'une commune à deux extrémités qui grandissent ensemble (INSEE RP2023) : 17,7 % de moins de 15 ans, 17,7 % de 25-39 ans, et 15,6 % de 65 ans et plus. Ce n'est ni une commune de jeunes ménages ni une commune âgée — c'est les deux à la fois, ce qui pèse simultanément sur les écoles et sur l'accompagnement du grand âge.",
         "44,1 % des 9 320 ménages bruzois sont composés d'une seule personne, pour une taille moyenne de 2,08 personnes (INSEE RP2023). C'est un chiffre élevé, et c'est le point commun aux deux extrémités de la pyramide des âges : le risque d'isolement ne concerne pas que les aînés.",
         "Le programme municipal 2026-2032 consacre une section entière — « Accompagner tous les âges de la vie et garantir l'accès aux services » — à 5 engagements (réf. P1 à P5 du tracker promesses) : déployer une Maison France Services, instaurer une commission locale d'attribution de logement avec l'ensemble des bailleurs sociaux, organiser un repas annuel des aînés, étendre la sécurité aux entrées/sorties de toutes les écoles, et améliorer l'accessibilité PMR des bâtiments et espaces publics. Trois d'entre eux (P1, P2, P4) sont affichés à l'horizon 2026-2027, soit la première moitié du mandat.",
@@ -3653,6 +3689,13 @@
         }
       ],
       "actus_recentes": [
+        {
+          "date": "2026-12-18",
+          "titre": "Bruz compte 19 856 habitants, 3e commune de Rennes Métropole",
+          "detail": "L'Insee a publié le 17 décembre les nouveaux chiffres de population. Bruz compte 19 856 habitants en 2025 (population municipale), contre 18 905 en 2019, soit 5 % de plus en six ans. La commune devient la 3e de Rennes Métropole, derrière Rennes et Cesson-Sévigné (20 171 habitants), et la 5e…",
+          "source_url": "https://www.ouest-france.fr/bretagne/rennes-35000/pace-en-baisse-noyal-chatillon-en-forte-hausse-et-cesson-passe-un-cap-ce-quil-faut-retenir-des-chiffres-de-population-a-rennes-metropole-73ddef8a-fa3c-11f1-bc35-f5b0b2963f67",
+          "source_label": "Ouest-France"
+        },
         {
           "date": "2026-12-14",
           "titre": "Vie associative — Convention dobjectifs avec lassociation lescale 2027",

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-17",
+    "last_updated": "2026-12-18",
     "source_principale": "Transcriptions YouTube (Ville de Bruz) + Bruz Mag n°260 + délibérations Mégalis",
     "youtube": "https://www.youtube.com/playlist?list=PLnSe2hJFinqpupninWlKBHSmzmwLW-8i7",
     "deliberations_megalis": "https://data.megalis.bretagne.bzh/?siren=213500473",
@@ -11,10 +11,17 @@
     {
       "id": "CM-2026-12-14",
       "date": "2026-12-14",
-      "titre": "Conseil Municipal du lundi 14 décembre 2026",
+      "titre": "Pacte métropolitain, ZAC Multisites et conventions 2027",
       "youtube_id": "u1lg6PzCBKE",
       "youtube_url": "https://youtu.be/u1lg6PzCBKE",
-      "points_cles": [],
+      "points_cles": [
+        "Tarifs municipaux 2027 : +1,5 %, sauf quelques menus services, essentiellement à la médiathèque",
+        "ZAC Multisites (1 700 logements) : portages fonciers en cours de négociation ; celui du 107 avenue Alphonse Legault est prolongé jusqu'à fin 2031 au plus tard",
+        "Secteur gare : désamiantage, curage et démolition prévus entre mars et juin 2027, pour 488 100 € HT dont environ 62 000 € à la charge de la Ville",
+        "L'Escale : convention limitée à un an, avec une subvention de 144 000 € pour 2027, avant une nouvelle convention envisagée sur 4 ans",
+        "Semaine scolaire de 4 jours : la Ville demande le renouvellement de la dérogation pour 3 ans à partir de la rentrée 2027",
+        "Police municipale : un 4e agent recruté, un 5e visé et un objectif de six en fin de mandat ; 16 caméras supplémentaires proposées par le référent de la gendarmerie, à l'étude"
+      ],
       "sources": [
         {
           "label": "Vidéo YouTube",
@@ -23,7 +30,328 @@
       ],
       "deliberations_url": "https://data.megalis.bretagne.bzh/?siren=213500473",
       "source_label": "Ville de Bruz — YouTube",
-      "date_publication": "2026-12-17"
+      "date_publication": "2026-12-17",
+      "resume_executif": "Le conseil municipal de Bruz a examiné 45 délibérations le 14 décembre 2026, presque toutes adoptées à l'unanimité. Il a donné un avis favorable au pacte de gouvernance de Rennes Métropole, la majorité l'assortissant de réserves que la minorité n'a pas reprises. Les tarifs municipaux augmentent de 1,5 % en 2027 et le budget annexe de la restauration est supprimé. Les débats ont surtout porté sur la ZAC Multisites et ses portages fonciers, le centre social L'Escale, l'information des élus et la police municipale. Le maire a aussi indiqué qu'aucun élève n'était à ce jour prévu au nouveau groupe scolaire pour la rentrée 2027-2028.",
+      "deliberations": [
+        {
+          "numero": "1",
+          "titre": "Avis sur le projet de pacte de gouvernance de Rennes Métropole",
+          "vote": "Avis favorable : 26 voix avec réserves, 7 voix sans réserve",
+          "detail": "La majorité demande notamment une enveloppe annuelle de travaux par commune, la transmission aux maires des projets de décision concernant leur commune au moins 10 jours avant le vote, et la possibilité de former un groupe à partir de 8 conseillers d'une même commune. Le vote métropolitain est annoncé pour février 2027."
+        },
+        {
+          "numero": "2",
+          "titre": "Tarifs publics 2027",
+          "vote": "Unanimité",
+          "detail": "Les tarifs augmentent de 1,5 % au 1er janvier 2027, à l'exception de menus services rendus essentiellement à la médiathèque."
+        },
+        {
+          "numero": "3",
+          "titre": "Ouverture anticipée de crédits d'investissement 2027",
+          "vote": "Unanimité",
+          "detail": "La Ville peut engager jusqu'à 1 788 770 € d'investissement avant le vote du budget 2027, dans la limite du quart des crédits inscrits en 2026."
+        },
+        {
+          "numero": "4",
+          "titre": "Révision des autorisations de programme et crédits de paiement : rénovation de la mairie",
+          "vote": "Unanimité",
+          "detail": "Le calendrier des travaux ayant pris du retard, environ 150 000 € sont reportés sur 2027. Le montant global, de l'ordre de 2,25 M€, ne change pas."
+        },
+        {
+          "numero": "5",
+          "titre": "Clôture du budget annexe restauration",
+          "vote": "Unanimité",
+          "detail": "Le budget de la cuisine centrale est clôturé au 31 décembre 2026 et intégré au budget principal en 2027. Il n'avait plus d'utilité depuis la fin de la facturation de repas à l'EHPAD."
+        },
+        {
+          "numero": "6",
+          "titre": "Franchise en base de TVA pour les repas du restaurant municipal",
+          "vote": "Unanimité",
+          "detail": "Les recettes des repas du personnel communal confectionnés par la cuisine centrale ne seront plus soumises à la TVA. La Ville en reversait environ 55 000 € par an, selon l'adjoint aux finances."
+        },
+        {
+          "numero": "7",
+          "titre": "Subvention d'équilibre 2026 au budget annexe restauration",
+          "vote": "Unanimité",
+          "detail": "La subvention est fixée à 335 000 €, contre 360 000 € inscrits au budget primitif. Les dépenses de fonctionnement devraient être inférieures de 75 000 € aux prévisions."
+        },
+        {
+          "numero": "8",
+          "titre": "Décision modificative n° 1 du budget annexe restauration",
+          "vote": "Unanimité",
+          "detail": "10 000 € sont transférés de l'alimentation vers les charges de personnel refacturées par le budget principal."
+        },
+        {
+          "numero": "9",
+          "titre": "Décision modificative n° 3 du budget principal",
+          "vote": "Unanimité",
+          "detail": "77 917 € sont redéployés depuis les charges de personnel pour couvrir des participations plus élevées que prévu : 74 783 € pour la piscine de la Conterie et 3 134 € pour le syndicat de musique Rive Sud. Des amortissements de subventions sont aussi régularisés."
+        },
+        {
+          "numero": "10",
+          "titre": "Participation 2027 au syndicat de musique Rive Sud",
+          "vote": "Unanimité",
+          "detail": "Un premier versement de 124 540 € est autorisé en janvier 2027, soit 30 % de la participation 2026 (415 134 €)."
+        },
+        {
+          "numero": "11",
+          "titre": "Participation 2027 au syndicat intercommunal de la piscine de la Conterie",
+          "vote": "Unanimité",
+          "detail": "Un premier versement de 237 391 € maximum est autorisé en janvier 2027, soit 50 % de la participation 2026 (474 783 €). L'adjoint aux finances décrit 2026 comme une année de redressement et anticipe une baisse notable de la participation en 2027."
+        },
+        {
+          "numero": "12",
+          "titre": "Convention avec l'association des jardins familiaux",
+          "vote": "Unanimité",
+          "detail": "La convention est reconduite pour 3 ans au 1er janvier 2027, avec un loyer de 0,64 € le m², révisable selon l'indice des fermages."
+        },
+        {
+          "numero": "13",
+          "titre": "Conventions de servitude avec Enedis",
+          "vote": "Unanimité",
+          "detail": "Enedis pourra rehausser deux postes du réseau basse tension situés sur les parcelles communales CL 248 et CL 620, à ses frais."
+        },
+        {
+          "numero": "14",
+          "titre": "Désaffectation et déclassement de la parcelle AS 438",
+          "vote": "Unanimité",
+          "detail": "Cette parcelle de 14 m², clôturée et sans usage public, passe dans le domaine privé de la commune en vue de sa cession."
+        },
+        {
+          "numero": "15",
+          "titre": "Cession de la parcelle AS 438",
+          "vote": "Unanimité",
+          "detail": "La parcelle de 14 m² est cédée 500 € à la propriétaire riveraine ou à ses futurs acquéreurs, conformément à l'avis des Domaines. Les frais sont à la charge de l'acquéreur."
+        },
+        {
+          "numero": "16",
+          "titre": "107 avenue Alphonse Legault : prolongation du portage foncier par Rennes Métropole",
+          "vote": "Unanimité",
+          "detail": "Le portage de l'ancien garage Peugeot (1 596 m²), situé dans le périmètre de la ZAC, est prolongé de 5 ans maximum, jusqu'au 31 décembre 2031."
+        },
+        {
+          "numero": "17",
+          "titre": "Secteur gare : avenant n° 3 à la convention avec l'Établissement public foncier de Bretagne",
+          "vote": "Unanimité",
+          "detail": "Le plafond d'action foncière passe de 4,4 M€ à 4,8 M€ et la fin du portage est repoussée du 5 avril au 31 décembre 2027. Les travaux de désamiantage, curage et démolition sont estimés à 488 100 € HT, dont environ 425 000 € pour l'EPF et 62 000 € pour la Ville."
+        },
+        {
+          "numero": "18",
+          "titre": "Secteur gare : groupement de commandes pour les travaux de déconstruction",
+          "vote": "Unanimité",
+          "detail": "L'EPF Bretagne coordonne le groupement constitué avec la Ville. M. Desguérets y représente Bruz comme titulaire et M. Roullé comme suppléant."
+        },
+        {
+          "numero": "19",
+          "titre": "Rectification de la régularisation foncière du domaine de Cicé-Blossac",
+          "vote": "26 pour / 0 contre / 7 abstentions",
+          "detail": "La délibération du 3 juillet 2026 avait inversé les parcelles de deux propriétaires, à la suite d'une erreur du géomètre. Les surfaces corrigées sont de 73 m² (29,20 €) et 55 m² (22 €), au prix inchangé de 0,40 € le m²."
+        },
+        {
+          "numero": "20",
+          "titre": "Conseil en énergie partagé : convention 2026-2029 avec l'ALEC du Pays de Rennes",
+          "vote": "Unanimité",
+          "detail": "L'adhésion est reconduite pour 3 ans, pour un coût estimé à 16 585,65 € l'an prochain. L'agence aide la Ville à suivre et à réduire ses consommations d'énergie et d'eau."
+        },
+        {
+          "numero": "21",
+          "titre": "Convention Ecodata avec Rennes Métropole",
+          "vote": "Unanimité",
+          "detail": "La Ville continue d'utiliser le réseau métropolitain d'objets connectés pour suivre l'eau, l'électricité, le gaz et les températures. Elle compte 73 capteurs et trois antennes."
+        },
+        {
+          "numero": "22",
+          "titre": "Convention d'autoconsommation collective avec Enedis",
+          "vote": "Unanimité",
+          "detail": "La convention permet de partager l'électricité solaire communale par le réseau Enedis, avec environ 85 % d'autoconsommation prévue. Les ombrières de la place de Bretagne fonctionnent ; un nouvel appel d'offres concerne le toit de l'hôtel de ville."
+        },
+        {
+          "numero": "23",
+          "titre": "Manoir de la Noë : avenant à la convention d'occupation de l'association Plan B",
+          "vote": "Unanimité",
+          "detail": "Plan B pourra occuper le manoir toute l'année, sans l'interruption estivale prévue jusqu'ici. Deux élus déportés n'ont pas pris part au vote."
+        },
+        {
+          "numero": "24",
+          "titre": "Convention d'objectifs 2027 avec le centre social L'Escale",
+          "vote": "Unanimité",
+          "detail": "La convention est conclue pour un an avec une subvention de 144 000 €, dont 72 000 € versés le 29 janvier 2027. L'année doit servir à préparer une convention de 4 ans calée sur l'agrément de la CAF."
+        },
+        {
+          "numero": "25",
+          "titre": "Rapport 2025 de Rennes Métropole sur la prévention et la gestion des déchets",
+          "vote": "Unanimité (prise d'acte)",
+          "detail": "La collecte atteint 427 kg par habitant, soit 6 kg de moins qu'en 2024, pour un objectif de 412 kg en 2030. Le service coûte environ 141 € HT par habitant et le taux de la taxe reste à 9,85 %."
+        },
+        {
+          "numero": "26",
+          "titre": "Rapport 2025 de Rennes Métropole sur le développement durable",
+          "vote": "Unanimité (prise d'acte)",
+          "detail": "Le rapport présente notamment le plan intercommunal de sauvegarde, le plan climat 2025-2030 et les objectifs de logement. Le maire a rappelé qu'un exercice du plan communal de sauvegarde avait été mené à Bruz."
+        },
+        {
+          "numero": "27",
+          "titre": "Projet d'établissement de la crèche municipale",
+          "vote": "Unanimité",
+          "detail": "Le document fixe les orientations d'accueil, éducatives, sociales et de développement durable. Il est actualisé au moins tous les 5 ans."
+        },
+        {
+          "numero": "28",
+          "titre": "Règlement de fonctionnement de la crèche municipale",
+          "vote": "Unanimité",
+          "detail": "Le règlement est mis à jour selon les exigences de la CAF et de la PMI, notamment en matière de sécurité et d'accueil."
+        },
+        {
+          "numero": "29",
+          "titre": "Crèche municipale : convention de prestation de service unique avec la CAF",
+          "vote": "Unanimité",
+          "detail": "Le partenariat financier est renouvelé pour 2027-2031. Il permet de maintenir des tarifs adaptés aux ressources des familles."
+        },
+        {
+          "numero": "30",
+          "titre": "Crèche associative Le Jardin des Lutins : conventions 2027-2029",
+          "vote": "Unanimité",
+          "detail": "Trois conventions prévoient une subvention annuelle de 102 000 €, la mise à disposition gratuite de locaux et une aide en mobilier et matériel."
+        },
+        {
+          "numero": "31",
+          "titre": "Avis préalable sur la création d'une micro-crèche privée",
+          "vote": "Unanimité",
+          "detail": "Le projet prévoit 12 places au 11 avenue Lavoisier, pour des enfants de 10 semaines à 3 ans, de 7h30 à 18h30. L'accord de la PMI est encore attendu."
+        },
+        {
+          "numero": "32",
+          "titre": "Convention 2027 avec le SDIS pour les sapeurs-pompiers volontaires",
+          "vote": "Unanimité",
+          "detail": "En cas d'intervention, la Ville prendra en charge gratuitement et sans réservation préalable les enfants de pompiers volontaires scolarisés à Bruz, à la cantine et au périscolaire."
+        },
+        {
+          "numero": "33",
+          "titre": "Relais information jeunesse : partenariat 2027 avec le 4 bis",
+          "vote": "Unanimité",
+          "detail": "L'expérimentation lancée en 2025 est prolongée d'un an. Elle offre aux jeunes un accès de proximité à une information gratuite, avec une animatrice référente à la Maison des jeunes."
+        },
+        {
+          "numero": "34",
+          "titre": "Règlement de fonctionnement du service enfance",
+          "vote": "Unanimité",
+          "detail": "À la demande de la CAF, la phrase imposant que les enfants soient propres pour être accueillis au centre de loisirs est supprimée."
+        },
+        {
+          "numero": "35",
+          "titre": "Accueils de loisirs : partenariat avec la CAF",
+          "vote": "Unanimité",
+          "detail": "Le soutien de la CAF aux accueils périscolaires et extrascolaires est renouvelé pour 2027-2031."
+        },
+        {
+          "numero": "36",
+          "titre": "Aide aux loisirs et séjours (VACAF) : partenariat avec la CAF",
+          "vote": "Unanimité",
+          "detail": "Le dispositif, qui réduit le coût des séjours pour les familles modestes, est renouvelé pour 2027-2031."
+        },
+        {
+          "numero": "37",
+          "titre": "Organisation du temps scolaire : maintien de la semaine de 4 jours",
+          "vote": "Unanimité",
+          "detail": "La Ville demande à l'Éducation nationale de renouveler la dérogation pour 3 ans à compter de la rentrée 2027."
+        },
+        {
+          "numero": "38",
+          "titre": "Préparation du renouvellement de la convention territoriale globale avec la CAF",
+          "vote": "Unanimité",
+          "detail": "Le conseil valide le diagnostic actualisé et deux axes : maintenir et développer les services aux familles, et renforcer l'attention portée à leur qualité."
+        },
+        {
+          "numero": "39",
+          "titre": "Restauration : convention 2027 avec la Maison de la consommation et de l'environnement",
+          "vote": "Unanimité",
+          "detail": "Une diététicienne interviendra 12,5 jours dans l'année, pour 6 250 €, sur les menus, les grammages et le gaspillage alimentaire. Il est rappelé que la cuisine centrale fournit l'école Sainte-Rose-de-Lima jusqu'à la rentrée 2027."
+        },
+        {
+          "numero": "40",
+          "titre": "Tarifs 2027 des repas pour les enseignants et les seniors",
+          "vote": "Unanimité",
+          "detail": "Le repas passe à 7,79 € pour les enseignants comme pour les seniors, soit +1,5 %."
+        },
+        {
+          "numero": "41",
+          "titre": "Tarifs 2027 de la restauration municipale pour les agents",
+          "vote": "Unanimité",
+          "detail": "Les différentes formules et les suppléments augmentent de 1,5 %."
+        },
+        {
+          "numero": "42",
+          "titre": "Schéma pluriannuel de l'offre d'accueil du jeune enfant",
+          "vote": "Unanimité",
+          "detail": "Ce document obligatoire recense l'offre et les besoins, et fixe les orientations pour maintenir et développer l'accueil des jeunes enfants."
+        },
+        {
+          "numero": "43",
+          "titre": "Sport santé : convention avec la Fédération d'entraînement naturel (méthode Hébert)",
+          "vote": "Unanimité",
+          "detail": "Deux parcours sans nouvelle structure, accessibles par une application, sont prévus : l'un au Boël, l'autre dans un parc de la ville. Leur difficulté s'adapte au public."
+        },
+        {
+          "numero": "44",
+          "titre": "Partenariat entre la médiathèque et le syndicat de musique Rive Sud",
+          "vote": "Unanimité",
+          "detail": "Les séances mêlant lecture et musique sont reconduites pour 2026-2027, sans charge financière pour la Ville."
+        },
+        {
+          "numero": "45",
+          "titre": "Suppressions et créations de postes",
+          "vote": "Unanimité",
+          "detail": "Les mouvements concernent le bureau d'études et le service des espaces verts, le secrétariat des élus et de la direction générale, et la police municipale. Un poste de chef de service est créé au 1er janvier 2027 pour recruter le responsable de la police municipale, fonction aujourd'hui vacante."
+        }
+      ],
+      "points_chauds": [
+        {
+          "sujet": "ZAC Multisites : retard, portages fonciers et déficit",
+          "tension": "haute",
+          "detail": "La minorité demande un état à jour des portages (10,2 M€ en 2024, dont 5,9 M€ pour le secteur gare), leur impact sur la dette et la priorité donnée à la gare. Le maire juge prématuré de communiquer pendant les négociations avec l'EPF et Rennes Métropole, et veut davantage d'urbanisation en extension pour réduire le déficit. La minorité attribue une bonne partie de ce déficit à la dépollution et rappelle qu'un projet de renouvellement urbain n'est pas rentable. Aucun calendrier n'est donné."
+        },
+        {
+          "sujet": "Pacte de gouvernance : absence de débat en commission",
+          "tension": "modérée",
+          "detail": "Mme Chevalier et M. Chevé regrettent que le sujet n'ait pas été évoqué en commission municipale et que les réserves n'aient pas été transmises en amont. Mme Chevalier conteste aussi la demande d'un groupe métropolitain issu d'une seule commune, qui ne concernerait que Rennes. Le maire répond que le conseil est le lieu du débat et que la minorité disposait des informations. Les 7 élus minoritaires votent un avis favorable sans réserve."
+        },
+        {
+          "sujet": "L'Escale et l'analyse des besoins sociaux",
+          "tension": "modérée",
+          "detail": "La minorité rappelle que l'actuelle majorité avait voté contre la convention de 2023 et espère que la légitimité du centre social ne sera pas remise en cause. Le maire salue son travail mais souligne qu'il n'a pas le monopole de la politique sociale. Une élue membre du conseil d'administration du CCAS s'étonne de ne pas avoir été informée du lancement de l'analyse des besoins sociaux, confiée à un cabinet pour environ 14 000 à 15 000 €. Le maire s'engage à transmettre les éléments au fur et à mesure."
+        },
+        {
+          "sujet": "Nouveau groupe scolaire sans élève annoncé",
+          "tension": "modérée",
+          "detail": "Le maire présente ce dossier comme l'un des plus compliqués du mandat : aucun élève n'est prévu à ce jour pour la rentrée 2027-2028. Il l'attribue au choix d'implantation de l'équipe précédente et se dit preneur d'idées. Le sujet n'a pas été débattu davantage."
+        },
+        {
+          "sujet": "Police municipale et vidéoprotection",
+          "tension": "modérée",
+          "detail": "Mme Chevalier interroge la majorité sur l'équilibre entre proximité, prévention et verbalisation. Le maire met en avant la prévention, des effectifs doublés et une police plus visible. La minorité demande si les 16 caméras proposées utiliseraient la reconnaissance faciale : M. Pagès répond que l'étude est en cours et que la réglementation sera respectée. M. Chevé demande des points d'étape en commission, ce à quoi le maire se montre ouvert."
+        },
+        {
+          "sujet": "Retour du CMP et de la PMI en centre-ville",
+          "tension": "faible",
+          "detail": "La minorité demande si le projet du 13 avenue Alphonse Legault, voté en septembre 2024 pour une ouverture envisagée en 2028, est maintenu. La majorité confirme la destination du site et partage l'objectif, mais reconnaît que le calendrier s'allonge et annonce une relance. L'échéance de 2028 n'est pas confirmée."
+        }
+      ],
+      "impact_bruzois": [
+        "Les tarifs municipaux augmentent de 1,5 % au 1er janvier 2027",
+        "Les écoles publiques resteraient à 4 jours par semaine pendant 3 ans à partir de la rentrée 2027, sous réserve de l'accord de l'Éducation nationale",
+        "Une micro-crèche privée de 12 places pourrait ouvrir avenue Lavoisier, et les aides de la CAF aux crèches, aux loisirs et aux séjours sont reconduites",
+        "Le manoir de la Noë pourra être animé par Plan B toute l'année, été compris",
+        "Des travaux de désamiantage et de démolition sont prévus dans le secteur de la gare entre mars et juin 2027"
+      ],
+      "a_surveiller": [
+        "ZAC Multisites : issue des négociations sur les portages fonciers, coût des rachats pour la commune, périmètres et mode d'aménagement retenus",
+        "Nouveau groupe scolaire : solution proposée pour la rentrée 2027-2028",
+        "L'Escale et politique sociale : contenu de la future convention de 4 ans et présentation de l'analyse des besoins sociaux, en juillet ou septembre 2027",
+        "Sécurité : recrutement du responsable de la police municipale, nombre, emplacement, technologie et coût des nouvelles caméras",
+        "CMP et PMI : calendrier du retour en centre-ville, avec le Département et le centre hospitalier Guillaume-Régnier"
+      ],
+      "statut": "passe",
+      "lieu": "Halle Pagnol, Bruz"
     },
     {
       "id": "CM-2026-11-16",
@@ -44,7 +372,7 @@
           "numero": "1",
           "titre": "Mise à jour de la composition des commissions communales",
           "vote": "Unanimité",
-          "detail": "Sylvain Colombrage remplace Philippe Salmon, démissionnaire, et rejoint la commission aménagement/urbanisme et la commission éducation-enfance-jeunesse. Vote à main levée, sans scrutin secret."
+          "detail": "Sylvain Collonge remplace Philippe Salmon, démissionnaire, et rejoint la commission aménagement/urbanisme et la commission éducation-enfance-jeunesse. Vote à main levée, sans scrutin secret."
         },
         {
           "numero": "2",

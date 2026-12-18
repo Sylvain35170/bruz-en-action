@@ -87,7 +87,7 @@ export default function HistoirePage() {
             🕰️ Bruz au fil du temps
           </h1>
           <p style={{ fontSize: 15, lineHeight: 1.75, color: "rgba(255,255,255,0.7)", maxWidth: 640, margin: 0 }}>
-            Des origines médiévales aux 19 683 habitants d'aujourd'hui — l'histoire de Bruz racontée par les faits
+            Des origines médiévales aux 19 856 habitants d'aujourd'hui — l'histoire de Bruz racontée par les faits
             et par les chiffres, avec une attention particulière au moment le plus tragique de la commune : le
             bombardement du 8 mai 1944.
           </p>
@@ -116,7 +116,7 @@ export default function HistoirePage() {
             </p>
             <LineSeriesChart
               titre="Population de Bruz depuis 1793"
-              sousTitre="Points 1793-1872 : Cassini/EHESS. Points 1876-2023 : INSEE (concepts de population variables selon les époques — voir /statistiques)."
+              sousTitre="Points 1793-1872 : Cassini/EHESS. Points 1876-2025 : INSEE (concepts de population variables selon les époques — voir /statistiques)."
               serie={seriePop}
               unite="Habitants"
               source={pop.source}
