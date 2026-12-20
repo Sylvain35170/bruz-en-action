@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-18",
+    "last_updated": "2026-12-20",
     "source_principale": "Transcriptions YouTube (Ville de Bruz) + Bruz Mag n°260 + délibérations Mégalis",
     "youtube": "https://www.youtube.com/playlist?list=PLnSe2hJFinqpupninWlKBHSmzmwLW-8i7",
     "deliberations_megalis": "https://data.megalis.bretagne.bzh/?siren=213500473",
@@ -419,7 +419,7 @@
         {
           "numero": "9",
           "titre": "Résiliation du bail d'habitation du logement C, rue Émile Desprès (groupe scolaire Jacques Prévert)",
-          "vote": "Adopté (aucune opposition mentionnée)",
+          "vote": "Unanimité",
           "detail": "Le bail est occupé depuis 1997 par les mêmes locataires. Le logement est réaffecté à l'hébergement d'urgence et le congé doit être notifié au plus tard le 13 décembre 2026."
         },
         {
@@ -431,7 +431,7 @@
         {
           "numero": "11",
           "titre": "Cession d'une place de stationnement (lot 105, place 166)",
-          "vote": "26 pour (le décompte des contre est peu clair dans la transcription)",
+          "vote": "26 pour / 7 contre",
           "detail": "Vente à M. et Mme Robert au même prix de 8 300 €."
         },
         {
@@ -461,8 +461,78 @@
         {
           "numero": "16",
           "titre": "Relais petite enfance (RPE) : projet de fonctionnement et convention d'objectifs et de financement CAF 2027-2029",
-          "vote": "Non précisé (transcription interrompue avant le débat et le vote)",
+          "vote": "Unanimité",
           "detail": "Renouvellement pour l'entente de trois communes (Bruz, Péant, Laillé), avec un axe familles et un axe professionnels. Présenté par Loton ; la convention actuelle expire en décembre 2026."
+        },
+        {
+          "numero": "17",
+          "titre": "Échange de données avec la CAF sur l'obligation scolaire",
+          "vote": "Unanimité",
+          "detail": "La convention aide la Ville à recenser les enfants soumis à l'obligation scolaire et à suivre l'assiduité. Données conservées un an, transmission gratuite.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1231964/45475cc1316fb0a825dde2caae0768a05a6f189f6dc6bd34fc55e32a962a0162.pdf"
+        },
+        {
+          "numero": "18",
+          "titre": "Cantine des élèves bruzois en classe ULIS à La Providence",
+          "vote": "Unanimité",
+          "detail": "La Ville continue de prendre en charge l'écart avec le tarif des écoles publiques pour 2026-2027 et 2027-2028, aucune école publique de Bruz n'ayant de classe ULIS.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1231983/36c9186d1b326c9bc4c1a05f1111bb7fa14a37cb3f10722e8ef1359c4b1a9c0d.pdf"
+        },
+        {
+          "numero": "19",
+          "titre": "Emplacements publicitaires dans les équipements sportifs",
+          "vote": "Unanimité",
+          "detail": "Mise à disposition gratuite jusqu'au 30 juin 2028 pour cinq clubs : Amicale laïque (basket), Jeanne d'Arc (handball), Football Club, Rugby Olympic Club et Tennis Club.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1231967/4110cdb13d6a1c78504031ff6aa33d3be91bb3b06bb2e269a6216758d3642b0a.pdf"
+        },
+        {
+          "numero": "20",
+          "titre": "Tarifs 2026 des équipements sportifs loués aux collèges et lycées",
+          "vote": "Unanimité",
+          "detail": "Gymnases : 11,50 €/h pour les collèges, 16,01 €/h pour les lycées. Plein air : 8,20 €/h et 11,90 €/h.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1231961/45cfce58a0de021746d5ef585430f3e1f4d9491e96c2be1323d448ae9a802541.pdf"
+        },
+        {
+          "numero": "21",
+          "titre": "Subvention à l'AFM-Téléthon",
+          "vote": "Unanimité",
+          "detail": "2 000 € pour la 40e édition (500 € en 2025).",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1231971/5d7417c187c9de347d45367f238e0874ced0f87cf09cfe6bf418ded5739d5a59.pdf"
+        },
+        {
+          "numero": "22",
+          "titre": "Permanences juridiques du CIDFF : renouvellement",
+          "vote": "Unanimité",
+          "detail": "3 000 € pour 5 permanences de juillet 2026 à juin 2027, les 5 autres étant financées par Rennes Métropole.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1231962/13ee39a4ae5c809796b2fdadd301cbb76b798d8db24904aeb3c7f51eb9448596.pdf"
+        },
+        {
+          "numero": "23",
+          "titre": "Médiathèque : don de CD à Emmaüs",
+          "vote": "Unanimité",
+          "detail": "Les CD retirés des collections sont donnés à la communauté Emmaüs plutôt que détruits.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1231963/12e472d69873f5ee5b36c751a83d46b82b190cab42cab609a050e45363afc815.pdf"
+        },
+        {
+          "numero": "24",
+          "titre": "Syndicat de musique Rive Sud : nouveau représentant de la Ville",
+          "vote": "Unanimité",
+          "detail": "Sylvain Collonge remplace Philippe Salmon, démissionnaire du conseil municipal.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1231976/a42148e06edac7a2f46ee83474ef53e0eb4fe7591221c328baf3de7770ab098c.pdf"
+        },
+        {
+          "numero": "25",
+          "titre": "Commission du marché : remplacement d'un membre",
+          "vote": "Unanimité",
+          "detail": "Sylvain Collonge remplace un conseiller municipal démissionnaire.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1231973/8af71a1987e6158b559955fdc6eb86bbc67a9efbd861c055c2d593714c12564f.pdf"
+        },
+        {
+          "numero": "26",
+          "titre": "Indemnités des élus au 1er octobre 2026",
+          "vote": "26 pour / 7 contre",
+          "detail": "Mise à jour après le remplacement de Philippe Salmon par Sylvain Collonge (taux de 3 %) et la délégation confiée à Catherine Henninot (5,93 %). Les autres indemnités ne changent pas.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1231977/cc31a6de141bf3ccea240811d0ce96a6e94f61c20552cb77654fc2e61199bc78.pdf"
         }
       ],
       "points_chauds": [],
@@ -472,9 +542,13 @@
         {
           "label": "Vidéo YouTube — Conseil municipal du lundi 16 novembre 2026",
           "url": "https://youtu.be/7SFsG82hGis"
+        },
+        {
+          "label": "Mégalis — Délibérations officielles de la Ville de Bruz",
+          "url": "https://data.megalis.bretagne.bzh/?siren=213500473"
         }
       ],
-      "resume_executif": "Le conseil municipal du 16 novembre 2026 a examiné 16 délibérations. Le débat le plus vif a porté sur le transfert à Rennes Métropole du réseau de fibre optique de la ville de Rennes. La majorité a refusé d'approuver le rapport de la CLECT, qu'elle juge opaque, et l'opposition a voté pour l'approuver. L'opposition a aussi réclamé, sans succès, un budget construit avec les habitants. Le conseil a validé une hausse de la prime d'assurance « dommages aux biens » et poursuivi la vente de places de parking à 8 300 €. La sécheresse et la qualité de l'eau potable ont été abordées.",
+      "resume_executif": "Le conseil municipal du 16 novembre 2026 a examiné 26 délibérations. Le débat le plus vif a porté sur le transfert à Rennes Métropole du réseau de fibre optique de la ville de Rennes. La majorité a refusé d'approuver le rapport de la CLECT, qu'elle juge opaque, et l'opposition a voté pour l'approuver. L'opposition a aussi réclamé, sans succès, un budget construit avec les habitants. Le conseil a validé une hausse de la prime d'assurance « dommages aux biens » et poursuivi la vente de places de parking à 8 300 €. La sécheresse et la qualité de l'eau potable ont été abordées.",
       "youtube_id": "7SFsG82hGis",
       "youtube_url": "https://youtu.be/7SFsG82hGis"
     },
@@ -1562,6 +1636,10 @@
         {
           "label": "Vidéo YouTube",
           "url": "https://youtu.be/52ALytkTry0"
+        },
+        {
+          "label": "Mégalis — Délibérations officielles de la Ville de Bruz",
+          "url": "https://data.megalis.bretagne.bzh/?siren=213500473"
         }
       ],
       "deliberations_url": "https://data.megalis.bretagne.bzh/?siren=213500473",
@@ -1585,9 +1663,9 @@
           "detail": "Élection de Bertrand Leroy, adjoint aux finances, comme président de séance conformément à l'article L2121-14 du CGCT."
         },
         {
-          "numero": "3",
+          "numero": "3 à 5",
           "titre": "Approbation des comptes financiers uniques 2025 (budget principal, restauration, ZA de l'Épron)",
-          "vote": "Adoptés (le maire sorti de séance)",
+          "vote": "Unanimité (le maire sorti de séance)",
           "detail": "Budget principal : 26 601 829 € de recettes et 23 504 697 € de dépenses de fonctionnement, résultat de clôture 3 097 132 €. Budget restauration : 1 067 934 € de recettes contre 1 102 728 € de dépenses. Budget Épron : aucune vente en 2025, seulement des frais de contentieux et travaux de zone humide."
         },
         {
@@ -1605,7 +1683,7 @@
         {
           "numero": "8",
           "titre": "Budget primitif 2026 – budget principal",
-          "vote": "Adopté – 7 oppositions, 0 abstention",
+          "vote": "25 pour / 7 contre",
           "detail": "Fonctionnement équilibré à 23,6 M€, investissement à 17,8 M€, 16,1 M€ de dépenses d'équipement, emprunt de 4,1 M€. Dépenses réelles de fonctionnement en baisse de 1,45 % par rapport au BP 2025."
         },
         {
@@ -1653,8 +1731,135 @@
         {
           "numero": "13",
           "titre": "Subvention 2026 au Point Accueil Emploi Sud Rennes",
-          "vote": "Non explicité dans la transcription",
-          "detail": "Subvention de 38 101 € à l'association Accueil Accompagnement pour l'Emploi Sud de Rennes, dont 36 892 € de fonctionnement et 1 609 € de provision retraite, dans le cadre d'une convention triennale renouvelée en 2025."
+          "vote": "Unanimité",
+          "detail": "38 501 € : 36 892 € de fonctionnement et 1 609 € de provision retraite.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1046228/a7624c4d6ef32a87d45f96202b965596ed78cdf803e3048bc06d7ebb1cd7057a.pdf"
+        },
+        {
+          "numero": "15",
+          "titre": "Mise à jour du plan communal de sauvegarde",
+          "vote": "Unanimité",
+          "detail": "Ce plan organise la réponse de la commune en cas de crise, jusqu'au retour à la normale. La révision en cours du plan de prévention des inondations est citée parmi ses références.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1046230/b82810b7e096b87a5ae1be233a9db7a98d60cfad2d850b27f3ac70d1b5e457e3.pdf"
+        },
+        {
+          "numero": "16",
+          "titre": "Ruines du château de Cicé : prêt du terrain contre son entretien",
+          "vote": "Unanimité",
+          "detail": "1 202 m² prêtés gratuitement pour six mois renouvelables. Un précédent contrat, en 2024, portait sur du pâturage.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1048397/eee2c1558de407d9d99bad5778aa897fa24a42aa1b4776cf66bc668d6ca727b0.pdf"
+        },
+        {
+          "numero": "17",
+          "titre": "Nouvelle voie : impasse du Sureau",
+          "vote": "Unanimité",
+          "detail": "Elle desservira le lotissement L'Orangerie (14 terrains à bâtir), entre l'impasse Le Clos des Poiriers et Le Haut Carcé. Nom breton : hent-dall ar Skavenn.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1046173/5da572962e9d9217bbb8ef6eefdd8edd3f2693cdc78912f98aa95504190e8a9c.pdf"
+        },
+        {
+          "numero": "18",
+          "titre": "Régularisation foncière au 1 rue de Châtillon",
+          "vote": "Unanimité",
+          "detail": "La Ville achète 109 m² pour 43,60 € et les intègre au parc de l'An 2000. Une parcelle portant un ouvrage d'assainissement est rétrocédée à Rennes Métropole.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1046250/82eb7ea9aa5cbba7d15d467fd3da0f81b86ababbab3ed04666e3114fe313d120.pdf"
+        },
+        {
+          "numero": "19",
+          "titre": "Unité d'enseignement externalisée de l'IME au Vert-Buisson : convention de coopération",
+          "vote": "Unanimité",
+          "detail": "Convention entre l'IME, l'Éducation nationale et la Ville pour scolariser des enfants en situation de handicap au sein du groupe scolaire.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1046310/7b5a5bbe57ea5c14a01e69e7b8d8f3a1e9e5952d96c5e2bb6b10e7f7f1cb6d24.pdf"
+        },
+        {
+          "numero": "20",
+          "titre": "Partenariat entre le service jeunesse et Les Petites Cantines",
+          "vote": "Unanimité",
+          "detail": "Convention pour 2026 autour de repas participatifs et intergénérationnels.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1046342/7d0a2483a806accd1ec4a21ccf8f265978d5cd4a4621e0b61bd4da510344f5be.pdf"
+        },
+        {
+          "numero": "21",
+          "titre": "Le 4e groupe scolaire portera le nom de Louis Lemonnier",
+          "vote": "Unanimité",
+          "detail": "Choix issu d'un vote d'enfants bruzois parmi quatre noms. Instituteur et directeur à Bruz à partir de 1947, il fut ensuite le premier principal du collège Pierre-Brossolette.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1046426/f1c969830b413b12807c05c2c9bc03ecc9f8ce5313fa5640bdd86ea9378c5d84.pdf"
+        },
+        {
+          "numero": "22",
+          "titre": "Guinguette d'été au Manoir de la Noë : convention avec Choque Microbrasserie",
+          "vote": "25 pour / 7 contre",
+          "detail": "485 m² du 25 juin au 15 août 2026, pour 485 € par mois (12 €/m²/an, contre 42 €/m² en moyenne pour des locaux similaires du secteur). Pas de musique amplifiée en extérieur.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1046316/a687e1cc6b5fc560f3cb41d4fdf3acd80d2f9b3b15a627c0745ff78f3e6360cf.pdf"
+        },
+        {
+          "numero": "23",
+          "titre": "Épicerie sociale Les 4 Saisons : convention renouvelée pour 3 ans",
+          "vote": "Unanimité",
+          "detail": "Le CCAS continue d'attribuer l'accès à l'épicerie, mais n'intervient plus dans l'organisation de l'accueil.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1046290/0ad7a7a4f75056861136600f13ec5cedb33aeac07f6222ade85f32704cea9c51.pdf"
+        },
+        {
+          "numero": "24",
+          "titre": "Médiathèque : prêt de lecteurs CD et DVD",
+          "vote": "Unanimité",
+          "detail": "Adoption d'une charte de prêt et des tarifs applicables en cas de perte ou de détérioration.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1046285/1ada52afb714360ae16dfa9a96bb9a4a604f5792da95dbcc8a6b18b7e1ee3338.pdf"
+        },
+        {
+          "numero": "25",
+          "titre": "Subventions aux associations 2026",
+          "vote": "Unanimité",
+          "detail": "Vote des subventions de fonctionnement et exceptionnelles, dont 15 000 € pour l'amicale du personnel, 8 650,74 € pour Clic'alliâge et 3 000 € pour Les Petites Cantines.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1046318/4de781876847412100f8ff5a768b251158a84b7afbbc37f37ee4f3e8ab479492.pdf"
+        },
+        {
+          "numero": "26",
+          "titre": "Conventions d'objectifs avec quatre associations : prolongation jusqu'à fin 2026",
+          "vote": "Unanimité",
+          "detail": "Amicale laïque, Football Club, Jeanne d'Arc et Rugby Olympic Club. La réécriture des conventions est laissée à l'équipe élue en mars 2026.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1046288/0db31f080b1c9bb40849ff9ab2a7633b0ce68ca572cd88d6d4b6d9e33cf97f19.pdf"
+        },
+        {
+          "numero": "27",
+          "titre": "Compétition d'escalade « Top des p'tits grimpeurs »",
+          "vote": "Vote non lisible dans le document publié",
+          "detail": "Convention avec le club Heidi Escalade et le comité départemental pour l'accueil de la compétition les 4 et 5 avril 2026. Le document mis en ligne ne contient que la convention.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1046344/5be0a7ba74f7f463303fb3e8aa5887a85b9ddfc7059e36f70b10cebf01705ab2.pdf"
+        },
+        {
+          "numero": "28",
+          "titre": "L'Escale : nouveaux bureaux à la Halle 2",
+          "vote": "Unanimité",
+          "detail": "L'association disposera de trois bureaux supplémentaires, libérés par le service urbanisme.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1046160/927e311872154ddbbdf2de91fd1eaf3ce57dd927415158ad75a2eb767497b691.pdf"
+        },
+        {
+          "numero": "29",
+          "titre": "Tableau des effectifs : service jeunesse et espaces verts",
+          "vote": "Unanimité",
+          "detail": "Remplacement d'agents partant en retraite.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1044146/eecaa258685bb129acdb13b9d44abf87f95cee9ef1ac7578ba9a787a777ad1fc.pdf"
+        },
+        {
+          "numero": "30",
+          "titre": "Avancements de grade 2026 et tableau des effectifs",
+          "vote": "Unanimité",
+          "detail": "Nominations d'agents après réussite à un concours.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1044132/9c641addda4ced96da751e119773fda802521ca1b1451e098d22a9f011ed1018.pdf"
+        },
+        {
+          "numero": "31",
+          "titre": "Cotisation 2026 au Comité national d'action sociale",
+          "vote": "Unanimité",
+          "detail": "67 290 € pour 245 agents actifs et 85 retraités.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1044143/a7527bbfb44cfbc11d774a528d209c817213af15b481fe8f63798d7be7e09402.pdf"
+        },
+        {
+          "numero": "32",
+          "titre": "Création d'un comité social territorial",
+          "vote": "Unanimité",
+          "detail": "Instance obligatoire à partir de 50 agents ; la commune en compte 242. Cinq représentants du personnel et cinq de la collectivité.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1044142/b88481f3365cf84d75d7c49a232bfa4199dd5a976c4346cd01ef6451def6a806.pdf"
         }
       ],
       "points_chauds": [
@@ -1731,6 +1936,82 @@
       ],
       "deliberations": [
         {
+          "numero": "26-01-01",
+          "titre": "Motion de soutien à l'Association des maires de France",
+          "vote": "Unanimité",
+          "detail": "Le conseil soutient son appel à la liberté locale : libre administration, autonomie financière et fiscale, compensation intégrale des compétences transférées.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1012927/815a4a38ab17b4cdf97378d8feccd354be5d2085456352ed323aacbb5b32855b.pdf"
+        },
+        {
+          "numero": "26-01-02",
+          "titre": "Décisions prises par le maire par délégation, octobre à décembre 2025",
+          "vote": "Prise d'acte",
+          "detail": "Notamment les déclarations d'intention d'aliéner (ventes immobilières) et les concessions de cimetière.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1012928/4c373e99111ea27e43ea8b3c52e8590e6328c39c210a4ab84f7d88e5a129f8b4.pdf"
+        },
+        {
+          "numero": "26-01-03",
+          "titre": "Débat d'orientations budgétaires 2026",
+          "vote": "Prise d'acte",
+          "detail": "Le débat préalable au vote du budget a eu lieu sur la base du rapport annexé.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1012929/4c323ab16e36e226526ea7ecb16bc5c0541d561d88cc4779bb568a2706ad257e.pdf"
+        },
+        {
+          "numero": "26-01-04",
+          "titre": "Marché d'entretien des espaces verts et naturels",
+          "vote": "Unanimité",
+          "detail": "Attribué à la SCOP AJI Environnement, seule à avoir répondu à ce marché réservé à l'insertion : au maximum 180 000 € HT par an pour les espaces enherbés et trottoirs et 145 000 € HT pour les massifs. Durée d'un an, reconductible trois fois.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1012931/2963f1132d99aea6453c8c6c59ce72a746f06e50874d1195ce0aea03f41a5e8a.pdf"
+        },
+        {
+          "numero": "26-01-05",
+          "titre": "Rénovation thermique de l'hôtel de ville : modification des marchés",
+          "vote": "Unanimité",
+          "detail": "Avenants aux lots 1, 4, 5, 6, 8 et 9, pour des aléas de chantier en site occupé et des travaux complémentaires.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1012935/762dab492ae20969adde5ffdf4b202af7c2a530e508419c041d9175fe807b4ca.pdf"
+        },
+        {
+          "numero": "26-01-06",
+          "titre": "Complexe Siméon-Belliard : servitude pour les réseaux d'eaux de Rennes Métropole",
+          "vote": "Unanimité",
+          "detail": "Régularisation, à titre gratuit, d'environ 180 mètres de canalisations existantes sous la parcelle communale.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1012936/2d9956c7dd1d814097aa87d3e74ba7d827cf255c77217648d344ee2d30b5e75e.pdf"
+        },
+        {
+          "numero": "26-01-07",
+          "titre": "Urbanisme — Avis favorable sur la déclaration de projet ZAC Ker Lann",
+          "vote": "26 pour / 7 abstentions (avis favorable)",
+          "detail": "Avis requis (art. L.126-1 Code de l'Environnement) avant que Rennes Métropole puisse voter l'autorisation environnementale. Cet avis sera utilisé lors de la délibération métropolitaine du 5 février 2026."
+        },
+        {
+          "numero": "26-01-08",
+          "titre": "Unité d'enseignement externalisée de l'IME Le Triskell à l'école du Vert-Buisson",
+          "vote": "Unanimité",
+          "detail": "La bibliothèque de l'école est mise à disposition, en plus de la salle de classe, pour accueillir des enfants en situation de handicap.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1018186/03123ace7d8f9881db26775c71ee4611f220bed19d49c9e5722e822017ebc3ad.pdf"
+        },
+        {
+          "numero": "26-01-09",
+          "titre": "Convention 2026 avec la Maison de la consommation et de l'environnement",
+          "vote": "Unanimité",
+          "detail": "12,5 jours d'intervention d'une diététicienne auprès de la restauration municipale, pour 6 062,50 €.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1012941/eecb7e5e1cfebf26233c5b85c7258e4fea5cd55fd56c06a1507ec8427cc3202c.pdf"
+        },
+        {
+          "numero": "26-01-10",
+          "titre": "Échange de données avec la CAF sur l'obligation scolaire",
+          "vote": "Unanimité",
+          "detail": "La convention aide la Ville à recenser les enfants soumis à l'obligation scolaire. Données conservées un an, transmission gratuite.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1012915/50e713aa9ae005f1b62e0fa40be9e988dc3629de111c9990d4bcb978a26d9c0c.pdf"
+        },
+        {
+          "numero": "26-01-11",
+          "titre": "Tarifs des logements communaux mis à disposition temporairement",
+          "vote": "Unanimité",
+          "detail": "Nouveaux plafonds de redevance : 230 € pour une chambre (T0), 280 € pour un T1 et 503,49 € pour un T6. Les autres tarifs ne changent pas.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1012920/17e0f145fce996bc0af2ca3072fdbb14e5d6ca8e08181fdc7dc6f3da2a6ba387.pdf"
+        },
+        {
           "numero": "26-01-12",
           "titre": "Culture — Lauréats du projet culturel participatif 2026",
           "vote": "Unanimité",
@@ -1738,24 +2019,46 @@
           "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1012942/abbe312c791636e515e060aaefcd073b9e71f7dd4d19931e8a06a60d8b4441be.pdf"
         },
         {
+          "numero": "26-01-13",
+          "titre": "Contrôle d'accès des équipements sportifs de Ker Lann : nouvelle prolongation",
+          "vote": "Unanimité",
+          "detail": "Le matériel et le logiciel prêtés par le Département restent à disposition jusqu'au 31 mars 2026.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1012943/5d7702120d4b6a5f4fd09a7d6fa8e86a5b4a78fe5287d9b375df91a8b9d68520.pdf"
+        },
+        {
+          "numero": "26-01-14",
+          "titre": "Avenant 2026 à la convention avec la LPO Bretagne",
+          "vote": "Unanimité",
+          "detail": "Subvention de 3 365 € pour la troisième année d'actions en faveur des espèces du bâti.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1012918/3b7e72c146d68897dd64cfccf6657dec84dd24517ef26f59960a4377745bed38.pdf"
+        },
+        {
+          "numero": "26-01-15",
+          "titre": "Atlas de la biodiversité : création d'une entente entre quatre communes",
+          "vote": "Unanimité",
+          "detail": "Bruz, cheffe de file, s'associe à Laillé, Orgères et Pont-Péan. Projet de 489 346,82 € jusqu'à fin novembre 2028 ; la part de Bruz dans la répartition entre communes est de 23 429,01 €, sur 70 915,63 €.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1012944/4a73393382e9b6584151968b06b9373c340023a73bd824cdc43311ea70ecf506.pdf"
+        },
+        {
+          "numero": "26-01-16",
+          "titre": "Atlas de la biodiversité : groupement de commandes",
+          "vote": "Unanimité",
+          "detail": "Bruz coordonne le marché d'assistance à maîtrise d'ouvrage pour les quatre communes.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1012948/681742b39c898d34e895cf0e70f8f853b58b54f028300faf5b682176a3feb05b.pdf"
+        },
+        {
           "numero": "26-01-17",
           "titre": "Personnel — Création d'un emploi pour l'Atlas Biodiversité intercommunal",
-          "vote": "Adoptée",
+          "vote": "26 pour / 7 abstentions",
           "detail": "Contrat de projet pour piloter un Atlas de la Biodiversité avec Bruz, Laillé, Orgères et Pont-Péan. Démarche environnementale collaborative.",
           "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1012951/21bd3878cc769dc3c96713f7dbb019757fe7212a3ed3451773809fc1a36ed80a.pdf"
         },
         {
           "numero": "26-01-18",
           "titre": "Personnel — Suppression/création de postes animateurs (service enfance)",
-          "vote": "Adoptée",
+          "vote": "Unanimité",
           "detail": "Remplacement d'un animateur muté : suppression du poste vacant, création d'un poste d'adjoint d'animation à temps complet. Ajustement courant du tableau des effectifs.",
           "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1012970/405bf2d92065ddf297923a2e2c43588ef8e27a8c57de35f5082283ccd215b8e5.pdf"
-        },
-        {
-          "numero": "26-01-ZAC",
-          "titre": "Urbanisme — Avis favorable sur la déclaration de projet ZAC Ker Lann",
-          "vote": "Favorable",
-          "detail": "Avis requis (art. L.126-1 Code de l'Environnement) avant que Rennes Métropole puisse voter l'autorisation environnementale. Cet avis sera utilisé lors de la délibération métropolitaine du 5 février 2026."
         }
       ],
       "points_chauds": [
@@ -1803,73 +2106,217 @@
         {
           "label": "Vidéo YouTube",
           "url": "https://youtu.be/V18APiHT924"
+        },
+        {
+          "label": "Mégalis — Délibérations officielles de la Ville de Bruz",
+          "url": "https://data.megalis.bretagne.bzh/?siren=213500473"
         }
       ],
       "deliberations_url": "https://data.megalis.bretagne.bzh/?siren=213500473",
       "source_label": "Ville de Bruz — YouTube",
       "date_publication": "2025-12-19",
       "id": "CM-2025-12-15",
-      "resume_executif": "Avant l'ouverture officielle du conseil, un collectif d'habitants emmené par Thomas Kéré a interpellé le maire sur le projet de ZAC Multisites, dénonçant la bétonisation d'un hectare d'espace vert près de la Maison des associations pour 120 logements ; le maire a répondu que l'étude urbaine durait depuis 5 ans et promis une association des riverains aux décisions futures, sans toutefois que la transcription fournie ne couvre le vote de cette ZAC. Le conseil a ensuite adopté plusieurs délibérations financières courantes (subvention restauration réduite à 320 000 €, syndicat de musique, crédits anticipés 2026, rénovation hôtel de ville, mise aux normes des salles de sport de Kerlan avec demande de subvention DSIL de 285 240 €, nouveau contrat de mobilier urbain avec AFI Ouest). Le sujet le plus tendu de la séance a été la participation complémentaire de 88 452 € au syndicat de la piscine de la Conterie, portant la contribution 2025 de Bruz à environ 477 800 €, avec une opposition virulente de M. Sonnier dénonçant une gestion « sans stratégie » et un vote contre de 7 élus. Deux rapports métropolitains (déchets et eau potable) ont également donné lieu à des échanges sur la hausse des coûts liée aux travaux de l'usine de valorisation énergétique de Villejean et sur la sécurisation de la ressource en eau face à la pression démographique.",
+      "resume_executif": "Avant l'ouverture officielle du conseil, un collectif d'habitants emmené par Thomas Kéré a interpellé le maire sur le projet de ZAC Multisites, dénonçant la bétonisation d'un hectare d'espace vert près de la Maison des associations pour 120 logements ; le maire a répondu que l'étude urbaine durait depuis 5 ans et promis une association des riverains aux décisions futures. La création de la ZAC (environ 1 700 logements sur six secteurs) a ensuite été votée par 24 voix contre 7. Le conseil a ensuite adopté plusieurs délibérations financières courantes (subvention restauration réduite à 320 000 €, syndicat de musique, crédits anticipés 2026, rénovation hôtel de ville, mise aux normes des salles de sport de Kerlan avec demande de subvention DSIL de 285 240 €, nouveau contrat de mobilier urbain avec AFI Ouest). Le sujet le plus tendu de la séance a été la participation complémentaire de 88 452 € au syndicat de la piscine de la Conterie, portant la contribution 2025 de Bruz à environ 477 800 €, avec une opposition virulente de M. Sonnier dénonçant une gestion « sans stratégie » et un vote contre de 7 élus. Deux rapports métropolitains (déchets et eau potable) ont également donné lieu à des échanges sur la hausse des coûts liée aux travaux de l'usine de valorisation énergétique de Villejean et sur la sécurisation de la ressource en eau face à la pression démographique.",
       "deliberations": [
         {
-          "numero": "n/a",
+          "numero": "1",
           "titre": "Rapport d'activité de développement durable de Rennes Métropole 2024",
           "vote": "Prise d'acte",
           "detail": "Présentation par le maire des trois axes du rapport (préservation des ressources, solidarités métropolitaines, transitions) ; critiques de l'opposition (Roulet) sur le manque d'évaluation concrète de la participation citoyenne et des objectifs de BRS (1700 logements/an)."
         },
         {
-          "numero": "n/a",
+          "numero": "2",
           "titre": "Subvention d'équilibre au budget annexe restauration 2025",
           "vote": "Unanimité",
           "detail": "Réduction de la subvention votée en début d'année de 440 000 € à 320 000 €, grâce à des économies sur fluides, alimentation et personnel."
         },
         {
-          "numero": "n/a",
+          "numero": "3",
           "titre": "Participation 2026 au syndicat de musique Rive Sud",
           "vote": "Unanimité",
           "detail": "Versement de la première phase (30 % du montant 2025) à hauteur de 118 763 € en janvier 2026."
         },
         {
-          "numero": "n/a",
+          "numero": "4",
           "titre": "Participation complémentaire 2025 au syndicat intercommunal de la piscine de la Conterie",
-          "vote": "7 votes contre",
+          "vote": "24 pour / 7 contre",
           "detail": "Participation supplémentaire de 88 452 € pour couvrir un déficit accru (106 000 € de charges en plus, 255 000 € de recettes en moins), portant la contribution 2025 de Bruz à environ 477 800 €. Vif débat entre M. Sonnier (opposition, critique une gestion sans stratégie) et le maire (invoque le manque d'investissement historique et les malfaçons de la chaudière)."
         },
         {
-          "numero": "n/a",
+          "numero": "5",
           "titre": "Participation 2026 au syndicat intercommunal de la piscine de la Conterie",
-          "vote": "7 abstentions",
+          "vote": "24 pour / 7 abstentions",
           "detail": "Premier versement de janvier fixé à 194 717 € (50 % du montant 2025 hors participation exceptionnelle)."
         },
         {
-          "numero": "n/a",
+          "numero": "6",
           "titre": "Ouverture de crédits anticipés sur le programme d'investissement 2026",
           "vote": "Unanimité",
           "detail": "Autorisation classique permettant d'engager des dépenses d'investissement avant le vote du budget primitif 2026, dans la limite du quart des crédits 2025."
         },
         {
-          "numero": "AP/CP 20-231",
+          "numero": "7",
           "titre": "Révision de l'autorisation de programme et crédits de paiement (rénovation hôtel de ville)",
           "vote": "Unanimité",
           "detail": "Diminution de 300 000 € des crédits de paiement 2025 non utilisés, reportés sur 2026."
         },
         {
-          "numero": "n/a",
+          "numero": "8",
           "titre": "Décision modificative n°3 du budget principal 2025",
           "vote": "Unanimité",
           "detail": "Intègre le report de 300 000 € et une augmentation de 35 000 € du chapitre 041 (opérations d'ordre) suite au remboursement d'une avance de travaux de 77 000 € sur le chantier de la plaine Yannick Fonchequener."
         },
         {
-          "numero": "n/a",
+          "numero": "9",
           "titre": "Mise aux normes des salles de sport du complexe de Kerlan – demande de subvention DSIL",
           "vote": "Unanimité",
           "detail": "Demande de subvention de 285 240 € à l'État pour financer les travaux (éclairage et sol du gymnase B, ascenseur PMR, buts de hand rabattables, contrôle d'accès)."
         },
         {
-          "numero": "n/a",
+          "numero": "10",
           "titre": "Concession de service de mobilier urbain publicitaire et non publicitaire",
           "vote": "Unanimité",
           "detail": "Attribution à AFI Ouest (seule candidature) d'un contrat de concession de 10 ans à partir du 1er janvier 2026, sans dépense pour la ville, incluant 40 planimètres, une colonne culturelle et 10 panneaux d'affichage libre."
+        },
+        {
+          "numero": "11",
+          "titre": "Rapport 2024 sur la prévention et la gestion des déchets (Rennes Métropole)",
+          "vote": "Prise d'acte",
+          "detail": "Présentation du rapport annuel sur le prix et la qualité du service.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/990325/5c313f3bd6a40d3230393fa50e15113946316b425712a1893f88f5491831f4fc.pdf"
+        },
+        {
+          "numero": "12",
+          "titre": "Rapport 2024 sur l'eau potable (Rennes Métropole)",
+          "vote": "Prise d'acte",
+          "detail": "Présentation du rapport annuel sur le prix et la qualité du service.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/990335/d7d70df17cc515d642cd476209687cdfcf98123860f830a2e305fd96640b79f7.pdf"
+        },
+        {
+          "numero": "13",
+          "titre": "ZAC multisites : synthèse de la participation du public par voie électronique",
+          "vote": "Unanimité",
+          "detail": "Les contributions portent notamment sur la densité, la hauteur et l'implantation des bâtiments. La Ville indique que ces points seront retravaillés avec les habitants en phase de réalisation, à partir de 2026.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/990479/0b64688d11e7533ea09545c7471a50db4464c8035c9d453bd728c7a547a15c93.pdf"
+        },
+        {
+          "numero": "14",
+          "titre": "Création de la ZAC multisites",
+          "vote": "24 pour / 7 contre",
+          "detail": "Six secteurs : Gare, Grand Pâtis, Haye de Pan, Maison des associations, Noë et Mons. Programme prévisionnel d'environ 92 000 m² de surface de plancher, soit environ 1 700 logements.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/990480/be867bd9176e4a0cd468f1ed5f49fe4a03ce16fb33463750ba004c4e4e03b32e.pdf"
+        },
+        {
+          "numero": "15",
+          "titre": "Cession d'un ancien chemin rural au lieu-dit Chaton",
+          "vote": "Unanimité",
+          "detail": "Environ 1 001 m² vendus à 0,40 €/m², et environ 60 m² cédés gratuitement à Rennes Métropole.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/990370/e9ed898502dce89c9e710025f2dc89c8371f36ebc078bb911109f149f18825ca.pdf"
+        },
+        {
+          "numero": "16",
+          "titre": "Manoir de la Noë : convention de partenariat et de financement avec l'association Plan B",
+          "vote": "24 pour / 7 abstentions",
+          "detail": "Convention à trois avec Rennes Métropole, dans le cadre de l'appel à projets « Nos lieux communs ». C'est la métropole qui apporte 2 000 € de subvention de démarrage et 15 000 € pour l'investissement du bar associatif.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/990375/1dbb378f82bf474473851ec0c10eecfe5331ec75a3104b84562237f0eda28cf1.pdf"
+        },
+        {
+          "numero": "17",
+          "titre": "Manoir de la Noë : convention d'occupation précaire avec Plan B",
+          "vote": "24 pour / 7 abstentions",
+          "detail": "Occupation du 1er janvier 2026 au 1er janvier 2031 pour une redevance de 100 € par an, fluides à la charge de l'association. Le montant pourra être révisé selon son bilan économique.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/990471/61ecb5fb63d68bb05ceb3e5a75dd96e389eb3e304c71099fc5e82a7f147f9503.pdf"
+        },
+        {
+          "numero": "18",
+          "titre": "Représentants de la Ville au sein de l'association Plan B",
+          "vote": "23 pour / 7 abstentions",
+          "detail": "Sylvie Marchais et Gwenaël Hervé sont désignés, avec voix consultative.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/990389/865c7d97e2f297594ba9d7ae384fadaf68e1dcd03e4f344127b02d13c313da71.pdf"
+        },
+        {
+          "numero": "19",
+          "titre": "Adhésion au réseau « Territoires de commerce équitable »",
+          "vote": "Unanimité",
+          "detail": "Renouvellement pour 2026 ; contribution de 150 € par an.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/990391/bf35070ed2f5101b72aec9146bc22bdd0f5a7f1db5dbc3aa5e9c25960d752dcb.pdf"
+        },
+        {
+          "numero": "20",
+          "titre": "Adhésion au programme Terres de Sources et à son groupement de commandes",
+          "vote": "24 pour / 7 contre",
+          "detail": "Programme piloté par Eau du Bassin Rennais, qui soutient par la commande publique les agriculteurs engagés pour la qualité de l'eau et de l'air. Marchés possibles jusqu'à fin 2032.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/990394/34806529b4309d886ed3d35fd3897d3c4ec38fe73b82ba850b68fbe3cdc10440.pdf"
+        },
+        {
+          "numero": "21",
+          "titre": "Tarifs 2026 des repas des enseignants et des seniors",
+          "vote": "Unanimité",
+          "detail": "7,68 € le repas, contre 7,57 € en 2025 (+1,5 %).",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/990499/5529add81b3849847a335c88f381af8a928199ce4e76f657c27b00f38ce01232.pdf"
+        },
+        {
+          "numero": "22",
+          "titre": "Tarifs 2026 de la restauration municipale pour les agents",
+          "vote": "Unanimité",
+          "detail": "Hausse de 1,5 % ; 4,91 € pour la formule complète.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/990400/43ae1f5b885ffccaaf4a5a01f0b2a529dae945b7573cf7cc4429a2f0cd12a577.pdf"
+        },
+        {
+          "numero": "23",
+          "titre": "Convention de moyens 2026 avec le syndicat de musique Rive Sud",
+          "vote": "Unanimité",
+          "detail": "La Ville assure pour le syndicat des tâches de comptabilité, d'informatique et de courrier ; le syndicat rembourse les frais de fonctionnement.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/990495/e3f3a8486254d99b4575c4372b5159b784a18f812f994b844ca27e1b56f60e40.pdf"
+        },
+        {
+          "numero": "24",
+          "titre": "Rapport d'activité 2024-2025 de l'école de musique Rive Sud",
+          "vote": "Prise d'acte",
+          "detail": "Présentation du rapport du syndicat intercommunal, qui compte six lieux d'enseignement.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/990497/6f0e7d728a758aa99630d32ead59e7c30635a99e68b1edbbb0b56095b5d48d5e.pdf"
+        },
+        {
+          "numero": "25",
+          "titre": "Subvention exceptionnelle aux Restaurants du Cœur",
+          "vote": "Unanimité",
+          "detail": "3 500 €, soit environ 35 centimes par repas distribué à des Bruzois. En 2024, 112 habitants ont été accueillis et 10 100 repas distribués.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/988188/5e83242d0aa5b9571c9b65c2cf27a90bc86d817fce4319511ff3f9db67d1b559.pdf"
+        },
+        {
+          "numero": "26",
+          "titre": "Subvention exceptionnelle à l'épicerie sociale",
+          "vote": "Unanimité",
+          "detail": "480 € pour la location d'un véhicule de transport de denrées en 2025. La demande de 2 000 € pour 2026 est renvoyée à la campagne de subventions 2026.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/988203/f2584d2b43462b66143156fd9408289d4f9a5b2444ad6891ebf3715dd40aff54.pdf"
+        },
+        {
+          "numero": "27",
+          "titre": "Location des équipements sportifs du collège Pierre-Brossolette",
+          "vote": "Unanimité",
+          "detail": "Tarifs 2025-2026 fixés par le Département : 13 €/h pour le gymnase et la salle de danse, 10 €/h pour les équipements extérieurs. Convention d'un an, renouvelable deux fois.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/990515/affc95ec6f1f1b2d91f2aee9ea799890ffdd636be3b43310101350eef186ab8b.pdf"
+        },
+        {
+          "numero": "28",
+          "titre": "Indemnité pour les agents mobilisés lors des élections",
+          "vote": "Unanimité",
+          "detail": "Indemnité forfaitaire pour les agents qui ne peuvent pas être payés en heures supplémentaires, versée à chaque tour de scrutin.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/990504/f724badf55dccffa02f782aec0f646cc2989829e7a2fdbb1025fe3d19c3fe855.pdf"
+        },
+        {
+          "numero": "29",
+          "titre": "Avancements de grade 2026 et tableau des effectifs",
+          "vote": "Unanimité",
+          "detail": "Suppressions et créations de postes correspondant aux avancements de grade des agents.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/990403/9740e19b15807261af6eb951f724b2aadc7c72976b4350b103a0d0fe0ccab519.pdf"
+        },
+        {
+          "numero": "30",
+          "titre": "Emploi temporaire d'animation au service enfance-jeunesse",
+          "vote": "Unanimité",
+          "detail": "Accompagnement d'enfants sur les temps scolaire et périscolaire, du 24 novembre 2025 au 27 août 2026.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/990511/8d2ed358290003dfac789be76bd8eff30efc384f1d3abfd5775acc5d51579812.pdf"
         }
       ],
       "points_chauds": [
@@ -1927,16 +2374,20 @@
         {
           "label": "Vidéo YouTube",
           "url": "https://youtu.be/2g1KzIc9g-8"
+        },
+        {
+          "label": "Mégalis — Délibérations officielles de la Ville de Bruz",
+          "url": "https://data.megalis.bretagne.bzh/?siren=213500473"
         }
       ],
       "deliberations_url": "https://data.megalis.bretagne.bzh/?siren=213500473",
       "source_label": "Ville de Bruz — YouTube",
       "date_publication": "2025-11-29",
       "id": "CM-2025-11-24",
-      "resume_executif": "Le conseil municipal du 24 novembre 2025, exceptionnellement tenu dans une salle provisoire (l'hôtel de ville étant en travaux), s'est ouvert sur un vif échange entre la majorité sortante et la liste challengeuse « Unir pour agir » (portée par le candidat Jean-René Houssin) au sujet de la neutralité de la communication municipale (édito du Brumag, relais d'un appel à manifester) dans les six mois précédant les élections municipales de mars 2026. Sur le fond, neuf délibérations ont toutes été adoptées à l'unanimité : candidature au programme ACTEE+ pour un schéma directeur immobilier énergétique (150 000 €), tarifs publics 2026 (+1,5 %), régularisation de trois années de factures impayées au syndicat de la piscine de la Conterie dans le cadre du dispositif Sortir!, ouvertures dominicales des commerces, avenants sur les marchés de travaux de la future école de Kerlan et de la rénovation thermique de l'hôtel de ville, chantier participatif de plantation de haie bocagère, avis favorable à l'autorisation environnementale du secteur sud/nord de la ZAC de Kerlan, et convention pour des ombrières photovoltaïques place de Bretagne. L'opposition (dont le futur maire Jean-René Houssin) a interpellé l'exécutif sur la gestion défaillante du syndicat de la piscine, sur le financement encore flou de l'école de Kerlan (budget total de 11 M€, emprunt d'environ 4 M€ en négociation) et sur l'absence de garanties précises dans l'avis rendu sur la ZAC de Kerlan (bruit routier, zones humides, trambus). Une déclaration liminaire a par ailleurs rappelé les chiffres nationaux des violences faites aux femmes à l'approche du 25 novembre, journée internationale de lutte contre ces violences.",
+      "resume_executif": "Le conseil municipal du 24 novembre 2025, exceptionnellement tenu dans une salle provisoire (l'hôtel de ville étant en travaux), s'est ouvert sur un vif échange entre la majorité sortante et la liste challengeuse « Unir pour agir » (portée par le candidat Jean-René Houssin) au sujet de la neutralité de la communication municipale (édito du Brumag, relais d'un appel à manifester) dans les six mois précédant les élections municipales de mars 2026. Sur le fond, quatorze délibérations ont toutes été adoptées à l'unanimité, dont : candidature au programme ACTEE+ pour un schéma directeur immobilier énergétique (150 000 €), tarifs publics 2026 (+1,5 %), régularisation de trois années de factures impayées au syndicat de la piscine de la Conterie dans le cadre du dispositif Sortir!, ouvertures dominicales des commerces, avenants sur les marchés de travaux de la future école de Kerlan et de la rénovation thermique de l'hôtel de ville, chantier participatif de plantation de haie bocagère, avis favorable à l'autorisation environnementale du secteur sud/nord de la ZAC de Kerlan, et convention pour des ombrières photovoltaïques place de Bretagne. L'opposition (dont le futur maire Jean-René Houssin) a interpellé l'exécutif sur la gestion défaillante du syndicat de la piscine, sur le financement encore flou de l'école de Kerlan (budget total de 11 M€, emprunt d'environ 4 M€ en négociation) et sur l'absence de garanties précises dans l'avis rendu sur la ZAC de Kerlan (bruit routier, zones humides, trambus). Une déclaration liminaire a par ailleurs rappelé les chiffres nationaux des violences faites aux femmes à l'approche du 25 novembre, journée internationale de lutte contre ces violences.",
       "deliberations": [
         {
-          "numero": "non précisé (1re délibération)",
+          "numero": "1",
           "titre": "Demande de subvention pour le programme ACTEE+ (schéma directeur immobilier énergétique)",
           "vote": "Unanimité",
           "detail": "La ville sollicite la FNCCR pour financer à hauteur de 60 % HT l'élaboration de son schéma directeur immobilier énergétique (SDIE), inscrit au budget 2025 pour 150 000 € TTC, dans le cadre du dispositif national ACTEE+."
@@ -1948,46 +2399,81 @@
           "detail": "Mise à jour des tarifs des prestations municipales avec une hausse de 1,5 % pour tenir compte de l'inflation et s'aligner sur les tarifs éducation votés en juin 2025."
         },
         {
-          "numero": "non précisé",
+          "numero": "3",
           "titre": "Prise en charge du dispositif Sortir! auprès du syndicat de la piscine de la Conterie",
           "vote": "Unanimité",
           "detail": "Régularisation des factures 2022 (32,20 €), 2023 (3277,43 €) et 2024 (3441,20 €) correspondant à la prise en charge par la ville de 50 % du tarif remisé accordé aux titulaires de la carte Sortir!. L'opposition a dénoncé un défaut de suivi administratif du syndicat (facturation en retard sur 3 exercices)."
         },
         {
-          "numero": "non précisé",
+          "numero": "4",
           "titre": "Ouvertures dominicales et jours fériés des commerces pour 2026",
           "vote": "Unanimité",
           "detail": "Autorisation de 3 dimanches d'ouverture parmi 6 proposés (2 et 9 août, 21 novembre, 6/13/20 décembre) pour les commerces de détail, et de 5 dimanches pour les concessions automobiles (18 janvier, 15 mars, 14 juin, 13 septembre, 11 octobre), dans le cadre de l'accord du Pays de Rennes."
         },
         {
-          "numero": "non précisé",
+          "numero": "5",
           "titre": "Avenants aux marchés de travaux de la nouvelle école primaire de Kerlan",
           "vote": "Unanimité",
           "detail": "Ajustements techniques sur les lots terrassement, gros œuvre, charpente bois/bardage, couverture et serrurerie, pour une baisse d'environ 10 488 € HT (12 585 € TTC). Budget total du projet : 11 M€, emprunt d'environ 4 M€ en négociation, ouverture visée rentrée 2027."
         },
         {
-          "numero": "non précisé",
+          "numero": "6",
           "titre": "Avenants au marché de rénovation thermique de l'hôtel de ville",
           "vote": "Unanimité",
           "detail": "Ajustements de chantier en site occupé et travaux complémentaires identifiés en cours d'opération, pour un montant total de 31 599,76 €, dans le cadre du programme communal de maîtrise des consommations énergétiques."
         },
         {
-          "numero": "non précisé",
+          "numero": "7",
           "titre": "Convention de chantier participatif de plantation de haie bocagère (secteur de la Massu)",
           "vote": "Unanimité",
           "detail": "Convention avec Eau du Bassin Rennais pour l'encadrement de deux classes de CE1-CE2 de l'école Champ l'Évêque lors d'un chantier de plantation prévu le 16 janvier 2026 (reportable en cas d'intempérie)."
         },
         {
-          "numero": "non précisé",
+          "numero": "8",
           "titre": "Avis sur l'autorisation environnementale unique de la ZAC de Kerlan (secteurs sud, nord et Mortrait)",
           "vote": "Unanimité (avis favorable)",
           "detail": "Avis favorable au dossier d'autorisation environnementale porté par Territoires Publics pour les deux derniers secteurs à urbaniser de la ZAC (670 logements sur 66 000 m² au sud, 116 000 m² d'activités au nord) et pour la renaturation du Mortrait suite au déplacement de la station d'épuration. L'opposition demandait un avis conditionné à des points de vigilance (bruit, zones humides, trambus) qui n'a pas été retenu."
         },
         {
-          "numero": "non précisé",
+          "numero": "9",
           "titre": "Convention d'occupation temporaire du domaine public pour des ombrières photovoltaïques, place de Bretagne",
           "vote": "Unanimité",
           "detail": "Convention de 20 ans avec Rennes Métropole (maître d'ouvrage unique de la requalification de la place), moyennant une redevance annuelle de 208 €, pour l'installation d'ombrières photovoltaïques sur le parking, dans le cadre de l'obligation légale d'ici 2028."
+        },
+        {
+          "numero": "10",
+          "titre": "Piste cyclable du bois du Vert-Buisson : régularisation foncière",
+          "vote": "Unanimité",
+          "detail": "La piste empiétait sur une propriété privée rue de Gavrinis. La Ville achète les 57 m² concernés pour 22,80 €, frais à sa charge.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/973635/7ddc9c7e3c038b6d8d28fe4630df05436c15fda82fcc9ee799b7566d0318e28b.pdf"
+        },
+        {
+          "numero": "11",
+          "titre": "Boulevard Pasteur, tranche 1 : convention de maîtrise d'ouvrage unique avec Rennes Métropole",
+          "vote": "Unanimité",
+          "detail": "Requalification des carrefours et d'une partie du boulevard, qui a reçu un report de trafic depuis les travaux du centre-ville. Coût estimé à 4 455 194 € TTC (valeur avril 2025), dont environ 195 000 € pour la commune ; travaux annoncés de mai 2026 à fin 2028.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/973638/f9aed77992e57b4cddad21109b8dcc0d69001faad3c1513defd567665a81cd87.pdf"
+        },
+        {
+          "numero": "12",
+          "titre": "Subvention à l'AFM-Téléthon",
+          "vote": "Unanimité",
+          "detail": "500 € pour les actions organisées à Bruz en décembre.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/973639/90217b81fe8ba33915ea23afde5ca02e4bda1f354a6245763dc3517753400c63.pdf"
+        },
+        {
+          "numero": "13",
+          "titre": "Mutuelle santé des agents : choix de la labellisation",
+          "vote": "Unanimité",
+          "detail": "Participation de 15 € brut par mois et par agent à compter du 1er janvier 2026, pour tout contrat labellisé.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/973643/c0544e2cd6f3bd9ada671ce337221089f257bd96779a0c5005a5b4ba3ed158b1.pdf"
+        },
+        {
+          "numero": "14",
+          "titre": "Tableau des effectifs : service logistique et entretien",
+          "vote": "Unanimité",
+          "detail": "Deux postes à temps complet créés, deux postes à temps non complet supprimés.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/973640/3f762054bbca4122cc008825114682e56076dcd83661014ea7a6d506d23e89cd.pdf"
         }
       ],
       "points_chauds": [
@@ -2183,6 +2669,10 @@
         {
           "label": "Vidéo YouTube",
           "url": "https://youtu.be/sUa9mrL8DGM"
+        },
+        {
+          "label": "Mégalis — Délibérations officielles de la Ville de Bruz",
+          "url": "https://data.megalis.bretagne.bzh/?siren=213500473"
         }
       ],
       "deliberations_url": "https://data.megalis.bretagne.bzh/?siren=213500473",
@@ -2230,7 +2720,7 @@
         {
           "numero": "7",
           "titre": "Bilan de la concertation préalable à la création de la ZAC Multisites",
-          "vote": "Majoritaire (7 abstentions)",
+          "vote": "24 pour / 7 abstentions",
           "detail": "Concertation menée de 2024 à 2025 (panel de 30 citoyens, réunions publiques, plus de 1000 Bruzois mobilisés) ; l'opposition s'abstient en raison des incertitudes sur la suppression du secteur des Rosiers."
         },
         {
@@ -2262,6 +2752,69 @@
           "titre": "Avis sur le plan partenarial de gestion de la demande de logement social et d'information des demandeurs (2025-2031)",
           "vote": "Unanimité (avis favorable)",
           "detail": "Réforme portée par Rennes Métropole pour réduire les refus de logements sociaux via un système de candidature ; Bruz compte environ 5000 demandes pour 55 attributions en 2024."
+        },
+        {
+          "numero": "13",
+          "titre": "Rapport d'activité 2024 du CCAS",
+          "vote": "Unanimité",
+          "detail": "Le conseil prend acte du rapport et approuve les perspectives 2025.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/936573/70f5ba4da3af3401dbe13713a45b75713e1de12ea1500e83695ebf1b2bd8d50f.pdf"
+        },
+        {
+          "numero": "14",
+          "titre": "Éveil musical à la crèche municipale avec l'école de musique Rive Sud",
+          "vote": "Unanimité",
+          "detail": "18 séances et un spectacle entre octobre 2025 et août 2026, sans facturation directe à la Ville.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/936574/bd564c1648ba69e0b65bb306e9b6a35b5ea19c930255abe2804cc6768a78dc01.pdf"
+        },
+        {
+          "numero": "15",
+          "titre": "Participation aux frais de scolarité de deux élèves bruzois en classe ULIS à Guichen",
+          "vote": "Unanimité",
+          "detail": "467,72 € pour l'année 2024-2025. Les ULIS accueillent des élèves en situation de handicap.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/936548/3f246b73c0538ff8b002cbdbc1063cf7e04e15bffb940265ea87b92407152d8c.pdf"
+        },
+        {
+          "numero": "16",
+          "titre": "Expérimentation d'un relais information jeunesse",
+          "vote": "Unanimité",
+          "detail": "Convention avec le 4BIS et le CRIJ Bretagne pour faciliter l'accès des jeunes à l'information.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/936561/e4db60dfd0567ed0deca3860327fb35d2311e0c708dc3bdcc86a15a40c255002.pdf"
+        },
+        {
+          "numero": "17",
+          "titre": "Poste de référent handicap : aide de la CAF",
+          "vote": "Unanimité",
+          "detail": "29 607 € sur 2025-2027, soit 9 869 € par an, pour accompagner l'accueil d'enfants et d'adolescents en situation de handicap.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/936562/d74b5c4a135ab3c0ea2a7e29f67b82a3ce311606b09b8892249d633b4072b941.pdf"
+        },
+        {
+          "numero": "18",
+          "titre": "Programme « Lait et fruits à l'école » 2025-2026",
+          "vote": "Unanimité",
+          "detail": "Demande de subvention à FranceAgriMer.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/936552/14dfd0aef721993e4de179a359236f556848c50cb2ee70be69eea949cf1329aa.pdf"
+        },
+        {
+          "numero": "19",
+          "titre": "Tarifs 2025 des équipements sportifs loués aux collèges et lycées",
+          "vote": "Unanimité",
+          "detail": "Gymnases : 11,50 €/h pour les collèges, 15,91 €/h pour les lycées. Plein air : 8,20 €/h et 11,83 €/h.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/936553/56d6ec98283cea51e489f893f27fdea7c190bfd644b115f6b7c1813458dac036.pdf"
+        },
+        {
+          "numero": "21",
+          "titre": "Remplacement de la directrice de la culture, du sport et de la vie associative",
+          "vote": "Unanimité",
+          "detail": "Création d'un poste de catégorie A à temps complet après un départ en retraite.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/936554/a604631824c493cbade0468b14a94b1367ed0a5588306bf29917dd6dca67758f.pdf"
+        },
+        {
+          "numero": "22",
+          "titre": "Tableau des effectifs : poste d'animateur au service jeunesse",
+          "vote": "Unanimité",
+          "detail": "Remplacement d'un agent parti par mutation.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/936555/f235efee5b34b777bad35ce3cbc924949514bfd0e3f9bb58fe52f072a1748745.pdf"
         }
       ],
       "points_chauds": [],
@@ -2289,6 +2842,10 @@
         {
           "label": "Vidéo YouTube",
           "url": "https://youtu.be/2VIBj3YqgJI"
+        },
+        {
+          "label": "Mégalis — Délibérations officielles de la Ville de Bruz",
+          "url": "https://data.megalis.bretagne.bzh/?siren=213500473"
         }
       ],
       "deliberations_url": "https://data.megalis.bretagne.bzh/?siren=213500473",
@@ -2298,22 +2855,183 @@
       "resume_executif": "Le conseil municipal du 30 juin 2025 a validé à l'unanimité l'accord local fixant à 111 le nombre de sièges du futur conseil métropolitain de Rennes Métropole pour le mandat 2026-2032, Bruz conservant sa représentation. Un avis favorable a été donné au projet de Plan Climat Air Énergie Territorial (PCAET) métropolitain, avec de nombreuses remarques sur la mobilité, le logement et l'énergie. La séance a également accueilli deux présentations : celle de l'Assemblée citoyenne de Rennes Métropole et le bilan d'activité 2024 du centre social associatif l'Escale, dont la fréquentation a quasiment doublé en un an (de 160 à près de 300 adhérents). L'opposition a critiqué la forme de la présentation de l'Escale, jugée insuffisamment démocratique faute de débat en commission sociale.",
       "deliberations": [
         {
-          "numero": "non énoncé",
+          "numero": "PV",
           "titre": "Approbation du procès-verbal du conseil municipal du 2 juin 2025",
           "vote": "Unanimité (pas de remarque)",
           "detail": "Aucune observation formulée par les élus sur le précédent procès-verbal."
         },
         {
-          "numero": "non énoncé",
+          "numero": "1",
           "titre": "Composition du conseil communautaire de Rennes Métropole pour le mandat 2026-2032",
           "vote": "Unanimité",
           "detail": "Accord local fixant à 111 le nombre total de sièges (101 de droit commun + 10 supplémentaires), réparti entre les 43 communes. Rennes, Cesson-Sévigné et Laillé perdent chacune un siège ; Orgères et Saint-Gilles en gagnent un. Bruz conserve sa représentation actuelle."
         },
         {
-          "numero": "non énoncé",
+          "numero": "2",
           "titre": "Avis de la commune sur le projet de Plan Climat Air Énergie Territorial (PCAET) de Rennes Métropole",
-          "vote": "Favorable (adopté, opposition constructive mais pas de vote contre mentionné explicitement)",
+          "vote": "26 pour / 7 abstentions (avis favorable)",
           "detail": "Avis favorable assorti de recommandations : justice sociale dans la rénovation énergétique, création d'un organe de suivi, objectifs par commune, développement du covoiturage et du photovoltaïque. L'opposition (M. Roulet, M. Kermarek) a demandé un traitement plus opérationnel des enjeux ferroviaires et du stationnement à Bruz."
+        },
+        {
+          "numero": "3",
+          "titre": "Avenant à la convention de transfert de biens à Rennes Métropole",
+          "vote": "Unanimité",
+          "detail": "Fin de la mise à disposition d'un véhicule affecté à l'assainissement, au 1er janvier 2025.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/900355/2986e9bcb233d865636daead897a61431172ab5eb75ba492862bec677f6ba8df.pdf"
+        },
+        {
+          "numero": "4",
+          "titre": "Cession du 43 avenue Jules-Tricault (restaurant Le Carpe Diem)",
+          "vote": "Unanimité",
+          "detail": "L'ancien Hôtel de la Gare, propriété communale depuis 2008, est vendu 395 000 € net vendeur aux locataires-gérants, afin de maintenir l'activité. Il reste dans le périmètre de la ZAC multisites, sans opération de renouvellement urbain.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/900358/6bc1db3ac74ace05f95d2f5e39f99244825ac15f2828bb60d71f85039302fb67.pdf"
+        },
+        {
+          "numero": "5",
+          "titre": "Le square Abbé-Pierre devient square Gisèle-Halimi",
+          "vote": "Unanimité",
+          "detail": "Changement décidé après les révélations sur les agissements de l'abbé Pierre. Les 154 propriétaires étaient invités à classer quatre noms de femmes.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/900486/95dfc5f74e730492e0d924aee2b0739089b8bac6658e564a0e7610b79667d5cf.pdf"
+        },
+        {
+          "numero": "6",
+          "titre": "Servitude Enedis au 21 boulevard Pasteur",
+          "vote": "Unanimité",
+          "detail": "Pose de deux coffrets et d'un câble sur un parking communal, aux frais d'Enedis. Le numéro de parcelle (AS 962, et non AS 966) a été rectifié par un acte publié en octobre 2026.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/900365/e2900c3271f6e624ab66f5f489a3871ee9265946d51df08c94451339d196d106.pdf"
+        },
+        {
+          "numero": "7",
+          "titre": "Servitude Enedis au 10 avenue du Général-de-Gaulle",
+          "vote": "Unanimité",
+          "detail": "Pose d'un câble souterrain basse tension sur une parcelle communale, aux frais d'Enedis.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/900368/f014e1d1d38769e0180a7d181dab796b6e53176dabdbe0ad939cc93b0b901314.pdf"
+        },
+        {
+          "numero": "9",
+          "titre": "Charte de l'urbanisme et de la qualité de vie",
+          "vote": "Unanimité",
+          "detail": "Document destiné aux projets de construction, sur la qualité des logements, des espaces extérieurs et l'intégration dans l'environnement.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/900488/20f819ba2b3a3b8c139d87bf875ebc9e4dd91a6195f405a633cd335268e5c503.pdf"
+        },
+        {
+          "numero": "10",
+          "titre": "Demande de l'aide aux maires bâtisseurs (Fonds vert)",
+          "vote": "Unanimité",
+          "detail": "Autorisation de solliciter cette aide de l'État : 1 000 à 2 000 € par logement éligible, avec des bonus pour le logement social et l'exemplarité environnementale.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/900381/4a7e3ef050fcfbdcd049c72aa4522e2d4c5f256553b3f2a1762307a0d3f83463.pdf"
+        },
+        {
+          "numero": "11",
+          "titre": "Tarifs 2025-2026 des repas et goûters livrés aux crèches",
+          "vote": "Unanimité",
+          "detail": "Hausse de 1,5 % pour Le Jardin des Lutins et Les Suricates : 3,23 € TTC le repas, 0,77 € le goûter.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/900385/563c2d922d3d2c7feac7bd166bb837f32dd9ac3ad881a4a11b624004d9f95f96.pdf"
+        },
+        {
+          "numero": "12",
+          "titre": "Relais petite enfance Bruz / Laillé / Pont-Péan : convention avec la CAF",
+          "vote": "Unanimité",
+          "detail": "Convention d'objectifs et de financement pour 2025-2026.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/900391/c1dc3f2649b4cdc5a3f40350a1bda988982e0fbb49c197a4d4a6b22a42b2c12f.pdf"
+        },
+        {
+          "numero": "13",
+          "titre": "Participation au réseau d'aides spécialisées aux élèves en difficulté (RASED) de Guichen",
+          "vote": "Unanimité",
+          "detail": "74,36 € pour l'année 2024-2025. L'antenne de Guichen intervient à l'école Jacques-Prévert (338 élèves).",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/900396/0c7feebed7929056b4c388afc3124741e40957b09b759766b29aa7a2f8ea1085.pdf"
+        },
+        {
+          "numero": "14",
+          "titre": "Tarifs périscolaires et de restauration 2025-2026",
+          "vote": "Unanimité",
+          "detail": "Tarifs selon le quotient familial ; majoration de 25 % pour les familles non bruzoises.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/900399/8eb9e17b7de46f17716ed9e53cd1a7592346e185d5581766669cfac5c1b2b91f.pdf"
+        },
+        {
+          "numero": "15",
+          "titre": "Tarifs de l'accueil de loisirs 3-10 ans 2025-2026",
+          "vote": "Unanimité",
+          "detail": "Hausse de 1,5 %, avec une grille maintenue à 14 tranches de quotient familial.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/900403/b6c14270c7fcb345f1164ab0aee025ef86f2fb0ff501b6c60a517b40c400735d.pdf"
+        },
+        {
+          "numero": "16",
+          "titre": "Tarifs des accueils jeunesse 11-25 ans 2025-2026",
+          "vote": "Unanimité",
+          "detail": "Tarifs des accueils destinés aux pré-adolescents et aux adolescents, ouverts en fin de journée et pendant les vacances.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/900479/f7d3ea1f5b96d5e264e64d959ceb4d598770e667c8f385c989f128838a9a9bda.pdf"
+        },
+        {
+          "numero": "17",
+          "titre": "Tarifs du local de répétition 2025-2026",
+          "vote": "Unanimité",
+          "detail": "Local et matériel de sonorisation mis à disposition des jeunes musiciens.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/900413/9ed3014baef963a9244d986899b4115bd7292fbc583b65996b52b07f7e81c368.pdf"
+        },
+        {
+          "numero": "18",
+          "titre": "Tarifs des séjours et mini-séjours 2025-2026",
+          "vote": "Unanimité",
+          "detail": "Séjours de vacances pour les 4-20 ans, tarifés selon le quotient familial.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/900417/b0b677c7195066d21a59970d0f671334b1ba9ec3d6bf096d0c08f89af38581ae.pdf"
+        },
+        {
+          "numero": "19",
+          "titre": "Règlement de fonctionnement du service enfance 2025-2026",
+          "vote": "Unanimité",
+          "detail": "Mise à jour des règles des accueils périscolaires et de loisirs.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/900392/6be4531a7a0fb67265dc2f174050b36cc664384ab53dcdf79b4d7c1e2db04ebe.pdf"
+        },
+        {
+          "numero": "20",
+          "titre": "Règlement de fonctionnement du service jeunesse",
+          "vote": "Unanimité",
+          "detail": "Mise à jour des règles d'accueil des 11-25 ans, applicable en septembre 2025.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/900420/ff96910eeb5dd93771a4a3536b161cc399acb10f12f873a1ff6ffd484fc00d6f.pdf"
+        },
+        {
+          "numero": "21",
+          "titre": "Mentorat étudiant avec l'AFEV 2025-2026",
+          "vote": "Unanimité",
+          "detail": "Accompagnement de 10 élèves des écoles élémentaires par des étudiants bénévoles ; la Ville verse 5 000 €, soit 500 € par enfant.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/900474/4b035182d66fe08e14bc4d2529b3ea047bb93d1c72a3f0731c1f01887cdb1dc0.pdf"
+        },
+        {
+          "numero": "22",
+          "titre": "Contrôle d'accès des équipements sportifs de Ker Lann : prolongation de la convention",
+          "vote": "Unanimité",
+          "detail": "Le Département laisse à la Ville un ordinateur et l'accès au logiciel Salto jusqu'au 31 janvier 2026, le futur dispositif n'étant pas encore en service.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/900467/6965a278a17698f3046d4454552aab63e7844219580d3e06cf110505a468b72b.pdf"
+        },
+        {
+          "numero": "23",
+          "titre": "Tarifs du marché de Noël 2025",
+          "vote": "Unanimité",
+          "detail": "Hausse de 1,5 % des emplacements et du matériel ; gratuité pour trois associations à vocation sociale au maximum.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/900445/3634ee9c981d60cbefa57ed0a3ae758aa71204d3a8949e1b3c62f36725302fb1.pdf"
+        },
+        {
+          "numero": "24",
+          "titre": "Subventions : régularisations pour l'Amicale laïque et Bruz Citoyenneté",
+          "vote": "Unanimité",
+          "detail": "La subvention de l'Amicale laïque passe de 55 994,20 € à 56 319,20 € après une erreur de saisie dans sa demande. Bruz Citoyenneté reçoit 850 € pour « L'automne en fête », sur justificatifs.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/900447/f6cbda60ff41859548971a1a2d2a0613c7207e987eb081a0a2df917d90c6cc2f.pdf"
+        },
+        {
+          "numero": "25",
+          "titre": "Permanences juridiques du CIDFF : renouvellement",
+          "vote": "Unanimité",
+          "detail": "3 000 € pour 5 permanences de juillet 2025 à juin 2026, les 5 autres étant financées par Rennes Métropole.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/900465/d9812f479a0bd752a5b670284ea0fff9995666ce083f6312eb15e3b9269741e4.pdf"
+        },
+        {
+          "numero": "26",
+          "titre": "Tableau des effectifs : poste d'ATSEM",
+          "vote": "Unanimité",
+          "detail": "Remplacement d'un poste d'agent des écoles maternelles à temps non complet (29,5/35e).",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/900449/2314c0c90cbc824a5242fda00bbf91c61f755d316115274cb7802e5f240f593a.pdf"
         }
       ],
       "points_chauds": [],
@@ -2341,6 +3059,10 @@
         {
           "label": "Vidéo YouTube",
           "url": "https://youtu.be/lik0KmeQ16A"
+        },
+        {
+          "label": "Mégalis — Délibérations officielles de la Ville de Bruz",
+          "url": "https://data.megalis.bretagne.bzh/?siren=213500473"
         }
       ],
       "deliberations_url": "https://data.megalis.bretagne.bzh/?siren=213500473",
@@ -2350,52 +3072,143 @@
       "resume_executif": "Le conseil municipal du 2 juin 2025 a validé l'actualisation de la charte 'voisins vigilants' rebaptisée 'participation citoyenne', piloté par la gendarmerie. Les finances ont occupé l'essentiel de la séance : hausse de 30% en 3 ans de la participation au syndicat de musique Rif Sud (395 875€) et surtout une augmentation de 135% en 5 ans de la contribution à la piscine intercommunale de la Conterie (389 434,50€), votée contre l'avis de l'opposition (7 voix contre). Un marché de 654 000€ TTC a été attribué pour l'aménagement de la plaine Yann Fanch Kemener, incluant jeux, espace sportif et aménagements paysagers, financé en partie par l'excédent de la ZAC du Verbuisson. La ville a également voté une subvention de 1000€ à l'association 'Territoire en résistance pour le grand âge', face à la crise financière des EHPAD.",
       "deliberations": [
         {
-          "numero": "non communiqué",
+          "numero": "1",
           "titre": "Actualisation de la charte 'voisins attentifs' — dispositif participation citoyenne",
           "vote": "Unanimité",
           "detail": "Mise à jour de la charte encadrant les référents de quartier, pilotée par la gendarmerie dans le cadre du dispositif national 'participation citoyenne' du ministère de l'Intérieur. Réunion publique de recrutement prévue le 4 juin 2025."
         },
         {
-          "numero": "non communiqué",
+          "numero": "2",
           "titre": "Participation 2025 au syndicat de musique Rif Sud",
           "vote": "Unanimité",
           "detail": "Participation totale de 395 875€ versée en trois fois, incluant un versement exceptionnel de 26 966€ pour compenser le désengagement du Département (perte de 43 836€ de subvention de fonctionnement)."
         },
         {
-          "numero": "non communiqué",
+          "numero": "3",
           "titre": "Participation 2025 au syndicat intercommunal de la piscine de la Conterie",
-          "vote": "7 voix contre (opposition), le reste pour",
+          "vote": "24 pour / 7 contre",
           "detail": "Participation de 389 434,50€ (24,7% du budget total de 1 585 000€), en hausse de 135% en 5 ans. L'opposition dénonce le manque de transparence et de plan d'action pluriannuel malgré son soutien de principe à l'équipement."
         },
         {
-          "numero": "non communiqué",
+          "numero": "4",
           "titre": "Décision modificative n°2 du budget principal 2025",
           "vote": "Unanimité",
           "detail": "Intègre les dépassements de subventions (SIM +23 875€, piscine Conterie +91 435€), le remboursement de cautions à la SPL Néotoa dissoute (11 575€) et une régularisation comptable de 595€, équilibrés par emprunt et baisse d'autofinancement."
         },
         {
-          "numero": "non communiqué",
+          "numero": "5",
           "titre": "Tarifs TLPE (taxe locale sur la publicité extérieure) 2026",
           "vote": "Unanimité",
           "detail": "Application des tarifs maximum fixés par arrêté (indexation +1,8%), avec maintien de l'exonération pour les enseignes au sol de moins de 12m²."
         },
         {
-          "numero": "non communiqué",
+          "numero": "6",
           "titre": "Don de barnums par Emmaüs suite à un vol",
           "vote": "Unanimité",
           "detail": "Intégration à l'inventaire communal de barnums donnés par Emmaüs (4 330,80€) pour remplacer ceux prêtés par la ville et volés dans les locaux de l'association."
         },
         {
-          "numero": "non communiqué",
+          "numero": "7",
           "titre": "Adhésion à l'association 'Territoire en résistance pour le grand âge'",
           "vote": "Unanimité",
           "detail": "Participation de 1000€ pour soutenir les frais d'avocats (7500€ engagés) dans le cadre d'un recours gracieux contre l'État concernant le déficit des EHPAD publics, dont celui de Bruz."
         },
         {
-          "numero": "non communiqué",
+          "numero": "8",
           "titre": "Attribution des marchés d'aménagement de la plaine Yann Fanch Kemener",
-          "vote": "Non précisé (pas d'opposition mentionnée explicitement au vote, débat contradictoire)",
+          "vote": "23 pour / 7 contre / 1 abstention",
           "detail": "Trois lots attribués (terrassement à Jourdanière Nature, jeux/mobilier à SDU, paysager à Le Roi Paysage) pour un montant total d'environ 654 000€ TTC, incluant le remplacement d'une structure de jeux obsolète (2008)."
+        },
+        {
+          "numero": "9",
+          "titre": "Guinguette d'été au Manoir de la Noë : convention avec La Vadrouille",
+          "vote": "24 pour / 7 contre",
+          "detail": "Occupation précaire de 535 m² du 1er juillet au 31 août 2025, pour 535 € par mois (12 €/m²/an, contre 42 €/m² en moyenne pour des locaux similaires du secteur).",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/886670/7791ab9002402d880f65222087df0d15c6bfdd745c451ed519d380b60b7cbca1.pdf"
+        },
+        {
+          "numero": "10",
+          "titre": "Atlas de la biodiversité intercommunal : demandes de subventions",
+          "vote": "Unanimité",
+          "detail": "Projet de 489 479,23 € sur trois ans et huit mois avec Laillé, Pont-Péan et Orgères. 293 687,54 € sont demandés à l'Europe et 58 369,35 € à l'Office français de la biodiversité ; 20 % resteraient à la charge des quatre communes.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/886671/7fae6d11f281e110ac75271e62d3ccfc87139d0428ac99e04e7ad9f4e0156500.pdf"
+        },
+        {
+          "numero": "11",
+          "titre": "Convention de travaux bocagers avec Eaux et Vilaine",
+          "vote": "Unanimité",
+          "detail": "Plantation de haies sur deux terrains communaux, chemin de la Massue et à la Pavais, dans le cadre du programme Breizh Bocage. La Ville en assure l'entretien pendant 30 ans.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/886674/0a26bfbe69823f5b43b06d47ead99b1734b64d23cff715b7ac2a117e65512c29.pdf"
+        },
+        {
+          "numero": "12",
+          "titre": "17 bis rue de la Noë : prolongation du portage foncier par Rennes Métropole",
+          "vote": "Unanimité",
+          "detail": "Maison sur 918 m² acquise en 2020 par la métropole pour la commune, dans le périmètre d'étude de la ZAC multisites. Portage prolongé jusqu'au 30 juin 2030 au plus tard ; contribution annuelle de la Ville de 580 €.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/886676/662fbaf6b8655b3abdb646997cab71dadca2c7cbeec13b5ccc68721289a1f737.pdf"
+        },
+        {
+          "numero": "13",
+          "titre": "2 rue Victor-Hugo : prolongation du portage foncier par Rennes Métropole",
+          "vote": "Unanimité",
+          "detail": "Un appartement et trois locaux commerciaux acquis en 2020. Portage prolongé jusqu'au 30 juin 2030 au plus tard ; contribution annuelle de la Ville de 792 €.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/886677/84542a0b830d05dc3a802f77d1f2d6db39966594d308b85aefcc3b307da1fbaa.pdf"
+        },
+        {
+          "numero": "14",
+          "titre": "Servitude Enedis au 21 boulevard Pasteur",
+          "vote": "Unanimité",
+          "detail": "Pose de deux coffrets et d'un câble sur un parking communal, aux frais d'Enedis.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/886679/404e3ac8604edd3849100f68a6fc90a74e6d8b4f06f8f0a9b5180b3a2d7baf58.pdf"
+        },
+        {
+          "numero": "15",
+          "titre": "Location de bureaux au 5 place Marcel-Pagnol",
+          "vote": "Unanimité",
+          "detail": "110 m² loués 8 mois à compter du 1er juin 2025, pendant les travaux de l'hôtel de ville : 1 500 € HT par mois, plus 3 000 € HT d'honoraires.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/886649/1815d4b2861d2247eb86c7baa84f1774440a2d290c4b45d06c7d61b6d870f8ca.pdf"
+        },
+        {
+          "numero": "16",
+          "titre": "Participation aux frais de scolarité de deux élèves bruzois en classe ULIS à Rennes",
+          "vote": "Unanimité",
+          "detail": "346 € pour l'année 2024-2025. Les ULIS accueillent des élèves en situation de handicap.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/886681/7f735dd1bcf75d5265fa296c4d40e346bf61c6982cb2c596dc3f2e384405c6e6.pdf"
+        },
+        {
+          "numero": "17",
+          "titre": "Contrat d'association 2025 avec l'école Sainte-Marie de Pont-Réan",
+          "vote": "Unanimité",
+          "detail": "18 161,85 € pour 16 élèves bruzois (9 en maternelle, 7 en élémentaire).",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/886682/4ca9cafcfca2886ff768e596fdd5818e8987f7adc47cb243b6cbd151108ac7e3.pdf"
+        },
+        {
+          "numero": "18",
+          "titre": "Accueils de loisirs : conventions de financement avec la CAF",
+          "vote": "Unanimité",
+          "detail": "Trois conventions pour 2025-2026 : accueil périscolaire, extrascolaire et adolescents.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/886684/811f1e37c91e0a76d415974e4622406fecdb48c4872cd2964970b3d63fc53b49.pdf"
+        },
+        {
+          "numero": "19",
+          "titre": "Convention « Promeneurs du Net » 2025-2027",
+          "vote": "Unanimité",
+          "detail": "Présence éducative d'agents de la Ville auprès des jeunes sur internet, avec la CAF et le CRIJ Bretagne.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/886686/2ec457469dbf6714e2879849134fc864b9cca26286b3307b82beb9cea40a9ca0.pdf"
+        },
+        {
+          "numero": "20",
+          "titre": "Recrutement d'un régisseur adjoint contractuel au Grand Logis",
+          "vote": "Unanimité",
+          "detail": "Contrat de trois ans à compter du 1er septembre 2025, aucun fonctionnaire n'ayant postulé.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/886690/afa340e53a012addf27b3434a5a9a999667618bcdcb3794ccee1ab3cbafcae4a.pdf"
+        },
+        {
+          "numero": "21",
+          "titre": "Emplois temporaires pour l'année scolaire 2025-2026",
+          "vote": "Unanimité",
+          "detail": "Création d'emplois non permanents, notamment pour l'entretien des écoles et la restauration.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/886652/57f5290a979ecc51570053900f66afb28322b7987ade80bd7bb109d767b38f73.pdf"
         }
       ],
       "points_chauds": [],
@@ -2633,6 +3446,10 @@
         {
           "label": "Vidéo YouTube",
           "url": "https://youtu.be/YqD9sOGF90g"
+        },
+        {
+          "label": "Mégalis — Délibérations officielles de la Ville de Bruz",
+          "url": "https://data.megalis.bretagne.bzh/?siren=213500473"
         }
       ],
       "deliberations_url": "https://data.megalis.bretagne.bzh/?siren=213500473",
@@ -2645,31 +3462,108 @@
           "numero": "1",
           "titre": "Désignation du président de séance pour l'approbation du CFU 2024",
           "vote": "Unanimité",
-          "detail": "Monsieur Letulzo est désigné président de séance pour la présentation et le vote des comptes financiers uniques."
+          "detail": "Bertrand Leroy, adjoint aux finances, est élu président de séance pour le vote des comptes financiers uniques."
         },
         {
-          "numero": "2-3",
-          "titre": "Approbation des comptes financiers uniques (CFU) 2024 - budget principal, budget annexe restauration, budget annexe de l'aérodrome",
-          "vote": "Adopté (budget principal et restauration ; détail non précisé pour l'aérodrome)",
-          "detail": "Excédent de fonctionnement de 3 498 825,55 € et résultat global d'investissement excédentaire de 4 236 778 € pour le budget principal ; le budget restauration présente 1 169 173,21 € de recettes de fonctionnement ; le budget aérodrome enregistre une subvention de 175 766 € de la ville pour compenser la cession gratuite de terrains."
+          "numero": "2 à 4",
+          "titre": "Approbation des comptes financiers uniques (CFU) 2024 : budget principal, restauration et ZA de l'Éperon",
+          "vote": "Unanimité",
+          "detail": "Excédent de fonctionnement de 3 498 825,55 € et résultat global d'investissement excédentaire de 4 236 778 € pour le budget principal ; le budget restauration présente 1 169 173,21 € de recettes de fonctionnement ; le budget de la ZA de l'Éperon enregistre une subvention de 175 766 € de la ville pour compenser la cession gratuite de terrains."
         },
         {
-          "numero": "4",
+          "numero": "5",
           "titre": "Affectation des résultats 2024",
           "vote": "Unanimité",
           "detail": "Affectation de l'excédent de fonctionnement de 3 498 825,55 € en recette d'investissement et report du solde d'exécution d'investissement de 4 236 778 €."
         },
         {
-          "numero": "5",
+          "numero": "6",
           "titre": "Révision et modification des autorisations de programme et crédits de paiement (4e groupe scolaire et hôtel de ville)",
           "vote": "Unanimité",
           "detail": "4e groupe scolaire : engagement de 5 M€ en 2025 sur une enveloppe résiduelle de 9,68 M€. Hôtel de ville : enveloppe portée à 2,1 M€, avec engagement de 1,71 M€ en 2025 pour un reste à réaliser de 291 441,13 €."
         },
         {
-          "numero": "6",
-          "titre": "Vote du budget primitif 2025 (budget principal, restauration, aérodrome) et autorisations d'engagement de dépenses imprévues",
-          "vote": "Majoritaire (opposition contre le budget principal, opposition pour les budgets annexes)",
+          "numero": "7",
+          "titre": "Vote du budget primitif 2025 (budget principal, restauration, ZA de l'Éperon) et autorisations d'engagement de dépenses imprévues",
+          "vote": "Budget principal : 26 pour / 7 contre ; budgets annexes : unanimité",
           "detail": "Budget principal équilibré à 23,6 M€ en fonctionnement et 14,6 M€ en investissement, avec un emprunt d'équilibre de 1,4 M€ inscrit (finalement non contracté selon le CFU 2025) ; budget restauration équilibré à 1 322 987 € en fonctionnement ; autorisations de dépenses imprévues de 100 000 € par section."
+        },
+        {
+          "numero": "8",
+          "titre": "Taux d'imposition 2025",
+          "vote": "Unanimité",
+          "detail": "Taux inchangés : foncier bâti 45,34 %, foncier non bâti 48,19 %, taxe d'habitation 18,26 % (résidences secondaires notamment).",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/812085/a2941c0f8a06a5b62b6e972a397d4c699c8b60a3c7354195a698e34e04c08cca.pdf"
+        },
+        {
+          "numero": "9",
+          "titre": "Garantie accordée à certains créanciers de l'Agence France Locale",
+          "vote": "26 pour / 7 abstentions",
+          "detail": "La Ville, membre du groupe depuis 2022, garantit des engagements de cette banque des collectivités, à hauteur de ce qu'elle lui emprunte.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/812086/8540e4fbf06e63615ec76bec0d88d9747539f74c61de6efbd152323f36c0b007.pdf"
+        },
+        {
+          "numero": "10",
+          "titre": "Créances éteintes",
+          "vote": "Unanimité",
+          "detail": "4 012,14 € de recettes définitivement perdues après des procédures de surendettement et d'effacement de dettes.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/812089/2e6aac227e785c2fefc33229a76d66529cca243395c6e98c4ef0bd76a05c1157.pdf"
+        },
+        {
+          "numero": "11",
+          "titre": "Créances admises en non-valeur",
+          "vote": "Unanimité",
+          "detail": "4 734,03 € de recettes de 2018 à 2023 que les poursuites n'ont pas permis de recouvrer.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/812090/871067a6bc9783e56b3093971b8c3a3f9f55e72e72b60aa61407d05ada504261.pdf"
+        },
+        {
+          "numero": "12",
+          "titre": "Mobilier urbain : lancement de la procédure de concession",
+          "vote": "Information du conseil",
+          "detail": "Lancement de la consultation pour la pose, l'entretien et l'exploitation du mobilier urbain d'information, financé accessoirement par la publicité.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/812106/7e250c2174e04b706c566f4c558e2e953637ad6e418509a2d8a0ccb8de7886a7.pdf"
+        },
+        {
+          "numero": "13",
+          "titre": "Exonération de taxe sur la publicité pour le futur mobilier urbain",
+          "vote": "Unanimité",
+          "detail": "Les mobiliers d'affichage exploités dans le cadre du futur contrat de concession sont exonérés de TLPE.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/812095/d7057d3af49fccd3c809881dd38573e9a2967b32eca90ac49d39846a320d5e82.pdf"
+        },
+        {
+          "numero": "14",
+          "titre": "4e groupe scolaire : nouvel attributaire du lot 5 (couverture sèche)",
+          "vote": "Unanimité",
+          "detail": "L'entreprise retenue pour ce lot (26 561,81 € HT) n'ayant pas donné suite, le marché revient à la deuxième du classement, Axima Concept, pour 32 549,79 € HT.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/812104/a677929256f68617738589c0a8f555fb507896ee07afff177920218956aced5c.pdf"
+        },
+        {
+          "numero": "15",
+          "titre": "Subventions aux associations 2025",
+          "vote": "Unanimité",
+          "detail": "Vote des subventions de fonctionnement et exceptionnelles, dont 8 650,74 € pour Clic'alliâge et 3 800 € pour l'ADMR.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/812097/20d92611c1fc2a7c126acc1b60bef318dbafacfcdc7a2261d5ff0adb49f89506.pdf"
+        },
+        {
+          "numero": "16",
+          "titre": "Indemnité de gardiennage de l'église Saint-Martin",
+          "vote": "Unanimité",
+          "detail": "503,42 € au titre de 2024, soit le plafond autorisé. L'indemnité sera ensuite versée chaque année au plafond en vigueur.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/812102/282012e2b1e40151bff5a5d7299447a71d476cda981449f9a07e09de7129d469.pdf"
+        },
+        {
+          "numero": "17",
+          "titre": "Tableau des effectifs : poste de régisseur adjoint au Grand Logis",
+          "vote": "Unanimité",
+          "detail": "Création d'un poste à temps complet pour remplacer un agent parti.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/812092/c881caf3fad9e6174407e088e1a3635ed19aa467898fcdf5a248c6993ca20771.pdf"
+        },
+        {
+          "numero": "18",
+          "titre": "Mutuelle santé des agents : recours à une convention de participation",
+          "vote": "Unanimité",
+          "detail": "La Ville retient un contrat collectif à adhésion facultative, mis en concurrence par le centre de gestion, avec une participation de 15 € brut par mois et par agent au 1er janvier 2026. Ce choix a été modifié le 24 novembre 2025 au profit de la labellisation.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/812091/0339965edb4ee12d9126e150ac76e97c2b85bd66cf0ab0816f36c009e14f3899.pdf"
         }
       ],
       "points_chauds": [
@@ -2732,6 +3626,10 @@
         {
           "label": "Vidéo YouTube",
           "url": "https://youtu.be/PKsgJCAyu5A"
+        },
+        {
+          "label": "Mégalis — Délibérations officielles de la Ville de Bruz",
+          "url": "https://data.megalis.bretagne.bzh/?siren=213500473"
         }
       ],
       "deliberations_url": "https://data.megalis.bretagne.bzh/?siren=213500473",
@@ -2741,34 +3639,90 @@
       "resume_executif": "Le conseil municipal du 27 janvier 2025 s'ouvre sur la gestion de crise liée à des inondations comparables à celles de 2001, avec ouverture d'un centre d'hébergement et mobilisation des services techniques. Le conseil adopte à l'unanimité un don de 2 500 € à la Croix-Rouge pour Mayotte, après un débat sur une proposition d'opposition de le porter à 5 000 €. Le débat d'orientation budgétaire 2025 donne lieu à un affrontement entre la majorité, qui défend une trajectoire d'investissement (4e groupe scolaire, rénovation de l'Hôtel de Ville, ZAC multisites) financée sans recours à l'emprunt en 2024, et l'opposition, qui dénonce une hausse de la masse salariale (+20 postes en 5 ans) et des impôts, et qualifie la prospective d'« insincère ». Deux délibérations d'urbanisme sont votées à l'unanimité : cession d'une place de stationnement au parking Pagnol et déclassement rétroactif de parcelles liées à un projet de desserte ferroviaire de 1981.",
       "deliberations": [
         {
-          "numero": "26-05-01",
+          "numero": "1",
           "titre": "Délégations de pouvoir du maire (urbanisme, marchés publics, vie associative, culture, population)",
           "vote": "Unanimité",
           "detail": "Approbation des décisions prises par le maire dans le cadre de ses délégations de pouvoir sur plusieurs domaines de compétence."
         },
         {
-          "numero": "26-05-02",
+          "numero": "2",
           "titre": "Don de solidarité à la population de Mayotte (cyclone Chido)",
           "vote": "Unanimité",
           "detail": "Don de 2 500 € à la Croix-Rouge après débat avec l'opposition qui proposait de porter le montant à 5 000 €, jugé non justifié par la majorité au regard des finances communales."
         },
         {
-          "numero": "26-05-03",
+          "numero": "3",
           "titre": "Rapport d'orientation budgétaire (ROB) 2025",
           "vote": "Débat pris acte (pas de vote)",
           "detail": "Présentation du contexte macroéconomique, de la situation financière 2024 et des orientations 2025-2029 : 4e groupe scolaire, rénovation énergétique de l'Hôtel de Ville, ZAC multisites, réendettement progressif."
         },
         {
-          "numero": "26-05-04",
+          "numero": "4",
           "titre": "Cession d'une place de stationnement au parking Pagnol",
           "vote": "Unanimité",
           "detail": "Vente d'une place (lot 112) à un riverain pour 14 000 €, conformément à l'avis du pôle d'évaluation domaniale, frais notariés à la charge de l'acquéreur."
         },
         {
-          "numero": "26-05-05",
-          "titre": "Déclassement rétroactif de parcelles liées au projet de desserte ferroviaire du Chanigueil (arrêté préfectoral de 1981)",
-          "vote": "Non conclu dans l'extrait fourni",
+          "numero": "5",
+          "titre": "Déclassement rétroactif de parcelles liées à une desserte ferroviaire de la ZA du Champ Niguel (arrêté préfectoral de 1981)",
+          "vote": "Unanimité",
           "detail": "Régularisation foncière de parcelles acquises en 1981 pour un projet jamais réalisé, revendues en 1988 et 2002 sans déclassement préalable du domaine public — notamment dans le cadre de la vente du site à la société Atlante."
+        },
+        {
+          "numero": "6",
+          "titre": "Périmètre de prise en considération sur les secteurs Noë et Haye de Pan",
+          "vote": "Unanimité",
+          "detail": "Dans l'attente de la future ZAC multisites, la Ville peut différer sa réponse (« sursis à statuer ») aux demandes d'urbanisme qui compromettraient l'opération ou la rendraient plus coûteuse. L'effet cesse si l'aménagement n'est pas engagé dans les dix ans.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/790887/630dd1d005b0b274dfae99f475cab27bbf503edb7b0e105cfed43ec233216408.pdf"
+        },
+        {
+          "numero": "7",
+          "titre": "Rapport 2023 sur le prix et la qualité du service d'assainissement de Rennes Métropole",
+          "vote": "Prise d'acte",
+          "detail": "Présentation du rapport annuel unique établi à l'échelle de la métropole, compétente depuis 2015.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/790890/6893583de5c4fc44520d1e1af141ac7524e0687d83eccccd6e3204ba9ea2fa88.pdf"
+        },
+        {
+          "numero": "8",
+          "titre": "Place de Bretagne : convention de maîtrise d'ouvrage unique avec Rennes Métropole, avec ombrières photovoltaïques",
+          "vote": "Unanimité",
+          "detail": "La convention encadre le réaménagement de la place et l'installation d'ombrières. La loi de 2023 sur les énergies renouvelables impose d'équiper ce parking de plus de 1 500 m² avant 2028.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/790901/384c342b33a623e37599890e5e22b4fe83a2a8b60865f2425df7b4694dd96745.pdf"
+        },
+        {
+          "numero": "9",
+          "titre": "Convention avec Rennes Métropole pour la gestion des aires de compostage partagé",
+          "vote": "Unanimité",
+          "detail": "Elle s'inscrit dans le schéma déchets de la métropole, qui vise 12 % de déchets en moins par habitant entre 2019 et 2030.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/790960/54b188600990d8b26addd61d193ca051f961d3333e115ec6ae00f521b34ae5e1.pdf"
+        },
+        {
+          "numero": "10",
+          "titre": "Convention de mutualisation d'outils informatiques avec l'EPTB de la Sèvre Nantaise",
+          "vote": "Unanimité",
+          "detail": "La Ville accède au logiciel « Sysma », développé par ce syndicat mixte de bassin versant.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/790969/dd8c048d7f39e146613010188c7919e5ab6f4470e3acfe9500c262f8a19521f3.pdf"
+        },
+        {
+          "numero": "11",
+          "titre": "Avenant 2025 à la convention avec la LPO Bretagne",
+          "vote": "Unanimité",
+          "detail": "Subvention de 3 915 € pour les actions 2025 en faveur des espèces du bâti.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/790972/094ea199a0152704ced271adb0fdd11dcf73a7702f464dd1611e696f570d83d4.pdf"
+        },
+        {
+          "numero": "12",
+          "titre": "Signature de la charte « Un village pour les hirondelles »",
+          "vote": "Unanimité",
+          "detail": "La commune s'engage à créer des conditions favorables à l'installation des hirondelles et martinets, à sensibiliser les habitants et à ne pas détruire ni perturber les nids sur les bâtiments communaux.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/790976/c1c7562fae98b63aed8622ad565bca1ea5d715fb74882115263a33168c78605b.pdf"
+        },
+        {
+          "numero": "13",
+          "titre": "Avancements de grade 2025 et tableau des effectifs",
+          "vote": "Unanimité",
+          "detail": "Suppressions et créations de postes correspondant aux avancements de grade des agents.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2025/790982/b8a3fe3a4359ce3925c87b795a00e15e28240cb465f7451ac3e6be230a01cfdf.pdf"
         }
       ],
       "points_chauds": [],
