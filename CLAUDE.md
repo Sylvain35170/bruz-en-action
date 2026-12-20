@@ -223,6 +223,10 @@ jamais déclencher `flow.run_local_server()` sous launchd, cf. incident 6 j du 2
 ---
 
 ## Pièges connus
+### 2026-12-17 — Bruz en Action (revue de veille, récap, agent Presse)
+- **Actes Mégalis : relire le PDF entier.** 5 résumés de la sélection sur 13 retenus étaient faux (quote-part EPF prise pour celle de la Ville, avenant Plan B lu à l'envers, acompte pris pour la subvention, dérogation demandée présentée comme accordée). La dernière page est souvent scannée : le vote ne se lit qu'en OCR (`pdftoppm -r 300` + `tesseract -l eng`, pas de modèle `fra`). Des faits utiles sont hors sujet de l'acte (Sainte-Rose-de-Lima dans la convention MCE, responsable de PM vacant dans le tableau des effectifs).
+- **Google News renvoie 429 dès la 1re requête certains soirs** : pause de 2 s + un seul nouvel essai après 30 s par run (6f90030) ; attendre à chaque refus dépasserait le watchdog de 300 s.
+- **Questions aux élus et posts** : tenus dans le Google Sheet « Questions aux élus - Bruz en Action » (onglets « Questions » et « Posts », ce dernier créé le 17/12), alimentés à chaque récap. Une actu n'a qu'un lien source : un procès-verbal se publie comme actu à part.
 ### 2026-12-17 — Revue Mégalis : relire tout le PDF ; Google News 429 ; questions et posts dans le Drive
 - 5 résumés de la sélection sur 13 retenus étaient faux (qui paie, sens de la décision, acompte pris pour le total) malgré l'extrait PDF. **Relire chaque acte retenu en entier**, et parcourir aussi ceux qu'on rejette : des faits utiles sont hors de leur sujet (fin des repas pour Sainte-Rose-de-Lima dans la convention MCE, poste de responsable de PM vacant dans le tableau des effectifs).
 - Dernière page souvent scannée, donc vote invisible sans OCR : `pdftoppm -r 300 -png` + `tesseract -l eng` (modèle `fra` absent).
@@ -245,9 +249,3 @@ jamais déclencher `flow.run_local_server()` sous launchd, cf. incident 6 j du 2
 - **Un chiffre financier ne se publie que recoupé par une 2e source indépendante** (DGFiP `series_dgfip`, OFGL `series_ofgl`, CFU, ROB). `validate_data.validate_finances()` bloque désormais tout écart > 1 % entre DGFiP et OFGL sur la dette, et entre CFU et DGFiP/OFGL sur les grandes masses.
 - Les « charges de fonctionnement » DGFiP incluent les amortissements (ordre) et les « produits » les cessions : pour « recettes − dépenses = épargne », utiliser la série OFGL. L'équipement DGFiP inclut les subventions d'équipement versées (≠ OFGL en 2019/2021/2023).
 - CFE/CVAE des entreprises bruzoises (Safran compris) = Rennes Métropole (FPU), jamais la commune.
-
-### 2026-11-18 — Sélection coupée par le watchdog ; résumés Mégalis inventés
-- `agent_select` n'écrivait la queue et le registre qu'après TOUS les batches (~45 s par lot de 5) : 35 items dépassaient le watchdog de 300 s, tout était perdu et à refaire le lendemain. Corrigé (67b5429) : intégration + queue réécrite après chaque batch, plafond 600 s pour Sélection seule (`AGENT_TIMEOUT_OVERRIDES` dans `run_agents.py`).
-- Pour un acte Mégalis, Haiku ne recevait que le titre et la rubrique : il a présenté un avis de la Ville sur un PPRI comme « révisé par la Ville » et attribué à Rennes Métropole deux délibérations de la Ville, deux rejets décidés sur cette base. Corrigé (0d7a8da) : `agent_megalis.extrait_acte` passe ~1 800 caractères du PDF (`pdftotext`, autour de « délibéré », votes repérés par regex). L'OCR mélange les colonnes : un chiffre peut être mal rattaché (un 3 % d'élu pris pour « la majoration »). **Relire le PDF avant d'accepter une délibération portant un montant ou un vote.**
-- `review_proposals.match_dossier` rattache par mots-clés : refuge LPO et TEN classés en D03 (Finances) à cause des montants en €. À surveiller à chaque revue.
-- Une correction de texte se fait dans `actus.json` ET dans les copies de `dossiers.json` (par `source_url`).

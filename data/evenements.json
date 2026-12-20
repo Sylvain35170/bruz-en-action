@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-18",
+    "last_updated": "2026-12-19",
     "source": "Ville de Bruz, Grand Logis, Handisport, Les Trans"
   },
   "evenements": [
@@ -113,15 +113,6 @@
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie",
       "date_fin": "2026-11-27"
-    },
-    {
-      "id": "agenda-8296b8d1",
-      "titre": "Rencontre « Comment accompagner la fin de vie ? »",
-      "date": "2026-11-18",
-      "categorie": "Rencontre",
-      "lien": "https://www.ville-bruz.fr/agenda/rencontre-comment-accompagner-la-fin-de-vie/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
     },
     {
       "id": "agenda-3aa4052d",
