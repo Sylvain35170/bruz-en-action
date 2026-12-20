@@ -5,7 +5,7 @@ import SiteFooter from "../../../components/SiteFooter";
 
 const LOGO = "/logo.png";
 
-type Deliberation = { numero: string; titre: string; vote: string; detail: string; source_url?: string };
+type Deliberation = { numero: string; titre: string; vote: string; detail?: string; source_url?: string; detail_verifie?: boolean };
 type PointChaud = { sujet: string; tension: string; detail: string };
 type Source = { label: string; url: string };
 
@@ -47,6 +47,13 @@ const TENSION_STYLE: Record<string, { bg: string; border: string; color: string;
   structurelle: { bg: "#faf5ff", border: "#e9d5ff", color: "#4c1d95", icon: "🔵" },
   faible:       { bg: "#f0fdf4", border: "#bbf7d0", color: "#14532d", icon: "🟢" },
 };
+
+function voteStyle(vote: string) {
+  const v = vote.toLowerCase();
+  if (v.includes("contre")) return { background: "#fff7ed", color: "#c2410c", border: "1px solid #fed7aa" };
+  if (v.includes("unanim")) return { background: "#f0fdf4", color: "#15803d", border: "1px solid #bbf7d0" };
+  return { background: "#f8fafc", color: "#475569", border: "1px solid #e2e8f0" };
+}
 
 function formatDate(iso: string) {
   return new Date(iso).toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
@@ -169,6 +176,40 @@ export default async function SeancePage({ params }: { params: Promise<{ id: str
                   ))}
                 </ul>
               </section>
+            )}
+
+            {/* Délibérations — liste repliée. Le détail ne s'affiche que s'il a été écrit d'après
+                l'acte officiel (detail_verifie) : les autres viennent de transcriptions automatiques. */}
+            {deliberations.length > 0 && (
+              <details id="deliberations" style={{ marginBottom: 40, background: "#fff", border: "1px solid #e2e8f0", borderRadius: 12 }}>
+                <summary style={{ cursor: "pointer", padding: "16px 20px", fontSize: 16, fontWeight: 700, color: "#0E2F62" }}>
+                  Toutes les délibérations et leurs votes
+                </summary>
+                <ul style={{ margin: 0, padding: "0 20px 8px", listStyle: "none" }}>
+                  {deliberations.map((d, i) => (
+                    <li key={i} style={{ padding: "14px 0", borderTop: "1px solid #e2e8f0" }}>
+                      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: "6px 12px", flexWrap: "wrap" }}>
+                        <div style={{ flex: "1 1 260px", fontSize: 15, fontWeight: 600, lineHeight: 1.5, color: "#0f172a" }}>
+                          <span style={{ fontSize: 12, fontWeight: 700, color: "#64748b", marginRight: 8 }}>{d.numero}</span>
+                          {d.titre}
+                        </div>
+                        {d.vote && d.vote !== "—" && (
+                          <span style={{ ...voteStyle(d.vote), fontSize: 12, fontWeight: 700, padding: "3px 10px", borderRadius: 12, maxWidth: "100%" }}>{d.vote}</span>
+                        )}
+                      </div>
+                      {d.detail_verifie && d.detail && (
+                        <p style={{ margin: "6px 0 0", fontSize: 14, lineHeight: 1.65, color: "#475569" }}>{d.detail}</p>
+                      )}
+                      {d.source_url && (
+                        <a href={d.source_url} target="_blank" rel="noopener noreferrer" aria-label={`Acte officiel (PDF) : ${d.titre}`}
+                          style={{ display: "inline-block", marginTop: 6, fontSize: 13, color: "#2563eb" }}>
+                          Acte officiel (PDF) ↗
+                        </a>
+                      )}
+                    </li>
+                  ))}
+                </ul>
+              </details>
             )}
 
             {/* Pas encore de contenu */}
