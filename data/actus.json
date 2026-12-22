@@ -1,9 +1,19 @@
 {
   "meta": {
-    "last_updated": "2026-12-18",
+    "last_updated": "2026-12-22",
     "note": "Actus de suivi des promesses — une actu = un événement daté lié à une ou plusieurs promesses"
   },
   "actus": [
+    {
+      "id": "of-2968035a",
+      "titre": "Un repas de Noël et du Nouvel an dans ce restaurant pas comme les autres à Bruz",
+      "date": "2026-12-20",
+      "detail": "Les Petites Cantines, restaurant associatif et participatif bruzois, propose des repas de Noël et du Nouvel an dans le cadre des réveillons de la solidarité, soutenus par la Fondation de France. Cette initiative favorise les rencontres et la convivialité entre habitants de Bruz.",
+      "source_url": "https://www.ouest-france.fr/bretagne/bruz-35170/un-repas-de-noel-et-du-nouvel-an-dans-ce-restaurant-pas-comme-les-autres-a-bruz-6168b212-fa42-11f1-bbd0-6bb8f0abefa4",
+      "source_label": "Ouest-France",
+      "type": "presse",
+      "dossier": "D25"
+    },
     {
       "id": "of-36d2f552",
       "titre": "Bruz compte 19 856 habitants, 3e commune de Rennes Métropole",

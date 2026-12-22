@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-19",
+    "last_updated": "2026-12-22",
     "source": "Ville de Bruz, Grand Logis, Handisport, Les Trans"
   },
   "evenements": [
@@ -113,33 +113,6 @@
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie",
       "date_fin": "2026-11-27"
-    },
-    {
-      "id": "agenda-3aa4052d",
-      "titre": "Le super pouvoir des histoires",
-      "date": "2026-11-20",
-      "categorie": "Théâtre",
-      "lien": "https://www.ville-bruz.fr/agenda/le-super-pouvoir-des-histoires/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-3b7ca693",
-      "titre": "Théâtre d’improvisation",
-      "date": "2026-11-20",
-      "categorie": "Théâtre",
-      "lien": "https://www.ville-bruz.fr/agenda/theatre-dimprovisation/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-5e0f477f",
-      "titre": "Concert : Fille de Roche",
-      "date": "2026-11-21",
-      "categorie": "Concert",
-      "lien": "https://www.ville-bruz.fr/agenda/concert-fille-de-roche/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
     },
     {
       "id": "agenda-6e61ee33",
@@ -795,15 +768,6 @@
       "source": "agenda_mairie"
     },
     {
-      "id": "agenda-bacadcf4",
-      "titre": "P’tites oreilles, grandes questions",
-      "date": "2026-12-16",
-      "categorie": "Médiathèque",
-      "lien": "https://www.ville-bruz.fr/agenda/ptites-oreilles-grandes-questions-2/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
       "id": "agenda-a86ab142",
       "titre": "Randonnée pédestre",
       "date": "2026-12-16",
@@ -863,15 +827,6 @@
       "date": "2026-12-18",
       "categorie": "Braderie",
       "lien": "https://www.ville-bruz.fr/agenda/marche-de-noel-albia-cafe/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-364494fe",
-      "titre": "Histoires au creux des bras",
-      "date": "2026-12-19",
-      "categorie": "Médiathèque",
-      "lien": "https://www.ville-bruz.fr/agenda/histoires-au-creux-des-bras-3/",
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie"
     },
@@ -940,6 +895,15 @@
       "source": "agenda_mairie"
     },
     {
+      "id": "agenda-b002f9c7",
+      "titre": "Repas de Noël",
+      "date": "2026-12-24",
+      "categorie": "Atelier",
+      "lien": "https://www.ville-bruz.fr/agenda/repas-de-noel-2/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
       "id": "agenda-ce4ca46e",
       "titre": "Crok’histoires",
       "date": "2026-12-30",
@@ -994,6 +958,24 @@
       "source": "agenda_mairie"
     },
     {
+      "id": "agenda-25b126c7",
+      "titre": "Baleines et papillons : des animaux au milieu de l’océan",
+      "date": "2027-01-06",
+      "categorie": "Famille",
+      "lien": "https://www.ville-bruz.fr/agenda/baleines-et-papillons-des-animaux-au-milieu-de-locean/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-1d421f3b",
+      "titre": "Atelier musical parent/enfant : Je découvre les instruments de musique",
+      "date": "2027-01-06",
+      "categorie": "Famille",
+      "lien": "https://www.ville-bruz.fr/agenda/atelier-musical-parent-enfant-je-decouvre-les-instruments-de-musique/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
       "id": "agenda-2f4f90fe",
       "titre": "Activité physique adaptée pour sénior",
       "date": "2027-01-07",
@@ -1023,6 +1005,15 @@
       "date_fin": "2027-01-09"
     },
     {
+      "id": "agenda-9428d639",
+      "titre": "Soirée karaoké",
+      "date": "2027-01-08",
+      "categorie": "Association",
+      "lien": "https://www.ville-bruz.fr/agenda/soiree-karaoke/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
       "id": "agenda-e24c710a",
       "titre": "Repair Café",
       "date": "2027-01-09",
@@ -1050,6 +1041,15 @@
       "source": "agenda_mairie"
     },
     {
+      "id": "agenda-7597151a",
+      "titre": "Troc aux plants",
+      "date": "2027-01-09",
+      "categorie": "Association",
+      "lien": "https://www.ville-bruz.fr/agenda/troc-aux-plants/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
       "id": "agenda-59f07c10",
       "titre": "Théâtre : « Le fil à la patte »",
       "date": "2027-01-10",
@@ -1064,6 +1064,15 @@
       "date": "2027-01-11",
       "categorie": "Atelier",
       "lien": "https://www.ville-bruz.fr/agenda/atelier-dexpression-ecrite-et-orale-2/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-bacadcf4",
+      "titre": "P’tites oreilles, grandes questions",
+      "date": "2027-01-13",
+      "categorie": "Médiathèque",
+      "lien": "https://www.ville-bruz.fr/agenda/ptites-oreilles-grandes-questions-2/",
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie"
     },
@@ -1100,6 +1109,15 @@
       "date": "2027-01-16",
       "categorie": "Rencontre",
       "lien": "https://www.ville-bruz.fr/agenda/accueil-des-nouveaux-habitants/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-2b945342",
+      "titre": "Histoires au creux des bras",
+      "date": "2027-01-16",
+      "categorie": "Médiathèque",
+      "lien": "https://www.ville-bruz.fr/agenda/histoires-au-creux-des-bras-2/",
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie"
     },
@@ -1186,6 +1204,15 @@
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie",
       "date_fin": "2027-01-30"
+    },
+    {
+      "id": "agenda-fbd1d750",
+      "titre": "Coup de pouce informatique",
+      "date": "2027-01-23",
+      "categorie": "Atelier",
+      "lien": "https://www.ville-bruz.fr/agenda/coup-de-pouce-informatique/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
     },
     {
       "id": "agenda-c273c22e",
@@ -1359,11 +1386,29 @@
       "source": "agenda_mairie"
     },
     {
+      "id": "agenda-8cd9e3ab",
+      "titre": "Rencontre avec Vincent Message",
+      "date": "2027-02-02",
+      "categorie": "Rencontre",
+      "lien": "https://www.ville-bruz.fr/agenda/rencontre-avec-vincent-message/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
       "id": "agenda-a942373a",
       "titre": "Le Salon de l’Etudiant formations et recrutement en alternance",
       "date": "2027-02-06",
       "categorie": "Enfance - jeunesse",
       "lien": "https://www.ville-bruz.fr/agenda/le-salon-de-letudiant-formations-et-recrutement-en-alternance/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-6e547a8e",
+      "titre": "Coup de pouce informatique",
+      "date": "2027-02-06",
+      "categorie": "Atelier",
+      "lien": "https://www.ville-bruz.fr/agenda/coup-de-pouce-informatique-3/",
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie"
     },
@@ -1382,6 +1427,24 @@
       "date": "2027-02-12",
       "categorie": "Danse",
       "lien": "https://www.ville-bruz.fr/agenda/affranchies/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-364494fe",
+      "titre": "Histoires au creux des bras",
+      "date": "2027-02-13",
+      "categorie": "Médiathèque",
+      "lien": "https://www.ville-bruz.fr/agenda/histoires-au-creux-des-bras-3/",
+      "lien_label": "Agenda Ville de Bruz",
+      "source": "agenda_mairie"
+    },
+    {
+      "id": "agenda-8ed4a174",
+      "titre": "Coup de pouce informatique",
+      "date": "2027-03-06",
+      "categorie": "Atelier",
+      "lien": "https://www.ville-bruz.fr/agenda/coup-de-pouce-informatique-2/",
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie"
     },

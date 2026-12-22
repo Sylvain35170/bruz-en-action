@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-18",
+    "last_updated": "2026-12-22",
     "version": "3.0"
   },
   "dossiers": [
@@ -1941,6 +1941,13 @@
         },
         {
           "date": "2025-06-02",
+          "titre": "Charte participation citoyenne, SIM Rif Sud, piscine de la Conterie et aménagement plaine Yann Fanch Kemener",
+          "detail": "Charte 'participation citoyenne' (ex-voisins vigilants) actualisée à l'unanimité, pilotée par la gendarmerie | Participation au SIM Rif Sud portée à 395 875€ (+30% en 3 ans), suite au désengagement du Département | Participation à la piscine de la Conterie : 389 434,50€, hausse de 135% en 5 ans…",
+          "source_url": "https://data.megalis.bretagne.bzh/?siren=213500473",
+          "source_label": "Mégalis — Délibérations officielles de la Ville de Bruz"
+        },
+        {
+          "date": "2025-06-02",
           "titre": "Charte participation citoyenne, SIM Rif Sud, piscine de la Contrie et aménagement plaine Yann Fanch Kemener",
           "detail": "Charte 'participation citoyenne' (ex-voisins vigilants) actualisée à l'unanimité, pilotée par la gendarmerie | Participation au SIM Rif Sud portée à 395 875€ (+30% en 3 ans), suite au désengagement du Département | Participation à la piscine de la Contrie : 389 434,50€, hausse de 135% en 5 ans — ado",
           "source_url": "https://youtu.be/lik0KmeQ16A",
@@ -3601,7 +3608,7 @@
       "categorie": "Solidarité",
       "statut": "en_cours",
       "featured": true,
-      "last_activity": "2026-12-18",
+      "last_activity": "2026-12-20",
       "date_ouverture": "2026-09-07",
       "chapeau": "Bruz a franchi les 20 000 habitants et grandit de 1,3 % par an. La commune est jeune — 17,7 % de moins de 15 ans — et vieillit en même temps : 15,6 % de 65 ans et plus, et 44 % des ménages vivent seuls. Le programme municipal 2026-2032 y consacre un pilier entier, « Accompagner tous les âges de la vie et garantir l'accès aux services » : cinq engagements, du guichet unique France Services à l'accessibilité des bâtiments publics. Ce dossier suit ce qui se met en place pour toutes les générations — et ce qui reste au stade de l'intention.",
       "ce_quon_sait": [
@@ -3643,6 +3650,11 @@
         }
       ],
       "decisions": [
+        {
+          "date": "2026-03-09",
+          "description": "Les Petites Cantines reçoivent une subvention de fonctionnement de 3 000 € en 2026, comme en 2025, et signent une convention de partenariat avec le service jeunesse pour des repas participatifs et intergénérationnels. Les deux délibérations (26-03-25 et 26-03-20) ont été votées à l'unanimité par le conseil de la mandature précédente, élus de l'actuelle majorité compris. La subvention 2027 dira si ce soutien est reconduit.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1046318/4de781876847412100f8ff5a768b251158a84b7afbbc37f37ee4f3e8ab479492.pdf"
+        },
         {
           "date": "2026-10-05",
           "description": "Première édition de la Semaine Bleue à Bruz, du 5 au 11 octobre 2026, sur le thème national « Relions tous les âges dans des territoires engagés » : ateliers, café, concert, balade et un livre intergénérationnel remis le 11 octobre avec le Crédit Agricole 35.",
@@ -3690,6 +3702,13 @@
         }
       ],
       "actus_recentes": [
+        {
+          "date": "2026-12-20",
+          "titre": "Un repas de Noël et du Nouvel an dans ce restaurant pas comme les autres à Bruz",
+          "detail": "Les Petites Cantines, restaurant associatif et participatif bruzois, propose des repas de Noël et du Nouvel an dans le cadre des réveillons de la solidarité, soutenus par la Fondation de France. Cette initiative favorise les rencontres et la convivialité entre habitants de Bruz.",
+          "source_url": "https://www.ouest-france.fr/bretagne/bruz-35170/un-repas-de-noel-et-du-nouvel-an-dans-ce-restaurant-pas-comme-les-autres-a-bruz-6168b212-fa42-11f1-bbd0-6bb8f0abefa4",
+          "source_label": "Ouest-France"
+        },
         {
           "date": "2026-12-18",
           "titre": "Bruz compte 19 856 habitants, 3e commune de Rennes Métropole",
