@@ -1,9 +1,19 @@
 {
   "meta": {
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-24",
     "note": "Actus de suivi des promesses — une actu = un événement daté lié à une ou plusieurs promesses"
   },
   "actus": [
+    {
+      "id": "of-021ceae0",
+      "titre": "2026, une année de nouveaux itinéraires cyclables à Bruz",
+      "date": "2026-12-23",
+      "detail": "Rennes Métropole a réalisé plusieurs liaisons cette année : le Réseau express vélo vers Rennes, avec une passerelle de 50 mètres au-dessus de la route Rennes-Redon, la piste de 4,9 km entre Bruz et Laillé, et un raccordement au Callouët vers la ligne Chartres-de-Bretagne–Rennes. Le premier tronçon du boulevard Pasteur a été livré à l'automne. Pour 2027, l'élu délégué aux mobilités, Patrick Roullé, cite en priorité la connexion des pistes au futur pôle d'échange de la gare.",
+      "source_url": "https://www.ouest-france.fr/bretagne/bruz-35170/en-2026-des-itineraires-cyclables-majeurs-ont-ete-realises-a-bruz-5cfb28fa-fbb8-11f1-9174-017bc1fb2c8f",
+      "source_label": "Ouest-France",
+      "type": "presse",
+      "dossier": "D05"
+    },
     {
       "id": "of-2968035a",
       "titre": "Un repas de Noël et du Nouvel an dans ce restaurant pas comme les autres à Bruz",

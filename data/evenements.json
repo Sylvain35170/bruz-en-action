@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-23",
     "source": "Ville de Bruz, Grand Logis, Handisport, Les Trans"
   },
   "evenements": [
@@ -113,15 +113,6 @@
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie",
       "date_fin": "2026-11-27"
-    },
-    {
-      "id": "agenda-6e61ee33",
-      "titre": "Découverte et pratique du Qi Gong Idogo",
-      "date": "2026-11-22",
-      "categorie": "Sport",
-      "lien": "https://www.ville-bruz.fr/agenda/decouverte-et-pratique-du-qi-gong-idogo/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
     },
     {
       "id": "agenda-9e87a849",

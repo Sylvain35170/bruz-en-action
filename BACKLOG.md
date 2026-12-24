@@ -24,7 +24,6 @@
 - [ ] **Flash cards pour les réseaux sociaux** — format et outil à définir (extraction depuis les dossiers et `/statistiques`).
 
 ## 🟠 Prioritaire — Fonctionnalités
-- [ ] **Question aux élus pour le prochain récap** : la cuisine centrale cessera de servir l'école Sainte-Rose-de-Lima à la rentrée 2027 (mentionné en passant dans la convention MCE du CM du 14/12). Pourquoi, et qui prendra le relais ?
 
 - [ ] **Statuts de promesses à réexaminer avec le maire** (alimente l'audit ⏸ plus bas) : **P3 #33 « repas annuel des aînés »** passée `en_cours` le 26/10 (repas CCAS du 18/10, complet) — reste à établir si c'est une création du mandat ou une tradition antérieure, et à constater le rythme annuel avant `tenu`. **P4 #34 « sécurité aux abords de toutes les écoles »** : une offre d'emploi d'agent de sécurité est ouverte (limite 30/09), mais le périmètre couvert n'est pas public.
 - [ ] **Promesses mises à jour le 12/11 d'après la tribune de la majorité (Bruz Mag n°262) — à confirmer par un acte** : M1 trambus (terminus « positionné » à la gare, aucune décision Rennes Métropole), EC1 (végétalisation place Joly, lien avec les travaux de la semaine 864 non établi), S3 vidéoprotection (audit seulement), SC1 boulodrome (aucune délibération). À relire : **P6 piscine de la Conterie** (tribune coupée en bas de page, non lue) et **U4** à recouper avec le « marché rénovation thermique » du CM du 12/10.
