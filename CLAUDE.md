@@ -223,6 +223,11 @@ jamais déclencher `flow.run_local_server()` sous launchd, cf. incident 6 j du 2
 ---
 
 ## Pièges connus
+### 2026-12-24 — Correction en attente, effectifs, échanges avec les élus
+- **La veille publie tout ce qui est modifié dans `data/`** (`git_commit_push` : `git add data/`, commit, push). Ne jamais y laisser une correction non validée : la garder en patch hors du dépôt, puis `git apply` au moment de publier.
+- **Vérifier un effectif en additionnant son détail** (D07 : 8 agents annoncés, 9 listés). Séparer les policiers des autres agents et dire si le responsable est compté.
+- **Trames et brouillons internes ne se transmettent pas aux élus** : préparer une version courte (sujet, questions, faits à vérifier). Un propos d'élu se confirme par un document avant publication.
+
 ### 2026-12-17 — Bruz en Action (revue de veille, récap, agent Presse)
 - **Actes Mégalis : relire le PDF entier.** 5 résumés de la sélection sur 13 retenus étaient faux (quote-part EPF prise pour celle de la Ville, avenant Plan B lu à l'envers, acompte pris pour la subvention, dérogation demandée présentée comme accordée). La dernière page est souvent scannée : le vote ne se lit qu'en OCR (`pdftoppm -r 300` + `tesseract -l eng`, pas de modèle `fra`). Des faits utiles sont hors sujet de l'acte (Sainte-Rose-de-Lima dans la convention MCE, responsable de PM vacant dans le tableau des effectifs).
 - **Google News renvoie 429 dès la 1re requête certains soirs** : pause de 2 s + un seul nouvel essai après 30 s par run (6f90030) ; attendre à chaque refus dépasserait le watchdog de 300 s.
