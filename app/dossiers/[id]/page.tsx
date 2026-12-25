@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import dossiersData from "../../../data/dossiers.json";
+import metropoleData from "../../../data/metropole.json";
 import metaData from "../../../data/meta.json";
 import bruzData from "../../../data/bruz.json";
 import NavBar from "../../../components/NavBar";
@@ -182,7 +183,15 @@ export default async function DossierPage({ params }: { params: Promise<{ id: st
 
   const { association, contact } = metaData;
   const hasHelloAsso = Boolean(contact.hello_asso_url);
-  const autresDossiers = dossiersData.dossiers.filter(d => d.id !== id).slice(0, 5);
+  // dossiers_lies : ids de dossiers communaux (Dxx) ou métropolitains (Mxx)
+  const idsLies: string[] = dossier.dossiers_lies ?? [];
+  const dossiersLies = idsLies.flatMap(lie => {
+    const commune = dossiersData.dossiers.find(d => d.id === lie);
+    if (commune) return [{ id: lie, titre: commune.titre, note: commune.categorie, href: `/dossiers/${lie}` }];
+    const metropole = metropoleData.dossiers.find(d => d.id === lie);
+    return metropole ? [{ id: lie, titre: metropole.titre, note: "Rennes Métropole", href: `/metropole/${lie}` }] : [];
+  });
+  const autresDossiers = dossiersData.dossiers.filter(d => d.id !== id && !idsLies.includes(d.id)).slice(0, 5);
 
   const ceQuOnSait: string[] = dossier.ce_quon_sait ?? [];
   const quiDecide: { nom: string; role: string; niveau?: string }[] = dossier.qui_decide ?? [];
@@ -565,6 +574,23 @@ export default async function DossierPage({ params }: { params: Promise<{ id: st
                 <a href="https://www.youtube.com/playlist?list=PLnSe2hJFinqpupninWlKBHSmzmwLW-8i7" target="_blank" rel="noopener noreferrer" style={{ fontSize: 13, color: "#2563eb" }}>CMs audio YouTube ↗</a>
               </div>
             </div>
+
+            {/* Dossiers liés */}
+            {dossiersLies.length > 0 && (
+              <div style={{ background: "#fff", border: "1px solid #e2e8f0", borderRadius: 12, padding: "16px 20px" }}>
+                <h3 style={{ margin: "0 0 12px", fontSize: 12, fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.06em", color: "#64748b" }}>
+                  Dossiers liés
+                </h3>
+                <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+                  {dossiersLies.map(d => (
+                    <a key={d.id} href={d.href} style={{ fontSize: 13, textDecoration: "none", lineHeight: 1.4 }}>
+                      <span style={{ fontWeight: 600, color: "#2563eb", display: "block" }}>{d.titre}</span>
+                      <span style={{ color: "#64748b", fontSize: 11 }}>{d.id} · {d.note}</span>
+                    </a>
+                  ))}
+                </div>
+              </div>
+            )}
 
             {/* Autres dossiers */}
             {autresDossiers.length > 0 && (

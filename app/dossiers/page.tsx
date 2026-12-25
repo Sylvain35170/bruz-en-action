@@ -2,6 +2,7 @@ import dossiersData from "../../data/dossiers.json";
 import metaData from "../../data/meta.json";
 import NavBar from "../../components/NavBar";
 import SiteFooter from "../../components/SiteFooter";
+import DossiersFiltrables from "../../components/DossiersFiltrables";
 import { CATEGORIE_COLOR } from "../../lib/categories";
 import { isDossierEnConstruction } from "../utils";
 
@@ -44,8 +45,6 @@ export default function DossiersPage() {
     return bd.localeCompare(ad);
   });
 
-  const categories = Array.from(new Set(dossiers.map(d => d.categorie)));
-
   return (
     <div style={{ minHeight: "100vh", display: "flex", flexDirection: "column", background: "var(--surface-page, #f9fafb)" }}>
 
@@ -56,9 +55,8 @@ export default function DossiersPage() {
         </div>
       </header>
 
-      {/* Hero */}
-      <section style={{ background: "linear-gradient(135deg, #0E2F62 0%, #1A4177 100%)", color: "#fff", paddingBottom: 48 }}>
-        <div style={{ maxWidth: 1120, margin: "0 auto", padding: "40px 24px 0" }}>
+      <DossiersFiltrables
+        intro={<>
           <span style={{ fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.1em", color: "rgba(255,255,255,0.45)" }}>
             Enquêtes &amp; analyses
           </span>
@@ -66,28 +64,10 @@ export default function DossiersPage() {
             Tous les dossiers
           </h1>
           <p style={{ fontSize: 17, color: "rgba(255,255,255,0.72)", maxWidth: 620, margin: "0 0 24px", lineHeight: 1.7 }}>
-            {dossiers.length} dossiers thématiques — sources vérifiables uniquement, mis à jour en continu selon l&apos;actualité municipale.
+            {dossiers.length}{" "}dossiers thématiques — sources vérifiables uniquement, mis à jour en continu selon l&apos;actualité municipale.
           </p>
-          {/* Filtres catégories */}
-          <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
-            {categories.map(cat => (
-              <span key={cat} style={{
-                padding: "4px 12px", borderRadius: 999,
-                background: "rgba(255,255,255,0.1)", border: "1px solid rgba(255,255,255,0.2)",
-                color: "rgba(255,255,255,0.8)", fontSize: 12, fontWeight: 600,
-              }}>
-                {cat} · {dossiers.filter(d => d.categorie === cat).length}
-              </span>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Grille */}
-      <main style={{ flex: 1 }}>
-        <div style={{ maxWidth: 1120, margin: "0 auto", padding: "48px 24px" }}>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(340px, 100%), 1fr))", gap: 24 }}>
-            {sorted.map(d => {
+        </>}
+        items={sorted.map(d => {
               const newsCount = d.actus_recentes?.length ?? 0;
               const catColor = CATEGORIE_COLOR[d.categorie] ?? "#64748b";
               const href = d.lien_externe ?? `/dossiers/${d.id}`;
@@ -97,7 +77,7 @@ export default function DossiersPage() {
                 ? new Date(lastActu.date).toLocaleDateString("fr-FR", { day: "numeric", month: "short" })
                 : null;
 
-              return (
+              return { id: d.id, categorie: d.categorie, carte: (
                 <a key={d.id} href={href} style={{ textDecoration: "none", display: "flex", flexDirection: "column" }}>
                   <div style={{
                     border: "1px solid #e2e8f0", borderRadius: 14, overflow: "hidden",
@@ -196,16 +176,14 @@ export default function DossiersPage() {
                     </div>
                   </div>
                 </a>
-              );
+              ) };
             })}
-          </div>
-
-          {/* Note bas de page */}
+        note={
           <p style={{ marginTop: 40, fontSize: 12, color: "#94a3b8", textAlign: "center" }}>
             Les dossiers marqués <strong style={{ color: "var(--brand-accent, #E8A040)" }}>● Actif</strong> remontent automatiquement en tête selon les dernières actualités collectées.
           </p>
-        </div>
-      </main>
+        }
+      />
 
       {/* Footer */}
       <SiteFooter />
