@@ -25,6 +25,7 @@
 
 ## 🟠 Prioritaire — Fonctionnalités
 
+- [ ] **Référencement Google** — fichier de validation Search Console en ligne le 25/12 (`public/googlece0bfba273bce1d4.html`, ne pas supprimer). Reste côté Search Console : valider, envoyer `sitemap.xml`, demander l'indexation de l'accueil et des dossiers phares ; puis obtenir des liens vers le site (HelloAsso, Facebook, Instagram, annuaire de la mairie).
 - [ ] **Statuts de promesses à réexaminer avec le maire** (alimente l'audit ⏸ plus bas) : **P3 #33 « repas annuel des aînés »** passée `en_cours` le 26/10 (repas CCAS du 18/10, complet) — reste à établir si c'est une création du mandat ou une tradition antérieure, et à constater le rythme annuel avant `tenu`. **P4 #34 « sécurité aux abords de toutes les écoles »** : une offre d'emploi d'agent de sécurité est ouverte (limite 30/09), mais le périmètre couvert n'est pas public.
 - [ ] **Promesses mises à jour le 12/11 d'après la tribune de la majorité (Bruz Mag n°262) — à confirmer par un acte** : M1 trambus (terminus « positionné » à la gare, aucune décision Rennes Métropole), EC1 (végétalisation place Joly, lien avec les travaux de la semaine 864 non établi), S3 vidéoprotection (audit seulement), SC1 boulodrome (aucune délibération). À relire : **P6 piscine de la Conterie** (tribune coupée en bas de page, non lue) et **U4** à recouper avec le « marché rénovation thermique » du CM du 12/10.
 - [ ] **Parole des élus** — enrichir `data/elus.json` au fil du mandat
@@ -51,6 +52,8 @@
 
 ## 🟡 À faire — Dossiers à instruire
 
+- [ ] **Programmes immobiliers de Ker Lann (D20)** — Patrick en a évoqué deux (25/12), à identifier avec lui. Candidats : My Campus (Bouygues, déjà dans D20 ; 75 logements sociaux Néotoa en plus selon PSS-archi) et Kleezi (Lamotte, 35 rue Louis-Blériot, 87 ou 90 logements, livraison T2 2029, absent du site). Vérifier dans le registre ADS avant de publier.
+- [ ] **D12 — actus hors sujet** : trois des quatre `actus_recentes` ne parlent pas du city stade (départ du DGS, délégations des élus, parcours sportifs) ; les retirer et voir pourquoi `agent_dossiers` les y range (mots-clés « gymnase », « équipements sportifs » ?).
 - [ ] **Ker Lann (M08)** : retrouver le vote du Conseil métropolitain du 05/02/2026 et confirmer la fin de Terre & Toit (seule source : Ouest-France, résumé)
 - [ ] **PPRI (D27)** : annexe des demandes de Bruz et carte des zones à trouver ; webinaire préfecture le 07/01/2027, enquête publique début 2027
 - [ ] **Incinérateur (M03)** : date de remise en service et taux de TEOM 2027 à suivre

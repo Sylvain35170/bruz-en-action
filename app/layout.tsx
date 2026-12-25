@@ -8,6 +8,9 @@ const publicSans = Public_Sans({ subsets: ["latin"], variable: "--font-public-sa
 const jetbrainsMono = JetBrains_Mono({ subsets: ["latin"], weight: ["500", "600", "700"], variable: "--font-jetbrains-mono" });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://bruzenaction.fr"),
+  // « ./ » : chaque page se déclare elle-même comme adresse de référence (évite le doublon /page et /page.html)
+  alternates: { canonical: "./" },
   title: "Bruz en Action — Suivi des engagements municipaux",
   description: "Veille citoyenne sur les promesses du mandat 2026-2032 — Bruz (35)",
   openGraph: {
