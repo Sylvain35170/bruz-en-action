@@ -43,7 +43,7 @@ export default function CartePage() {
             Bruz en carte — projets, quartiers &amp; chantiers
           </h1>
           <p style={{ fontSize: 16, color: "rgba(255,255,255,0.72)", maxWidth: 640, margin: 0, lineHeight: 1.7 }}>
-            Visualisation des zones de projet actives sur la commune : ZAC Multisites (1 700 logements à horizon 2040), corridor Trambus T4 et chantiers de voirie en cours.
+            Visualisation des zones de projet actives sur la commune : ZAC Multisites (environ 1 700 logements), corridor Trambus T4 et chantiers de voirie en cours.
             Tous les tracés sont <strong style={{ color: "#fff" }}>indicatifs</strong> — sources mairie et Rennes Métropole.
           </p>
         </div>
@@ -81,7 +81,7 @@ export default function CartePage() {
           <div style={{ background: "var(--surface-card, #fff)", border: "1px solid #e2e8f0", borderRadius: 12, padding: 24, borderTop: "3px solid #E8A040" }}>
             <h2 style={{ margin: "0 0 8px", fontSize: 16, fontWeight: 700, color: "#0f172a" }}>ZAC Multisites</h2>
             <p style={{ margin: "0 0 12px", fontSize: 13, color: "#64748b", lineHeight: 1.6 }}>
-              Projet d'aménagement phare du mandat : 6 secteurs distribués sur la commune pour accueillir ~1 700 logements neufs à l'horizon 2040. Un enjeu clé pour la croissance de Bruz.
+              Projet d'aménagement phare du mandat : 6 secteurs distribués sur la commune pour accueillir ~1 700 logements neufs. Un enjeu clé pour la croissance de Bruz.
             </p>
             <ul style={{ margin: 0, padding: "0 0 0 1.2em", fontSize: 13, color: "#475569", display: "flex", flexDirection: "column", gap: 4 }}>
               <li>6 secteurs — périmètres validés en CM</li>

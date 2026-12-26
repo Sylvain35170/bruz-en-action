@@ -85,7 +85,7 @@
       "2017": 8316,
       "2023": 9301
     },
-    "note": "+2 004 résidences principales en 11 ans (2012→2023). La ZAC Multisites prévoit +1 700 logements supplémentaires d'ici 2035."
+    "note": "+2 004 résidences principales en 11 ans (2012→2023). La ZAC Multisites prévoit environ 1 700 logements supplémentaires, sur une quinzaine d'années."
   },
   "emploi_revenus": {
     "annee_reference": 2023,
@@ -228,7 +228,8 @@
   "urbanisme": {
     "zac_multisites": {
       "logements_prevus": 1700,
-      "horizon": "2035",
+      "horizon": "une quinzaine d'années",
+      "note_horizon": "Ouest-France, décembre 2026. La délibération de création (15/12/2025) ne fixe pas de date de fin ; 2035 est l'horizon du plan guide de la commune.",
       "date_creation_officielle": "2025-12",
       "description": "ZAC répartie sur six secteurs de la commune. Ker Lann n'en fait pas partie : c'est une ZAC distincte, pilotée par Rennes Métropole",
       "impact_scolaire_estime": "~850 enfants scolarisables supplémentaires (base 0,5 enfant/logement)"
@@ -294,22 +295,49 @@
     }
   },
   "securite": {
-    "note_methodologie": "Faits constatés = plaintes enregistrées par la gendarmerie de Bruz, pas les crimes commis. Source primaire : statistiques police/gendarmerie nationales publiées sur data.gouv.fr",
-    "faits_constates_2024": {
-      "source": "bien-dans-ma-ville.fr d'après statistiques police/gendarmerie 2024 — https://www.bien-dans-ma-ville.fr/bruz-35047/",
-      "violences_physiques_et_sexuelles": 124,
-      "cambriolages": 68,
-      "vols_et_degradations": 477,
-      "stupefiants": 498
-    },
-    "analyse_vs_references_nationales": {
-      "source": "bien-dans-ma-ville.fr — comparaison aux seuils nationaux 2024",
-      "violences_physiques": "Nettement inférieur aux seuils nationaux",
-      "cambriolages": "Au-dessus des références nationales",
-      "stupefiants": "Au-dessus des niveaux nationaux de référence",
-      "vols_petite_delinquance": "Au-dessus de la moyenne nationale"
-    },
-    "a_verifier": "Chiffres bruts à croiser avec data.gouv.fr (base communale délinquance) pour validation et évolution sur plusieurs années"
+    "note_methodologie": "Faits enregistrés par la police et la gendarmerie, pas l'ensemble des faits commis. Une hausse peut venir d'une activité de contrôle plus forte, comme pour l'usage de stupéfiants.",
+    "faits_enregistres_2025": {
+      "source": "SSMSI, ministère de l'Intérieur — base communale, édition juillet 2026",
+      "source_url": "https://www.data.gouv.fr/fr/datasets/bases-statistiques-communale-departementale-et-regionale-de-la-delinquance-enregistree-par-la-police-et-la-gendarmerie-nationales/",
+      "annee": 2025,
+      "indicateurs": [
+        {
+          "label": "Usage de stupéfiants",
+          "valeur": 255,
+          "valeur_2024": 128
+        },
+        {
+          "label": "Vols sans violence contre des personnes",
+          "valeur": 136,
+          "valeur_2024": 152
+        },
+        {
+          "label": "Escroqueries",
+          "valeur": 116,
+          "valeur_2024": 142
+        },
+        {
+          "label": "Destructions et dégradations",
+          "valeur": 111,
+          "valeur_2024": 144
+        },
+        {
+          "label": "Cambriolages de logement",
+          "valeur": 68,
+          "valeur_2024": 53
+        },
+        {
+          "label": "Violences physiques intrafamiliales",
+          "valeur": 53,
+          "valeur_2024": 70
+        },
+        {
+          "label": "Violences physiques hors cadre familial",
+          "valeur": 41,
+          "valeur_2024": 65
+        }
+      ]
+    }
   },
   "finances_communales": {
     "taxe_fonciere_batie_taux": "45,34 %",
@@ -1324,28 +1352,28 @@
         "label": "Cambriolages de logement (2025)",
         "valeur": "68",
         "source": "SSMSI, ministère de l'Intérieur",
-        "source_url": "https://www.data.gouv.fr/fr/datasets/crimes-et-delits-enregistres-par-les-services-de-gendarmerie-et-de-police-depuis-2012/",
+        "source_url": "https://www.data.gouv.fr/fr/datasets/bases-statistiques-communale-departementale-et-regionale-de-la-delinquance-enregistree-par-la-police-et-la-gendarmerie-nationales/",
         "annee": 2025
       },
       {
         "label": "Destructions et dégradations (2025)",
-        "valeur": "109",
+        "valeur": "111",
         "source": "SSMSI, ministère de l'Intérieur",
-        "source_url": "https://www.data.gouv.fr/fr/datasets/crimes-et-delits-enregistres-par-les-services-de-gendarmerie-et-de-police-depuis-2012/",
+        "source_url": "https://www.data.gouv.fr/fr/datasets/bases-statistiques-communale-departementale-et-regionale-de-la-delinquance-enregistree-par-la-police-et-la-gendarmerie-nationales/",
         "annee": 2025
       },
       {
         "label": "Violences physiques hors cadre familial (2025)",
-        "valeur": "43",
+        "valeur": "41",
         "source": "SSMSI, ministère de l'Intérieur",
-        "source_url": "https://www.data.gouv.fr/fr/datasets/crimes-et-delits-enregistres-par-les-services-de-gendarmerie-et-de-police-depuis-2012/",
+        "source_url": "https://www.data.gouv.fr/fr/datasets/bases-statistiques-communale-departementale-et-regionale-de-la-delinquance-enregistree-par-la-police-et-la-gendarmerie-nationales/",
         "annee": 2025
       },
       {
         "label": "Usage de stupéfiants (2025)",
-        "valeur": "254",
+        "valeur": "255",
         "source": "SSMSI, ministère de l'Intérieur",
-        "source_url": "https://www.data.gouv.fr/fr/datasets/crimes-et-delits-enregistres-par-les-services-de-gendarmerie-et-de-police-depuis-2012/",
+        "source_url": "https://www.data.gouv.fr/fr/datasets/bases-statistiques-communale-departementale-et-regionale-de-la-delinquance-enregistree-par-la-police-et-la-gendarmerie-nationales/",
         "annee": 2025
       }
     ],

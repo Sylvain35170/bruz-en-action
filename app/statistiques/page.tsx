@@ -113,12 +113,6 @@ export default function StatistiquesPage() {
 
   const sante = bruz.sante;
   const secu = bruz.securite;
-  const analyses: Record<string, string> = {
-    "Violences physiques et sexuelles": secu.analyse_vs_references_nationales.violences_physiques,
-    Cambriolages: secu.analyse_vs_references_nationales.cambriolages,
-    "Vols et dégradations": secu.analyse_vs_references_nationales.vols_petite_delinquance,
-    Stupéfiants: secu.analyse_vs_references_nationales.stupefiants,
-  };
 
   return (
     <div style={{ minHeight: "100vh", display: "flex", flexDirection: "column", fontFamily: "var(--font-sans, system-ui)", background: "#f8fafc" }}>
@@ -384,17 +378,12 @@ export default function StatistiquesPage() {
           <SectionTitle emoji="🚔">Sécurité</SectionTitle>
           <CommentLire>{secu.note_methodologie}</CommentLire>
           <HBarList
-            titre="Faits constatés à Bruz en 2024"
-            sousTitre="Le niveau relatif compte plus que le chiffre brut : la comparaison aux références nationales figure sous chaque barre."
-            items={[
-              { label: "Stupéfiants", valeur: secu.faits_constates_2024.stupefiants, note: analyses["Stupéfiants"] },
-              { label: "Vols et dégradations", valeur: secu.faits_constates_2024.vols_et_degradations, note: analyses["Vols et dégradations"] },
-              { label: "Violences physiques et sexuelles", valeur: secu.faits_constates_2024.violences_physiques_et_sexuelles, note: analyses["Violences physiques et sexuelles"] },
-              { label: "Cambriolages", valeur: secu.faits_constates_2024.cambriolages, note: analyses["Cambriolages"] },
-            ]}
-            source={secu.faits_constates_2024.source.split(" — ")[0]}
-            annee={2024}
-            sourceUrl="https://www.bien-dans-ma-ville.fr/bruz-35047/"
+            titre="Faits enregistrés à Bruz en 2025"
+            sousTitre="Le chiffre de 2024 figure sous chaque barre. Usage de stupéfiants : 245 des 255 mises en cause de 2025 sont des amendes forfaitaires, contre 97 en 2024."
+            items={secu.faits_enregistres_2025.indicateurs.map(f => ({ label: f.label, valeur: f.valeur, note: `${f.valeur_2024} en 2024` }))}
+            source={secu.faits_enregistres_2025.source}
+            annee={secu.faits_enregistres_2025.annee}
+            sourceUrl={secu.faits_enregistres_2025.source_url}
           />
           <LienDossier href="/dossiers/D07" label="Dossier Sécurité et tranquillité publique" />
         </section>

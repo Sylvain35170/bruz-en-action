@@ -89,7 +89,7 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
               1 700 logements à Bruz : ce que ça change vraiment pour les habitants
             </h1>
             <p style={{ fontSize: 16, lineHeight: 1.75, color: "rgba(255,255,255,0.75)", maxWidth: 680, margin: 0 }}>
-              La ZAC Multisites va transformer Bruz en profondeur d'ici 2035. Mais construire des logements, ce n'est pas juste poser des briques.
+              La ZAC Multisites va transformer Bruz en profondeur sur une quinzaine d'années. Mais construire des logements, ce n'est pas juste poser des briques.
               Voici les vraies questions — sur les écoles, la densité, les équipements — et ce qu'on va surveiller.
             </p>
           </>)}
@@ -705,28 +705,28 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
             <div style={{ background: "#fff", border: "1px solid #e2e8f0", borderRadius: 12, padding: "20px 24px", marginBottom: 16 }}>
               <div style={{ fontSize: 15, fontWeight: 800, color: "#0f172a", marginBottom: 4 }}>Exemples concrets dans Rennes Métropole</div>
               <p style={{ margin: "0 0 16px", fontSize: 13, color: "#64748b", lineHeight: 1.6 }}>
-                Ces ZAC sont déjà livrées ou en cours — les habitants de Bruz peuvent y aller voir ce que 60 lgts/ha donne en vrai.
+                Ces ZAC sont déjà livrées ou en cours — les habitants de Bruz peuvent y aller voir ce que ces densités donnent en vrai.
               </p>
               <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
                 {[
                   {
                     nom: "La Courrouze",
                     lieu: "Rennes / Saint-Jacques-de-la-Lande",
-                    periode: "2010–2020 — livré",
-                    densite: "~62 lgts/ha",
+                    periode: "ZAC créée en 2003 — achèvement prévu en 2028",
+                    densite: "~46 lgts/ha",
                     hauteur: "R+3 à R+7 (plus haut près du métro)",
-                    logements: "~3 000 logements sur ~48 ha",
-                    note: "La référence la plus proche de Ker Lann : densité comparable, même métropole, déjà habité. Un mix de collectif moyen (R+3-4) et de quelques immeubles plus hauts sur les axes structurants.",
+                    logements: "5 300 logements prévus sur 115 ha, dont 40 ha d'espaces paysagers",
+                    note: "Moins dense que Ker Lann en moyenne, car un tiers du quartier est en espaces paysagers. Un mix de collectif moyen (R+3-4) et de quelques immeubles plus hauts sur les axes structurants.",
                     couleur: "#0E2F62",
                   },
                   {
                     nom: "Baud-Chardonnet",
                     lieu: "Rennes (éco-quartier)",
-                    periode: "2018–2026 — en cours",
-                    densite: "~56 lgts/ha",
+                    periode: "ZAC créée en 2004 — en cours",
+                    densite: "~74 lgts/ha",
                     hauteur: "R+3 à R+6",
-                    logements: "~1 400 logements sur ~25 ha",
-                    note: "Éco-quartier ZAN-compatible cité en référence par Rennes Métropole. Bâtiments bioclimatiques, rez-de-chaussée actifs, espaces verts intégrés. Comparable à ce que Ker Lann devrait viser.",
+                    logements: "2 580 logements prévus sur 35 ha",
+                    note: "Éco-quartier ZAN-compatible cité en référence par Rennes Métropole. Bâtiments bioclimatiques, rez-de-chaussée actifs, espaces verts intégrés. Densité proche des 69 équivalents-logements par hectare visés à Ker Lann.",
                     couleur: "#059669",
                   },
                 ].map(({ nom, lieu, periode, densite, hauteur, logements, note, couleur }) => (

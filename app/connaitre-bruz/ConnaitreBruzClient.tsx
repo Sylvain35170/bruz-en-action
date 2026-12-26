@@ -88,7 +88,7 @@ function buildSections(): Section[] {
       emoji: "🏗️",
       titre: "Urbanisme",
       facts: [
-        { label: "ZAC Multisites", valeur: `${fr(urb.zac_multisites.logements_prevus)} logements prévus à horizon ${urb.zac_multisites.horizon}`, note: urb.zac_multisites.description },
+        { label: "ZAC Multisites", valeur: `${fr(urb.zac_multisites.logements_prevus)} logements prévus sur ${urb.zac_multisites.horizon}`, note: urb.zac_multisites.description },
         { label: "Impact scolaire estimé", valeur: urb.zac_multisites.impact_scolaire_estime },
         { label: "Secteurs principaux", valeur: urb.secteurs_principaux.join(", ") },
       ],
