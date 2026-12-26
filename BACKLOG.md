@@ -53,6 +53,7 @@
 ## 🟡 À faire — Dossiers à instruire
 
 - [ ] **Programmes immobiliers de Ker Lann (D20)** — Patrick en a évoqué deux (25/12), à identifier avec lui. Candidats : My Campus (Bouygues, déjà dans D20 ; 75 logements sociaux Néotoa en plus selon PSS-archi) et Kleezi (Lamotte, 35 rue Louis-Blériot, 87 ou 90 logements, livraison T2 2029, absent du site). Vérifier dans le registre ADS avant de publier.
+- [ ] **Titres d'actus illisibles dans les dossiers** — intitulés bruts de délibérations (« Revision et modification des autorisations de programme… (ap/cp) »), plus visibles depuis que l'actualité est en tête (26/12) : les réécrire en français courant, et afficher `titre_court` quand il existe.
 - [ ] **D12 — actus hors sujet** : trois des quatre `actus_recentes` ne parlent pas du city stade (départ du DGS, délégations des élus, parcours sportifs) ; les retirer et voir pourquoi `agent_dossiers` les y range (mots-clés « gymnase », « équipements sportifs » ?).
 - [ ] **Ker Lann (M08)** : retrouver le vote du Conseil métropolitain du 05/02/2026 et confirmer la fin de Terre & Toit (seule source : Ouest-France, résumé)
 - [ ] **PPRI (D27)** : annexe des demandes de Bruz et carte des zones à trouver ; webinaire préfecture le 07/01/2027, enquête publique début 2027

@@ -51,17 +51,16 @@ def match_dossier(text: str) -> list[str]:
     return matched
 
 
-def _extrait(texte: str, n: int = 300) -> str:
-    """Tronque à n caractères sur une frontière de mot, avec une ellipse.
+def points_du_dossier(seance: dict, dossier_id: str) -> str:
+    """Points clés de la séance qui concernent ce dossier, en entier.
 
-    Un `[:300]` nu coupe en plein milieu d'un mot (« …police municipale qu »)
-    et le rendu du dossier affiche `detail` tel quel : moche en prod.
+    Avant le 26/12/2026, on prenait les 300 premiers caractères de tous les points :
+    texte coupé, et souvent sans rapport avec le dossier. Si seul le titre de la
+    séance correspond, on garde le premier point plutôt que toute la séance.
     """
-    texte = (texte or "").strip()
-    if len(texte) <= n:
-        return texte
-    coupe = texte[:n].rsplit(" ", 1)[0].rstrip(" ,;:—-")
-    return f"{coupe}…"
+    points = [p.strip() for p in seance.get("points_cles", []) if p.strip()]
+    concernes = [p for p in points if dossier_id in match_dossier(p)]
+    return " | ".join(concernes or points[:1]) or (seance.get("resume_executif") or "").strip()
 
 
 def build_news_item(source: dict, source_type: str) -> dict:
@@ -69,7 +68,7 @@ def build_news_item(source: dict, source_type: str) -> dict:
     return {
         "date": source.get("date", today())[:10],
         "titre": source.get("titre", "")[:120],
-        "detail": _extrait(source.get("detail") or source.get("contenu") or ""),
+        "detail": (source.get("detail") or source.get("contenu") or "").strip(),
         "source_url": source.get("source_url") or source.get("url") or "",
         "source_label": source.get("source_label") or source.get("source") or source_type,
     }
@@ -156,8 +155,7 @@ def run() -> bool:
                 news = {
                     "date": seance.get("date", today()),
                     "titre": seance.get("titre", "")[:120],
-                    "detail": _extrait(" | ".join(seance.get("points_cles", []))
-                                       or seance.get("resume_executif", "")),
+                    "detail": points_du_dossier(seance, dossier_id),
                     "source_url": url,
                     "source_label": src.get("label", "Délibération"),
                 }

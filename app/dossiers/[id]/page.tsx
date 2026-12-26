@@ -175,6 +175,13 @@ function SectionTitle({ children }: { children: React.ReactNode }) {
   );
 }
 
+const NB_ACTUS_VISIBLES = 3;
+const NB_SAIT_VISIBLES = 5;
+const VOIR_PLUS: React.CSSProperties = {
+  cursor: "pointer", padding: "10px 16px", background: "#fff", border: "1px solid #cbd5e1",
+  borderRadius: 8, fontSize: 14, fontWeight: 600, color: "#2563eb",
+};
+
 export default async function DossierPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -194,6 +201,8 @@ export default async function DossierPage({ params }: { params: Promise<{ id: st
   const autresDossiers = dossiersData.dossiers.filter(d => d.id !== id && !idsLies.includes(d.id)).slice(0, 5);
 
   const ceQuOnSait: string[] = dossier.ce_quon_sait ?? [];
+  // Replier un seul point n'apporte rien : on ne replie qu'à partir de deux
+  const nbSaitVisibles = ceQuOnSait.length <= NB_SAIT_VISIBLES + 1 ? ceQuOnSait.length : NB_SAIT_VISIBLES;
   const quiDecide: { nom: string; role: string; niveau?: string }[] = dossier.qui_decide ?? [];
   const decisions: { date: string; description: string; source_url?: string }[] = dossier.decisions ?? [];
   const ceQuOnSuit: string[] = dossier.ce_quon_suit ?? [];
@@ -203,6 +212,41 @@ export default async function DossierPage({ params }: { params: Promise<{ id: st
   const ideesAilleurs: { commune: string; idee: string; pourquoi_bruz: string; source_url?: string }[] = dossier.idees_ailleurs ?? [];
   const contextePedagogique: string[] = dossier.contexte_pedagogique ?? [];
   const glossaire: { terme: string; definition: string }[] = dossier.glossaire ?? [];
+
+  const carteActu = (a: (typeof actus)[number], i: number) => (
+    <div key={i} style={{ background: "#fff", border: "1px solid #e2e8f0", borderRadius: 10, padding: "14px 18px" }}>
+      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 6, flexWrap: "wrap", gap: 6 }}>
+        <span style={{ fontSize: 11, fontWeight: 700, color: "#94a3b8", textTransform: "uppercase", letterSpacing: "0.05em" }}>
+          {new Date(a.date).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" })}
+        </span>
+        {a.source_label && <span style={{ fontSize: 11, color: "#64748b" }}>{a.source_label}</span>}
+      </div>
+      <div style={{ fontSize: 14, fontWeight: 700, color: "#0f172a", marginBottom: 4 }}>{a.titre}</div>
+      <p style={{ margin: 0, fontSize: 13, lineHeight: 1.6, color: "#64748b" }}>{a.detail}</p>
+      {a.article_id && (
+        <Link href={`/articles/${a.article_id}`}
+          style={{ display: "inline-block", marginTop: 8, fontSize: 12, fontWeight: 600, color: "#E8A040" }}>
+          Lire l'analyse →
+        </Link>
+      )}
+      {!a.article_id && a.source_url && !(a as { source_url_expiree?: boolean }).source_url_expiree && (
+        <a href={a.source_url} target="_blank" rel="noopener noreferrer"
+          style={{ display: "inline-block", marginTop: 8, fontSize: 12, color: "#2563eb" }}>
+          Lire l'article ↗
+        </a>
+      )}
+    </div>
+  );
+  const pointSait = (pt: string, i: number, liste: string[]) => (
+    <div key={i} style={{
+      display: "flex", gap: 14, padding: "13px 20px",
+      borderBottom: i < liste.length - 1 ? "1px solid #f1f5f9" : "none",
+      fontSize: 14, lineHeight: 1.65, color: "#334155",
+    }}>
+      <span style={{ color: "#E8A040", fontWeight: 800, flexShrink: 0, marginTop: 1 }}>→</span>
+      <span>{pt}</span>
+    </div>
+  );
 
   return (
     <div style={{ minHeight: "100vh", display: "flex", flexDirection: "column", fontFamily: "var(--font-sans, system-ui)", background: "#f8fafc" }}>
@@ -278,6 +322,26 @@ export default async function DossierPage({ params }: { params: Promise<{ id: st
           {/* Colonne principale */}
           <div>
 
+            {/* Dernières actus — en tête : sur mobile elles arrivaient après 4 à 12 écrans */}
+            {actus.length > 0 && (
+              <section style={{ marginBottom: 36 }}>
+                <SectionTitle>Dernières actus</SectionTitle>
+                <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
+                  {actus.slice(0, NB_ACTUS_VISIBLES).map(carteActu)}
+                </div>
+                {actus.length > NB_ACTUS_VISIBLES && (
+                  <details style={{ marginTop: 12 }}>
+                    <summary style={VOIR_PLUS}>
+                      Actus précédentes ({actus.length - NB_ACTUS_VISIBLES})
+                    </summary>
+                    <div style={{ display: "flex", flexDirection: "column", gap: 12, marginTop: 12 }}>
+                      {actus.slice(NB_ACTUS_VISIBLES).map(carteActu)}
+                    </div>
+                  </details>
+                )}
+              </section>
+            )}
+
             {/* Contexte pédagogique */}
             {contextePedagogique.length > 0 && (
               <section style={{ marginBottom: 36 }}>
@@ -306,17 +370,18 @@ export default async function DossierPage({ params }: { params: Promise<{ id: st
               <section style={{ marginBottom: 36 }}>
                 <SectionTitle>Ce qu'on sait</SectionTitle>
                 <div style={{ background: "#fff", border: "1px solid #e2e8f0", borderRadius: 10, padding: "4px 0" }}>
-                  {ceQuOnSait.map((pt, i) => (
-                    <div key={i} style={{
-                      display: "flex", gap: 14, padding: "13px 20px",
-                      borderBottom: i < ceQuOnSait.length - 1 ? "1px solid #f1f5f9" : "none",
-                      fontSize: 14, lineHeight: 1.65, color: "#334155",
-                    }}>
-                      <span style={{ color: "#E8A040", fontWeight: 800, flexShrink: 0, marginTop: 1 }}>→</span>
-                      <span>{pt}</span>
-                    </div>
-                  ))}
+                  {ceQuOnSait.slice(0, nbSaitVisibles).map(pointSait)}
                 </div>
+                {ceQuOnSait.length > nbSaitVisibles && (
+                  <details style={{ marginTop: 12 }}>
+                    <summary style={VOIR_PLUS}>
+                      Voir les {ceQuOnSait.length - nbSaitVisibles} autres points
+                    </summary>
+                    <div style={{ background: "#fff", border: "1px solid #e2e8f0", borderRadius: 10, padding: "4px 0", marginTop: 12 }}>
+                      {ceQuOnSait.slice(nbSaitVisibles).map(pointSait)}
+                    </div>
+                  </details>
+                )}
               </section>
             )}
 
@@ -454,39 +519,6 @@ export default async function DossierPage({ params }: { params: Promise<{ id: st
                     }}>
                       <span style={{ flexShrink: 0, marginTop: 1 }}>👁</span>
                       <span>{item}</span>
-                    </div>
-                  ))}
-                </div>
-              </section>
-            )}
-
-            {/* Actus récentes */}
-            {actus.length > 0 && (
-              <section style={{ marginBottom: 36 }}>
-                <SectionTitle>Dernières actus</SectionTitle>
-                <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
-                  {actus.map((a, i) => (
-                    <div key={i} style={{ background: "#fff", border: "1px solid #e2e8f0", borderRadius: 10, padding: "14px 18px" }}>
-                      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 6, flexWrap: "wrap", gap: 6 }}>
-                        <span style={{ fontSize: 11, fontWeight: 700, color: "#94a3b8", textTransform: "uppercase", letterSpacing: "0.05em" }}>
-                          {new Date(a.date).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" })}
-                        </span>
-                        {a.source_label && <span style={{ fontSize: 11, color: "#64748b" }}>{a.source_label}</span>}
-                      </div>
-                      <div style={{ fontSize: 14, fontWeight: 700, color: "#0f172a", marginBottom: 4 }}>{a.titre}</div>
-                      <p style={{ margin: 0, fontSize: 13, lineHeight: 1.6, color: "#64748b" }}>{a.detail}</p>
-                      {a.article_id && (
-                        <Link href={`/articles/${a.article_id}`}
-                          style={{ display: "inline-block", marginTop: 8, fontSize: 12, fontWeight: 600, color: "#E8A040" }}>
-                          Lire l'analyse →
-                        </Link>
-                      )}
-                      {!a.article_id && a.source_url && !(a as { source_url_expiree?: boolean }).source_url_expiree && (
-                        <a href={a.source_url} target="_blank" rel="noopener noreferrer"
-                          style={{ display: "inline-block", marginTop: 8, fontSize: 12, color: "#2563eb" }}>
-                          Lire l'article ↗
-                        </a>
-                      )}
                     </div>
                   ))}
                 </div>
