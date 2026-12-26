@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-25",
     "source": "Ville de Bruz, Grand Logis, Handisport, Les Trans"
   },
   "evenements": [
@@ -123,24 +123,6 @@
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie",
       "date_fin": "2026-12-11"
-    },
-    {
-      "id": "agenda-3589911b",
-      "titre": "Échanges « Parlottes à volontés »",
-      "date": "2026-11-24",
-      "categorie": "Rencontre",
-      "lien": "https://www.ville-bruz.fr/agenda/echanges-parlottes-a-volontes/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-48edff3d",
-      "titre": "Cyclistes, trottinettistes, brillez !",
-      "date": "2026-11-24",
-      "categorie": "Rencontre",
-      "lien": "https://www.ville-bruz.fr/agenda/cyclistes-trottinettistes-brillez/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
     },
     {
       "id": "agenda-9ca405d9",
