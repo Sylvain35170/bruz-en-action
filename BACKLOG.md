@@ -52,6 +52,9 @@
 
 ## 🟡 À faire — Dossiers à instruire
 
+- [ ] **Relecture du fond (26/12) — à vérifier à la source** : fonds de concours de 120 000 € (avenue de Gaulle seule ou avec la promenade Prigent ? D01, D04, D05, D13, D20, D26) ; crédits de l'Hôtel de Ville reportés sur 2027 (D03) ; prêt de la Ville versé ou non (D03) ; fin de la ZAC 2035 ou 2040 (D02, D05) ; densités de La Courrouze et Baud-Chardonnet (D02 et « En profondeur » se contredisent) ; plan canicule/ORSAN et PCS (D13) ; station d'épuration 2027 ou 2028 (D05, M08) ; chiffres 2024 de délinquance sur `/statistiques` (68 cambriolages est la valeur 2025 du SSMSI).
+- [ ] **D07 — effectifs de police : en attente (décision de Sylvain, 26/12)** : « 8 agents » mais la liste en compte 9 ; 4e policier dit recruté et en recrutement ; responsable vacant. Concerne aussi « En profondeur » D07.
+- [ ] **Ton — avis du bureau** : « Nous soutenons la majorité Houssin » (« En profondeur » D01) alors que D03 et D07 disent sans position ; « mal implantés » (titre D12) ; « déclarations ambiguës » (D11).
 - [ ] **Programmes immobiliers de Ker Lann (D20)** — Patrick en a évoqué deux (25/12), à identifier avec lui. Candidats : My Campus (Bouygues, déjà dans D20 ; 75 logements sociaux Néotoa en plus selon PSS-archi) et Kleezi (Lamotte, 35 rue Louis-Blériot, 87 ou 90 logements, livraison T2 2029, absent du site). Vérifier dans le registre ADS avant de publier.
 - [ ] **Titres d'actus illisibles dans les dossiers** — intitulés bruts de délibérations (« Revision et modification des autorisations de programme… (ap/cp) »), plus visibles depuis que l'actualité est en tête (26/12) : les réécrire en français courant, et afficher `titre_court` quand il existe.
 - [ ] **D12 — actus hors sujet** : trois des quatre `actus_recentes` ne parlent pas du city stade (départ du DGS, délégations des élus, parcours sportifs) ; les retirer et voir pourquoi `agent_dossiers` les y range (mots-clés « gymnase », « équipements sportifs » ?).

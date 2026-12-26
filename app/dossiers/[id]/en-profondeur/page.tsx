@@ -658,8 +658,8 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
               <div style={{ fontSize: 15, fontWeight: 800, color: "#0f172a", marginBottom: 16 }}>Ce que 60 lgts/ha implique en termes de bâti</div>
               {[
                 { label: "Surface de terrain par logement", detail: "10 000 m² ÷ 60 lgts = 167 m² de terrain par logement — toutes circulations, parkings et espaces verts compris.", couleur: "#0369a1" },
-                { label: "Maison individuelle ? Impossible", detail: "Une maison avec jardin nécessite 400 à 600 m² minimum. À 60 lgts/ha, on est structurellement en habitat collectif.", couleur: "#dc2626" },
-                { label: "Hauteur attendue : R+2 à R+4", detail: "Le calcul réel donne 2 à 3 niveaux sur une emprise de 20-25 % (scénario courant dans les ZAC bretonnes), ou jusqu'à R+4-5 au plus près de la station T4 pour dégager plus d'espaces au sol. Pas de tours, mais aucun pavillon.", couleur: "#7c3aed" },
+                { label: "Maison individuelle ? L'exception", detail: "Une maison avec jardin nécessite 400 à 600 m² minimum. À 60 lgts/ha en moyenne, l'habitat est surtout collectif, avec peu de maisons.", couleur: "#dc2626" },
+                { label: "Hauteur attendue : R+2 à R+4", detail: "Le calcul réel donne 2 à 3 niveaux sur une emprise de 20-25 % (scénario courant dans les ZAC bretonnes), ou jusqu'à R+4-5 au plus près de la station T4 pour dégager plus d'espaces au sol. Pas de tours. À Ker Lann, le projet prévoit surtout du collectif, et 70 maisons individuelles.", couleur: "#7c3aed" },
                 { label: "À l'échelle de Ker Lann", detail: "Le projet prévoit 670 à 700 logements au sud de Ker Lann, en plus des 1 700 de la ZAC Multisites. La densité visée y est d'environ 69 équivalents-logements par hectare.", couleur: "#E8A040" },
               ].map(({ label, detail, couleur }) => (
                 <div key={label} style={{ display: "flex", gap: 14, paddingBottom: 14, marginBottom: 14, borderBottom: "1px solid #f1f5f9" }}>
@@ -762,7 +762,7 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
               <div style={{ background: "#fef2f2", border: "1px solid #fecaca", borderRadius: 10, padding: "14px 16px" }}>
                 <div style={{ fontSize: 12, fontWeight: 700, color: "#dc2626", marginBottom: 10 }}>Points de vigilance</div>
                 {[
-                  "Aucune maison individuelle possible à ces densités",
+                  "Peu de maisons individuelles à ces densités",
                   "Pression accrue sur les espaces verts et la qualité de vie",
                   "Risque de déficit d'équipements si les écoles ne suivent pas",
                   "Sentiment de densification rapide pour les riverains actuels",

@@ -1199,9 +1199,9 @@
         "label": "Habitants",
         "valeur_path": "demographie.population_recensement",
         "format": "nombre",
-        "source": "INSEE RP2023",
+        "source": "INSEE, population 2025",
         "source_url": "https://www.insee.fr/fr/statistiques/2011101?geo=COM-35047",
-        "annee": 2023
+        "annee": 2025
       },
       {
         "label": "Croissance annuelle",
@@ -1298,9 +1298,9 @@
         "label": "Habitants",
         "valeur_path": "demographie.population_recensement",
         "format": "nombre",
-        "source": "INSEE RP2023",
+        "source": "INSEE, population 2025",
         "source_url": "https://www.insee.fr/fr/statistiques/2011101?geo=COM-35047",
-        "annee": 2023
+        "annee": 2025
       },
       {
         "label": "Ménages",
@@ -1321,36 +1321,32 @@
     ],
     "D07": [
       {
-        "label": "Vols et dégradations (2024)",
-        "valeur_path": "securite.faits_constates_2024.vols_et_degradations",
-        "format": "nombre",
-        "source": "Police/Gendarmerie nationales",
-        "source_url": "https://www.bien-dans-ma-ville.fr/bruz-35047/",
-        "annee": 2024
+        "label": "Cambriolages de logement (2025)",
+        "valeur": "68",
+        "source": "SSMSI, ministère de l'Intérieur",
+        "source_url": "https://www.data.gouv.fr/fr/datasets/crimes-et-delits-enregistres-par-les-services-de-gendarmerie-et-de-police-depuis-2012/",
+        "annee": 2025
       },
       {
-        "label": "Cambriolages (2024)",
-        "valeur_path": "securite.faits_constates_2024.cambriolages",
-        "format": "nombre",
-        "source": "Police/Gendarmerie nationales",
-        "source_url": "https://www.bien-dans-ma-ville.fr/bruz-35047/",
-        "annee": 2024
+        "label": "Destructions et dégradations (2025)",
+        "valeur": "109",
+        "source": "SSMSI, ministère de l'Intérieur",
+        "source_url": "https://www.data.gouv.fr/fr/datasets/crimes-et-delits-enregistres-par-les-services-de-gendarmerie-et-de-police-depuis-2012/",
+        "annee": 2025
       },
       {
-        "label": "Violences physiques/sexuelles (2024)",
-        "valeur_path": "securite.faits_constates_2024.violences_physiques_et_sexuelles",
-        "format": "nombre",
-        "source": "Police/Gendarmerie nationales",
-        "source_url": "https://www.bien-dans-ma-ville.fr/bruz-35047/",
-        "annee": 2024
+        "label": "Violences physiques hors cadre familial (2025)",
+        "valeur": "43",
+        "source": "SSMSI, ministère de l'Intérieur",
+        "source_url": "https://www.data.gouv.fr/fr/datasets/crimes-et-delits-enregistres-par-les-services-de-gendarmerie-et-de-police-depuis-2012/",
+        "annee": 2025
       },
       {
-        "label": "Faits liés aux stupéfiants (2024)",
-        "valeur_path": "securite.faits_constates_2024.stupefiants",
-        "format": "nombre",
-        "source": "Police/Gendarmerie nationales",
-        "source_url": "https://www.bien-dans-ma-ville.fr/bruz-35047/",
-        "annee": 2024
+        "label": "Usage de stupéfiants (2025)",
+        "valeur": "254",
+        "source": "SSMSI, ministère de l'Intérieur",
+        "source_url": "https://www.data.gouv.fr/fr/datasets/crimes-et-delits-enregistres-par-les-services-de-gendarmerie-et-de-police-depuis-2012/",
+        "annee": 2025
       }
     ],
     "D10": [
@@ -1409,9 +1405,9 @@
         "label": "Habitants",
         "valeur_path": "demographie.population_recensement",
         "format": "nombre",
-        "source": "INSEE RP2023",
+        "source": "INSEE, population 2025",
         "source_url": "https://www.insee.fr/fr/statistiques/2011101?geo=COM-35047",
-        "annee": 2023
+        "annee": 2025
       },
       {
         "label": "Superficie",
@@ -1516,10 +1512,10 @@
         "annee": 2026
       },
       {
-        "label": "Spécialistes installés à Bruz",
+        "label": "Spécialistes confirmés à Bruz",
         "valeur_path": "sante.specialistes_sur_commune",
-        "source": "Annuaire santé Ameli",
-        "source_url": "https://www.doqi.fr/medecins-generalistes/bruz-35170",
+        "source": "PagesJaunes, lemedecin.fr",
+        "source_url": "https://www.pagesjaunes.fr/pros/53805675",
         "annee": 2026
       }
     ],
@@ -1592,8 +1588,8 @@
     "densite_generalistes_pour_100k": 125,
     "densite_nationale_pour_100k": 148,
     "note_densite": "~25 généralistes pour ~20 000 hab, soit ~125/100 000 — sous la moyenne nationale (~148/100 000, Drees 2023). Quasi-totalité en secteur 1.",
-    "specialistes_sur_commune": 0,
-    "note_specialistes": "Aucun spécialiste (cardiologue, dermatologue, ophtalmologue, pédiatre) installé à Bruz — tous à Rennes (8-15 km)",
+    "specialistes_sur_commune": 2,
+    "note_specialistes": "Deux spécialistes confirmés : une dermatologue (ZAC de Ker Lann) et un ophtalmologue à temps partiel (rue du Petit-Bé). D'autres figurent dans des annuaires, à confirmer. Aucun cardiologue, pédiatre ni gynécologue trouvé.",
     "pharmacies_nb": 6,
     "cabinets_infirmiers_nb": 10,
     "msp": {

@@ -21,7 +21,7 @@
         "Avr. 2026 : Patrick Roullé nommé délégué municipal aux mobilités",
         "Concertation préalable Rennes Métropole (24 mars-24 juin 2025) : ~170 personnes aux ateliers, 453 contributions, 6 809 visiteurs sur La Fabrique Citoyenne. Bilan adopté par le Bureau Métropolitain le 16/10/2025 (avant les municipales) : abandon de la variante « Gavrinis », abandon du tracé via le secteur Mons, et surtout — le terminus est acté « au-delà de la gare » (pas à la gare elle-même), pour desservir plus loin sur la commune et répondre aux contraintes techniques de recharge du matériel",
         "Deux variantes de terminus centre-ville étudiées depuis 2025 : « courte » (retournement avenue Joseph Jan, Parc de la Herverie) et « longue » (jusqu'à la place du Dr Joly, terminus rond-point du Vau-Gaillard). La variante longue est jugée par les contributeurs « insuffisamment étendue » — Rennes Métropole a acté de poursuivre l'étude d'un prolongement vers l'est, en cohérence avec la ZAC Multisites. Aucun choix final entre ces deux variantes n'est encore publié (vérifié 04/07/2026, page mairie « Trambus : retour sur la concertation »)",
-        "Tension à noter : la décision du Bureau Métropolitain d'octobre 2025 avait déjà écarté un terminus positionné à la gare elle-même (\"au-delà de la gare\"), plusieurs mois avant que Jean-René Houssin ne fasse campagne (fév. 2026) sur un terminus précisément à la gare SNCF — sa position semble donc en délicate position vis-à-vis d'un cadrage déjà posé par la métropole avant son élection",
+        "La décision du Bureau métropolitain d'octobre 2025 avait déjà écarté un terminus à la gare elle-même (« au-delà de la gare »). Jean-René Houssin a fait campagne en février 2026 pour un terminus à la gare SNCF",
         "09/07/2026 (Ouest-France) : depuis le changement de majorité municipale à Bruz et de vice-président métropolitain aux mobilités, Rennes Métropole étudie 3 nouveaux scénarios de desserte : arrêt simple à la gare, navettes électriques depuis la gare vers les quartiers, ou renforcement des lignes de bus 91/59 gare↔centre-ville. Le maire Jean-René Houssin, qui a rencontré la présidente de Rennes Métropole Nathalie Appéré sur ce dossier, affirme que « les acteurs en responsabilité... ont pris acte du choix des Bruzois d'avoir un terminus à la gare »",
         "Ces études supplémentaires rallongent le calendrier d'au moins un an — livraison désormais anticipée en 2031-2032 (contre 2030-2031 précédemment annoncé)",
         "Débat sur le cadencement : Patrick Roullé (délégué mobilités) juge irréaliste l'objectif de 16 000 voyages/jour à terme face aux 4 600 voyages/jour actuels à Bruz, comptages municipaux à l'appui (faible trafic centre-ville après 18h) ; le financement d'éventuelles navettes reste non tranché, Rennes Métropole ayant mandaté un bureau d'études sur cette option",
@@ -58,7 +58,6 @@
         }
       ],
       "ce_quon_suit": [
-        "Le choix final entre les deux variantes centre-ville (courte : Parc de la Herverie / longue-prolongée : au-delà du Vau-Gaillard vers l'est) — non tranché à ce jour (04/07/2026)",
         "Les votes de Bruz au Conseil Métropolitain : Jean-René Houssin tient-il sa position ?",
         "L'évolution du PLU autour de Ker Lann — densification acceptée ou bloquée ?",
         "Quel scénario sera retenu parmi les 3 nouveaux à l'étude (arrêt gare seul / navettes / renfort lignes 91-59) — Rennes Métropole reste discrète, discussions en cours",
@@ -206,13 +205,6 @@
           "date": "2025-12-16",
           "titre": "Ce projet à 50 M€ va « redessiner pour cinquante ans » le visage de Bruz",
           "detail": "Ouest-France présente l'ampleur du projet T4 et les enjeux d'aménagement autour du terminus.",
-          "source_url": null,
-          "source_label": "Ouest-France"
-        },
-        {
-          "date": "2025-07-27",
-          "titre": "Trambus : le maire de Bruz favorable à un terminus en centre-ville",
-          "detail": "Première prise de position publique de Jean-René Houssin en faveur du terminus gare SNCF.",
           "source_url": null,
           "source_label": "Ouest-France"
         },
@@ -949,7 +941,7 @@
         "Taux TFB 2025 : 45,34 % — pas de nouvelle hausse, pas de baisse non plus",
         "Jean-René Houssin s'engage à ne pas augmenter les taux sur le mandat 2026–2032 — déclaration de campagne",
         "Comparaison 2025 : le taux TFB de Bruz (45,34 %) est proche de celui de Rennes (45,66 %, 12e commune la plus taxée sur 332 dans le département) et nettement au-dessus de la moyenne départementale d'Ille-et-Vilaine (38,69 %, écart de +6,65 points). La fourchette départementale va de 30,95 % à 54,13 %",
-        "Comparaison Rennes Métropole 2025 (taux TFB post-réforme) : Bruz 45,34 % — Rennes 45,66 % — Saint-Jacques-de-la-Lande 41,86 % — Chantepie 41,07 % — Cesson-Sévigné 35,04 % (moyenne départementale 38,69 %). Bruz est l'une des communes les plus taxées de la métropole, juste derrière Rennes."
+        "Comparaison Rennes Métropole 2025 (taux TFB post-réforme) : Bruz 45,34 % — Rennes 45,66 % — Saint-Jacques-de-la-Lande 41,86 % — Chantepie 41,07 % — Cesson-Sévigné 35,04 % (moyenne départementale 38,69 %). Parmi ces cinq communes, Bruz a le deuxième taux le plus élevé, derrière Rennes. Le rang exact sur toute la métropole n'est pas établi."
       ],
       "qui_decide": [
         {
@@ -978,7 +970,6 @@
       "ce_quon_suit": [
         "Le taux TFB voté chaque année en mars — Jean-René Houssin tient-il son engagement ?",
         "La publication des taux 2026 par la DGFIP — attendue courant 2026",
-        "Les taxes professionnelles (CFE) — votées chaque année, peu médiatisées",
         "Élargir la comparaison aux ~40 autres communes de Rennes Métropole (échantillon actuel : 4 communes + moyenne départementale) — établir le rang exact de Bruz sur la métropole, pas seulement le département"
       ],
       "graphiques": [
@@ -1192,10 +1183,9 @@
         "Avenue du Général de Gaulle : périmètre exact entre le rond-point de l'Orguenais et la rue Victor Hugo (réseaux eau/électricité + voirie), l'assainissement allant jusqu'au n°52 de l'avenue — projet cadré globalement entre le boulevard Pasteur et la rue Jean Mermoz. Renouvellement des trois réseaux vieux de ~50 ans (assainissement juin-sept. 2026, eau potable oct.-nov. 2026, électricité déc. 2026-fév. 2027) puis réfection de la chaussée et des trottoirs (avril-juin 2027) — circulation maintenue en alternat. Porteurs : Rennes Métropole (eau, assainissement, voirie), Enedis (électricité). La page travaux de la mairie (mise à jour le 21/12/2026) ne mentionne pas d'aménagement cyclable.",
         "Piste cyclable Bruz–Laillé : 4,9 km, réalisée en 2026 par Rennes Métropole (travaux lancés en mars), avec plantation d'une haie bocagère ; elle dessert le site de la Direction générale de l'armement. L'association Rayons d'Action regrette un stop imposé après coup aux cyclistes au carrefour de la route de la déchetterie, où le cédez-le-passage des voitures a été supprimé après deux accidents en une semaine (Ouest-France, 23/12/2026).",
         "Chemin de halage : fermeture partielle pour curage du canal, mai–juin 2026.",
-        "Coupures Enedis programmées : 8 septembre 2026 (secteurs Petite Ville et 114d Carce, 8h30-12h) et 2 octobre 2026 (secteurs Ker Lann, 8h30-12h30) — dates mises à jour au 24/08 (les dates de juillet 2026 précédemment annoncées ne sont plus d'actualité).",
-        "Hôtel de Ville : rénovation énergétique en phase de finition, enveloppe portée à 2,25 M€ le 18/05/2026 (Fonds vert : 500 000 €).",
+        "Hôtel de Ville : après un an de rénovation énergétique, les services ont réintégré le bâtiment le 1er juillet 2026. L'enveloppe a été portée à 2,25 M€ le 18/05/2026 (Fonds vert : 500 000 €), et l'autorisation de programme est prolongée jusqu'au 31/12/2027 (conseil du 14/12/2026).",
         "4e groupe scolaire Ker Lann : en construction — autorisation de programme de 11 M€, fin des travaux prévue en décembre 2026 (délibération du 09/03/2026). Maître d'ouvrage : commune de Bruz.",
-        "03/07/2026 (CM, votes publiés le 07/07 sur Mégalis) : les 5 délibérations liées aux places de stationnement du parking Pagnol (réduction de prix de cession, remboursement de différence, cession lot 108, cession lots 146-147-148) ont toutes été adoptées avec le même résultat — 26 voix pour et 7 contre. Le même bloc de 7 votes contre s'est répété sur la régularisation foncière du domaine de Cicé Blossac et sur le renommage de la place du Vert Buisson en place Robert Barré (tous deux portés par Jean-Patrick Desguérets, adjoint aménagement) — l'opposition a voté contre l'ensemble de ce paquet aménagement/patrimoine porté ce jour-là par le même rapporteur, pas seulement le parking. Sur les 41 délibérations du CM, ce sont les 6 seules à ne pas avoir été adoptées à l'unanimité (avec la convention de chasse, 25 pour/7 contre/1 abstention)",
+        "03/07/2026 (CM, votes publiés le 07/07 sur Mégalis) : les 4 délibérations liées aux places de stationnement du parking Pagnol (réduction de prix de cession, remboursement de différence, cession lot 108, cession lots 146-147-148) ont toutes été adoptées avec le même résultat — 26 voix pour et 7 contre. Le même bloc de 7 votes contre s'est répété sur la régularisation foncière du domaine de Cicé Blossac et sur le renommage de la place du Vert Buisson en place Robert Barré (tous deux portés par Jean-Patrick Desguérets, adjoint aménagement) — l'opposition a voté contre l'ensemble de ce paquet aménagement/patrimoine porté ce jour-là par le même rapporteur, pas seulement le parking. Sur les 41 délibérations du CM, ce sont les 7 seules à ne pas avoir été adoptées à l'unanimité (avec la convention de chasse, 25 pour/7 contre/1 abstention)",
         "Qui était Robert Barré : adjoint aux finances (1983-1989) puis maire de Bruz pendant dix-neuf ans (1989-2008), conseiller général du canton de Bruz (1985-1999) et vice-président du conseil général d'Ille-et-Vilaine (1992-1999), décédé le 3 juin 2020 à 83 ans. Élu maire en 1989 d'une ville d'environ 8 000 habitants, il a porté deux projets structurants : le campus de Ker Lann et la ZAC du Vert Buisson — la place rebaptisée porte donc le nom de l'élu qui a créé le quartier. Renommage effectif le 7 septembre 2026 (annonce mairie du 15/07/2026).",
         "Travaux d'élagage/débroussaillage SNCF le long des voies ferrées à Bruz : août 2026 à mars 2027 (source : page mairie « Travaux en cours »)",
         "Pas de dispositif formel de « conseil de quartier » ou de « référent de quartier » nommé et permanent à Bruz (vérifié 17/07/2026 : plateforme participative jeparticipe.ville-bruz.fr, page « Je participe Bruz »). Ce qui existe : des « rencontres de quartier » ponctuelles où des élus vont à la rencontre des habitants d'un secteur donné (ex. quartier Cicé Blossac), et des instances participatives thématiques (comité Mobilités, qui a pris le relais du comité piétons-vélos, et Conseil Citoyen de la Vie Culturelle) — mais aucune structure durable de référents par quartier couvrant l'ensemble de la commune"
@@ -1213,7 +1203,7 @@
         },
         {
           "nom": "Enedis",
-          "role": "Coupures programmées pour maintenance du réseau électrique — 8 sept. (Petite Ville, 114d Carce) et 2 oct. 2026 (Ker Lann) ; porteur électricité du chantier avenue du Général de Gaulle",
+          "role": "Réseau électrique : maintenance et coupures programmées ; porteur électricité du chantier avenue du Général de Gaulle",
           "niveau": "autre"
         }
       ],
@@ -1483,7 +1473,7 @@
       "featured": true,
       "last_activity": "2026-12-17",
       "date_ouverture": "2026-06-18",
-      "chapeau": "La piscine intercommunale de la Conterie (12 communes, gérée à Chartres-de-Bretagne) traverse une double crise financière et sociale depuis la fin du Covid. La contribution de Bruz, principale contributrice, est passée de 162 800 € en 2019 à 477 886 € en 2025 — une hausse de +64 % rien qu'entre 2024 et 2025. Une nouvelle présidence a été élue en avril 2026 avec un plan de redressement à 420 000 € d'investissements. Ce dossier suit si la trajectoire s'inverse vraiment.",
+      "chapeau": "La piscine intercommunale de la Conterie (12 communes, gérée à Chartres-de-Bretagne) traverse une double crise financière et sociale depuis la fin du Covid. La contribution de Bruz, principale contributrice, est passée de 162 800 € en 2019 à 477 886 € en 2025 — elle a doublé rien qu'entre 2024 (237 100 €) et 2025 (+102 %). Une nouvelle présidence a été élue en avril 2026 avec un plan de redressement à 420 000 € d'investissements. Ce dossier suit si la trajectoire s'inverse vraiment.",
       "ce_quon_sait": [
         "Le syndicat intercommunal de la piscine de la Conterie regroupe 12 communes (Bourgbarré, Bruz, Chartres-de-Bretagne, Chavagne, Corps-Nuds, Laillé, Noyal-Châtillon-sur-Seiche, Orgères, Pont-Péan, Saint-Armel, Saint-Erblon, Vern-sur-Seiche) — Bruz est la principale contributrice et utilisatrice",
         "Participation Bruz : ~162 800 € (2019-2022, stable depuis 2007 selon la formule RPK) → 227 272 € (votée juin 2024) → 237 100,50 € (ajustée sept. 2024) → 389 434,50 € (budget voté avril 2025) → 477 886 € (déc. 2025, après une rallonge de 88 452 €) — soit une multiplication par ~3 en 5 ans",
@@ -1493,12 +1483,12 @@
         "Participation 2026 de Bruz : 474 783 €. Pour 2027, un premier acompte de 237 391 € maximum est voté ; André Le Tulzo s'attend à une « diminution notable » sur l'année, à confirmer par le vote du syndicat (conseil municipal du 14/12/2026)",
         "En janvier-février 2025, la piscine a fermé un mois entier après une alerte du syndicat national des maîtres-nageurs sur la qualité de l'air et de l'eau — les mesures n'ont finalement détecté aucun problème",
         "Crise sociale en parallèle : grèves des maîtres-nageurs en mai 2024 pour dénoncer des conditions de travail dégradées, plusieurs arrêts de travail contraignant à fermer des bassins",
-        "Le budget 2025 du syndicat a nécessité un délai exceptionnel de la préfecture pour être voté, faute d'accord entre les 12 communes — deux propositions initiales (1 585 000 € puis 2 330 000 €) ont été rejetées avant qu'une version « a minima » ne passe le 30 avril 2025",
+        "Le budget 2025 du syndicat a nécessité un délai exceptionnel de la préfecture pour être voté, faute d'accord entre les 12 communes — deux options plus coûteuses ont été rejetées avant qu'une version « a minima » (1 585 000 €) ne passe le 30 avril 2025",
         "Une Délégation de Service Public (DSP) a été envisagée par plusieurs élus comme alternative à la régie directe actuelle — pour l'instant seule la salle de fitness a fait l'objet de négociations, restées sans suite",
         "En avril 2026, Philippe Bonnin (maire de Chartres-de-Bretagne pendant 30 ans, président du syndicat) n'a pas été candidat à sa réélection à la présidence — Françoise Louapre (maire de Laillé) lui succède, avec André Le Tulzo (Bruz) parmi les 5 nouveaux vice-présidents",
         "Plan de relance 2026 : 420 000 € d'investissements prévus (contre moins de 200 000 € cumulés sur les 4 années précédentes), notamment le remplacement de la chaudière à gaz — un audit 2025 recommande de maintenir un niveau d'investissement élevé pendant 4 à 5 ans",
         "Vern-sur-Seiche, commune régulièrement critique de la gestion du syndicat, a présenté un candidat concurrent à l'élection de la présidence en avril 2026 (battu) et a révélé qu'un audit chiffre à 360 000 € les travaux de maintenance nécessaires dans les deux ans",
-        "Les élus d'opposition qui réclamaient un audit complet de la gestion en 2024-2025 (Vincent Saulnier, Jean-René Houssin) sont depuis mars 2026 dans la majorité municipale de Bruz — Jean-René Houssin est désormais maire"
+        "Jean-René Houssin, qui réclamait en 2024-2025, avec d'autres élus alors dans l'opposition, un audit complet de la gestion, est maire de Bruz depuis mars 2026"
       ],
       "qui_decide": [
         {
@@ -1857,14 +1847,6 @@
           "source_label": "Bruz en Action — données SSMSI"
         },
         {
-          "date": "2026-07-03",
-          "titre": "Droit de réponse : Stop aux malveillances envers les enfants de l'école maternelle du Vert Buisson à Bruz",
-          "detail": "Un droit de réponse est publié concernant des incidents signalés à l'école maternelle du Vert Buisson. Cet article aborde les enjeux de sécurité dans les établissements scolaires bruzois.",
-          "source_url": "https://www.mypetition.org/petition/enfants/stop-aux-malveillances-envers-enfants-l/94927/actualite/12976",
-          "source_label": "Équipements Bruz",
-          "source_url_expiree": true
-        },
-        {
           "date": "2026-06-01",
           "titre": "Création d'un poste supplémentaire d'agent de police municipale",
           "detail": "Offre d'emploi publiée pour renforcer l'équipe (actuellement 8 agents) — candidatures closes le 9 juillet, entretiens le 20 juillet 2026.",
@@ -1907,7 +1889,7 @@
         {
           "id": "g1",
           "type": "bar",
-          "titre": "Cambriolages de logement à Bruz — évolution 2016-2025",
+          "titre": "Cambriolages de logement à Bruz — évolution 2021-2025",
           "sous_titre": "Nombre de faits enregistrés par la police et la gendarmerie (SSMSI, Ministère de l'Intérieur)",
           "source": "data.gouv.fr — SSMSI, bases statistiques communales de la délinquance enregistrée",
           "note": "2025 est le niveau le plus haut de la décennie, en hausse de 28 % sur un an (53 → 68).",
@@ -1963,11 +1945,11 @@
         "Bruz compte 3 groupes scolaires publics : Champ l'Évêque, Jacques Prévert et Vert Buisson. Un 4e groupe est en construction à Ker Lann Sud (14 classes prévues, phase 1 = 8 classes). 2 écoles privées complètent l'offre (La Providence Centre et La Providence Vert Buisson)",
         "La ZAC Multisites (1 700 logements) va générer un besoin scolaire significatif sur 10 ans",
         "La planification des équipements scolaires relève conjointement de la commune (bâtiments) et de l'Éducation Nationale (effectifs)",
-        "La délégation scolaire au CM 2026 a été attribuée — élu(e) à confirmer",
-        "Aucune délibération sur une nouvelle école ou extension de capacité n'a été publiée à ce jour",
+        "La délégation Éducation, Enfance et Jeunesse est confiée à Françoise Lotton, 9e adjointe",
+        "Au conseil du 14/12/2026, le maire a indiqué qu'aucun élève n'était à ce jour prévu au nouveau groupe scolaire de Ker Lann Sud pour la rentrée 2027-2028",
         "Contexte démographique national : natalité au plus bas historique (663 000 naissances en 2024, 1,62 enfant/femme). En Ille-et-Vilaine, la carte scolaire 2026-2027 (CDEN du 2 avril 2026) acte 74 fermetures de classes contre seulement 32 ouvertures dans le 1er degré, après -1 296 élèves en 2025 et -5 580 cumulés depuis 2020",
         "Rennes Métropole résiste mieux que la moyenne nationale (-2,1% d'enfants de 0-3 ans entre 2020 et 2023, contre -5,1% en France), mais l'académie de Rennes a tout de même supprimé 75 postes en 2025 et en prévoit 105 de moins en 2026",
-        "Bruz comptait 464 enfants de moins de 3 ans au 31/12/2023 — 3e commune de la métropole derrière Rennes (6 625) et Saint-Jacques-de-la-Lande (522). Sur 10 ans, la commune enregistre en moyenne 172 naissances et 111 décès par an (solde naturel +62/an) — une natalité locale stable, pas en forte hausse",
+        "Bruz comptait 464 enfants de moins de 3 ans au 31/12/2023 — 3e commune de la métropole derrière Rennes (6 625) et Saint-Jacques-de-la-Lande (522). Sur 10 ans, la commune enregistre en moyenne 172 naissances et 111 décès par an (solde naturel +61/an) — une natalité locale stable, pas en forte hausse",
         "Le besoin scolaire projeté pour la ZAC Multisites (+850 élèves) tient donc surtout à l'arrivée de nouveaux ménages avec enfants dans les logements neufs, pas à un sursaut de la natalité bruzoise — un profil partagé avec d'autres communes de 2e couronne en croissance (Corps-Nuds, Saint-Armel, Parthenay-de-Bretagne)",
         "Bruz héberge aussi un collège public (Pierre Brossolette) et un lycée public (Anita Conti) sur son territoire, ainsi qu'un ensemble privé sous contrat (écoles primaires La Providence Centre et Vert Buisson + collège-lycée Saint-Joseph, rattachés à l'ensemble scolaire Sainte-Théodore-Guérin) — l'offre scolaire bruzoise ne se limite donc pas au primaire ni au seul public",
         "Le programme municipal du mandat (portefeuille Éducation, Enfance et Jeunesse porté par Françoise Lotton) prévoit d'« étendre la sécurité aux entrées et sorties de toutes les écoles avec la présence d'un agent » — engagement de campagne distinct de la question des capacités d'accueil, à suivre séparément",
@@ -2019,7 +2001,7 @@
         }
       ],
       "ce_quon_suit": [
-        "Les votes des deux délibérations du CM du 3 juillet (marché de travaux Ker Lann Sud, mesures de carte scolaire) sont désormais publiés sur Mégalis (07/07/2026) — les deux ont été adoptées à l'unanimité. Reste à surveiller : le calendrier de livraison de la phase 1 (8 classes) et le détail des autres points du CM du 3 juillet, encore en cours de publication sur Mégalis",
+        "Quelle solution pour le nouveau groupe scolaire de Ker Lann Sud, où aucun élève n'est prévu à ce jour pour la rentrée 2027-2028 ? Et quand la phase 1 (8 classes) sera-t-elle livrée ?",
         "Le plan scolaire du mandat — combien d'élèves supplémentaires prévus, quelle réponse ?",
         "Toute délibération sur la construction ou l'extension d'une école primaire",
         "Les ouvertures/fermetures de classes annoncées par l'Inspection Académique 35",
@@ -2114,14 +2096,6 @@
           "source_label": "Mégalis Bretagne — Convocation Conseil municipal du 03/07/2026 (ordre du jour complet, 41 points)"
         },
         {
-          "date": "2026-07-03",
-          "titre": "Droit de réponse : Stop aux malveillances envers les enfants de l'école maternelle du Vert Buisson à Bruz",
-          "detail": "Un droit de réponse est publié concernant des incidents signalés à l'école maternelle du Vert Buisson. Cet article aborde les enjeux de sécurité dans les établissements scolaires bruzois.",
-          "source_url": "https://www.mypetition.org/petition/enfants/stop-aux-malveillances-envers-enfants-l/94927/actualite/12976",
-          "source_label": "Équipements Bruz",
-          "source_url_expiree": true
-        },
-        {
           "date": "2026-06-25",
           "titre": "Canicule : mesures mises en place dans les écoles publiques",
           "detail": "",
@@ -2182,16 +2156,16 @@
       "featured": true,
       "last_activity": "2026-12-14",
       "date_ouverture": "2026-06-18",
-      "chapeau": "Le Manoir de la Noë abrite depuis avril 2026 l'association Plan B, lauréate de l'appel à projets «Nos Lieux Communs» de Rennes Métropole. Tiers-lieu citoyen construit sur cinq ans de mobilisation bénévole, Plan B propose un bar associatif ouvert à tous et des activités de transition. La question du mandat : la ville accompagnera-t-elle ce projet dans la durée, ou la guinguette estivale reprendra-t-elle la main ?",
+      "chapeau": "Le Manoir de la Noë abrite depuis avril 2026 l'association Plan B, lauréate de l'appel à projets «Nos Lieux Communs» de Rennes Métropole. Tiers-lieu citoyen construit sur cinq ans de mobilisation bénévole, Plan B propose un bar associatif ouvert à tous et des activités de transition. Le 14 décembre 2026, le conseil municipal a voté à l'unanimité la fin de l'interruption estivale : Plan B peut occuper le lieu toute l'année, jusqu'au 1er janvier 2031.",
       "ce_quon_sait": [
         "Le Manoir de la Noë est un bâtiment communal situé 26 rue de la Noë, 35170 Bruz",
         "Plan B est lauréate de l'appel à projets «Nos Lieux Communs» de Rennes Métropole (2024-2025) — 32 projets déposés, 15 retenus par vote citoyen parmi 16 sites mis à disposition par les communes",
         "Plan B a lancé des chantiers participatifs bénévoles dès janvier 2026 pour rénover le manoir (dépose des moquettes, travaux collectifs)",
         "Le bar associatif Plan B a ouvert au public le 10 avril 2026 — entrée libre, vendredi 18h-23h / dimanche 15h-19h. Concerts, food trucks, événements.",
         "Plan B héberge le Repair Café de Bruz chaque 2e samedi du mois",
-        "La ville organise en parallèle une guinguette estivale «Un été au manoir» (convention 2 ans) qui cohabite avec le projet Plan B",
+        "Jusqu'à l'été 2026, la ville organisait une guinguette estivale « Un été au manoir » (convention de 2 ans), pendant laquelle Plan B fermait son bar",
         "Rennes Métropole a été récompensée par le think tank Décider Ensemble pour ce dispositif de participation citoyenne",
-        "La nature exacte de la convention entre la ville et Plan B (durée, conditions financières) n'est pas documentée publiquement",
+        "Plan B occupe le Manoir par une convention d'occupation précaire, qui court jusqu'au 1er janvier 2031. L'avenant du 14/12/2026 supprime l'interruption prévue chaque été",
         "09/07/2026 : réunion de concertation citoyenne au Manoir de la Noë (18h-20h), dans le cadre du dispositif métropolitain « Nos Lieux Communs » — objectif : décider de l'usage d'une partie du bâtiment et de son terrain non occupée par Plan B, autour d'un projet de transition écologique (agriculture, alimentation, biodiversité, eau, économie circulaire, énergies renouvelables ou déchets). Aucun résultat de cette concertation n'est encore public au 17/07/2026",
         "Été 2026 : le bar associatif Plan B est fermé pour la saison estivale — le lieu reste ouvert avec la guinguette de la Brasserie Choque (25 juin-15 août 2026, bières artisanales, restauration, concerts), confirmant la cohabitation saisonnière entre les deux usages plutôt qu'un remplacement de l'un par l'autre"
       ],
@@ -2203,7 +2177,7 @@
         },
         {
           "nom": "Commune de Bruz",
-          "role": "Propriétaire du bâtiment — définit les conditions de mise à disposition. Patrick Roulet et Laure-Anne Daron désignés représentants de la ville auprès de Plan B (CM avril 2026).",
+          "role": "Propriétaire du bâtiment — définit les conditions de mise à disposition. Patrick Roullé et Laure-Anne Daron désignés représentants de la ville auprès de Plan B (CM avril 2026).",
           "niveau": "commune"
         },
         {
@@ -2236,7 +2210,7 @@
         },
         {
           "date": "2026-04-08",
-          "description": "CM Bruz : Patrick Roulet et Laure-Anne Daron désignés représentants de la ville auprès de Plan B. Long débat : guinguette estivale (convention 2 ans, ville) vs tiers-lieu citoyen Plan B. L'opposition demande que les élus accompagnent sans reprendre la main.",
+          "description": "CM Bruz : Patrick Roullé et Laure-Anne Daron désignés représentants de la ville auprès de Plan B. Long débat : guinguette estivale (convention 2 ans, ville) vs tiers-lieu citoyen Plan B. L'opposition demande que les élus accompagnent sans reprendre la main.",
           "source_url": null
         },
         {
@@ -2248,13 +2222,17 @@
           "date": "2026-07-09",
           "description": "Réunion de concertation citoyenne « Nos Lieux Communs » sur l'avenir d'une partie non occupée du Manoir de la Noë et de son terrain — projet de transition écologique à définir avec les habitants",
           "source_url": "https://unidivers.fr/bruz-manoir-de-la-noe/"
+        },
+        {
+          "date": "2026-12-14",
+          "description": "Conseil municipal : l'avenant à la convention de Plan B est voté à l'unanimité. Il supprime l'interruption estivale ; l'association peut occuper le Manoir en continu jusqu'au 1er janvier 2031.",
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Deliberation/2026/1254472/13b6b5e77f648c3df49cf10af7bf4a1f5ec7781346ddeed195eae6ec8f6e95cb.pdf"
         }
       ],
       "ce_quon_suit": [
-        "La nature et la durée de la convention entre la ville et Plan B — bail ? mise à disposition gratuite ? quelle durée ?",
-        "Le renouvellement (ou non) de la convention guinguette «Un été au manoir» après l'été 2026 — la saison 2026 (25 juin-15 août) est assurée par la Brasserie Choque, en cohabitation avec Plan B (fermé l'été mais lieu toujours actif)",
-        "Toute délibération du CM sur le Manoir de la Noë : travaux, renouvellement de bail, statut pérenne",
-        "Si Plan B obtient une délibération actant un statut juridique stable — ou reste dans un flou contractuel renouvelable au bon vouloir de la majorité",
+        "Les conditions financières de la convention entre la ville et Plan B",
+        "Que devient la guinguette estivale, maintenant que Plan B peut occuper le Manoir toute l'année ?",
+        "Toute délibération sur les travaux du Manoir de la Noë",
         "Un éventuel dossier de subvention patrimoine (DRAC, Région Bretagne) pour financer la rénovation du bâtiment",
         "Le résultat de la concertation citoyenne du 9 juillet 2026 sur l'usage de la partie non occupée du Manoir/terrain — quel projet sera retenu, sur quel calendrier ?"
       ],
@@ -2321,7 +2299,7 @@
         {
           "date": "2026-04-08",
           "titre": "CM du 8 avril : débat guinguette vs tiers-lieu citoyen",
-          "detail": "Patrick Roulet et Laure-Anne Daron désignés représentants de la ville. L'opposition (Chevalier) défend l'autonomie de Plan B face aux déclarations ambiguës de Jean-René Houssin sur la guinguette.",
+          "detail": "Patrick Roullé et Laure-Anne Daron désignés représentants de la ville. L'opposition (Chevalier) défend l'autonomie de Plan B face aux déclarations ambiguës de Jean-René Houssin sur la guinguette.",
           "source_url": null,
           "source_label": "Conseil municipal de Bruz"
         },
@@ -2402,7 +2380,7 @@
         "Le calendrier officiel et le budget voté pour la reconstruction (250-300 000 € annoncés — délibération à venir)",
         "L'emplacement définitif « près du skate-park » — plans, concertation usagers ?",
         "L'issue de la procédure judiciaire : les riverains vont-ils se désister maintenant que la structure est démontée ?",
-        "Le coût total de la mauvaise implantation initiale : 380 000 € + 8 000 € démontage + 250-300 000 € reconstruction = ~640 000 €"
+        "Le coût total : 380 000 € d'installation + 8 000 € de démontage + 250 000 à 300 000 € de reconstruction, soit 638 000 à 688 000 €"
       ],
       "sources": [
         {
@@ -2832,7 +2810,7 @@
         {
           "date": "2026-06-28",
           "titre": "Bruz n'a pas de maison de santé — et son programme municipal n'en promet pas",
-          "detail": "Bruz compte environ 25 médecins généralistes pour 20 000 habitants, soit un ratio (~125/100 000 hab) inférieur à la moyenne nationale. Aucun spécialiste n'est installé en ville : cardiologues, dermatologues, ophtalmologues, pédiatres — tout se passe à Rennes. Aucune maison de santé pluriprofessionnelle (MSP) n'existe sur la commune. Le programme de Jean-René Houssin, élu en mars 2026, ne comporte aucun engagement explicite sur l'offre de soins.\n\nL'ARS Bretagne a soumis un nouveau zonage médecin à consultation jusqu'au 15 mai 2026. L'arrêté définitif est attendu pour l'été 2026. Si Bruz est classée \"sous-dotée\", des aides à l'installation des médecins (majoration des actes, aides à l'équipement) deviendraient accessibles — un levier que la commune pourrait alors mobiliser.\n\nLa question devient plus aiguë avec les 1 700 logements de la ZAC Multisites : à raison d'environ 2 personnes par logement, cela représente 3 000 à 4 000 habitants supplémentaires dans les prochaines années, sans renforcement de l'offre médicale identifié dans les cahiers des charges des aménageurs.",
+          "detail": "Bruz compte environ 25 médecins généralistes pour 20 000 habitants, soit un ratio (~125/100 000 hab) inférieur à la moyenne nationale. Très peu de spécialistes y exercent : nous avons confirmé une dermatologue et un ophtalmologue à temps partiel. Pour un cardiologue ou un pédiatre, il faut aller à Rennes. Aucune maison de santé pluriprofessionnelle (MSP) n'existe sur la commune. Le programme de Jean-René Houssin, élu en mars 2026, ne comporte aucun engagement explicite sur l'offre de soins.\n\nL'ARS Bretagne a soumis un nouveau zonage médecin à consultation jusqu'au 15 mai 2026. L'arrêté définitif est attendu pour l'été 2026. Si Bruz est classée \"sous-dotée\", des aides à l'installation des médecins (majoration des actes, aides à l'équipement) deviendraient accessibles — un levier que la commune pourrait alors mobiliser.\n\nLa question devient plus aiguë avec les 1 700 logements de la ZAC Multisites : à raison d'environ 2 personnes par logement, cela représente 3 000 à 4 000 habitants supplémentaires dans les prochaines années, sans renforcement de l'offre médicale identifié dans les cahiers des charges des aménageurs.",
           "source_url": null,
           "source_label": "Bruz en Action"
         }
@@ -2977,7 +2955,7 @@
       "featured": true,
       "last_activity": "2026-12-24",
       "date_ouverture": "2026-07-04",
-      "chapeau": "Bruz compte 3 zones d'activité économique, un marché centenaire et plus de 3 000 entreprises enregistrées. La nouvelle municipalité a nommé un adjoint dédié à la vie économique et promet de soutenir le commerce de proximité. Ce dossier suit ce pilier du programme — jusqu'ici sans aucune couverture sur le site.",
+      "chapeau": "Bruz compte 3 zones d'activité économique, un marché hebdomadaire créé en 1960 et plus de 3 000 entreprises enregistrées. La nouvelle municipalité a nommé un adjoint dédié à la vie économique et promet de soutenir le commerce de proximité. Ce dossier suit ce pilier du programme — jusqu'ici sans aucune couverture sur le site.",
       "ce_quon_sait": [
         "Bruz compte 3 zones d'activité économique : le campus de Ker Lann (165 ha, ~338 entreprises, pôle technologique et enseignement supérieur — voir D20), la Z.I. du Champ Niguel (26,9 ha, 139 entreprises, petite industrie) et la zone artisanale de la Haie Gautrais (qui accueille notamment le Parc Expo Rennes)",
         "Le marché du vendredi existe depuis 1960 — environ 130 commerçants permanents et saisonniers (alimentation, fleurs, vêtements, bijoux...), un des plus grands marchés d'Ille-et-Vilaine",
@@ -2985,7 +2963,8 @@
         "Environ 3 200 entreprises seraient enregistrées à Bruz au sens large (dont sièges sociaux et établissements secondaires, chiffre Manageo.fr) — un chiffre à interpréter avec prudence : il inclut des sièges sociaux sans forcément d'activité physique en ville, distinct du nombre de commerces de proximité réellement visibles",
         "Gilles Daniel est le 6ème adjoint délégué à la Vie économique et à l'informatique depuis l'installation du conseil (avril 2026) — la promesse de campagne « nommer un adjoint dédié à la vie économique et à l'artisanat » (E1) est donc tenue, mais n'était pas encore trackée comme telle dans le suivi des promesses",
         "Axes du programme municipal pour ce portefeuille (Bruz Mag n°260) : favoriser l'installation de nouveaux entrepreneurs et porteurs de projets, soutenir le commerce de proximité, encourager les animations commerciales dans les zones sensibles",
-        "5 promesses de campagne dans le pilier « Économie & Commerce » : adjoint dédié (E1, tenue), rencontres trimestrielles avec les commerçants (E2), animations commerciales (E3), présence de la Ville au campus de Ker Lann (E4), circuits courts dans les achats communaux (E5) — E2 à E5 non encore documentées comme engagées"
+        "5 promesses de campagne dans le pilier « Économie & Commerce » : adjoint dédié (E1, tenue), rencontres trimestrielles avec les commerçants (E2), animations commerciales (E3), présence de la Ville au campus de Ker Lann (E4), circuits courts dans les achats communaux (E5) — E2 à E5 non encore documentées comme engagées",
+        "Ouvertures du dimanche en 2027, votées à l'unanimité le 16/11/2026 : 6 dimanches pour les commerces de détail (1er et 8 août, 28 novembre, 5, 12 et 19 décembre) et 5 pour les concessions automobiles"
       ],
       "qui_decide": [
         {
@@ -3017,7 +2996,6 @@
         "Ce que signifie concrètement « affirmer la présence de la Ville au Campus de Ker Lann » (E4) — convention, événements, représentation ?",
         "La politique d'achats communaux privilégie-t-elle réellement les circuits courts (E5) — critères dans les marchés publics ?",
         "Taux de vacance commerciale en centre-ville de Bruz — aucune donnée trouvée à ce jour, à rechercher (CCI 35, observatoire du commerce)",
-        "Renouvellement de la délibération sur les ouvertures dominicales pour 2027 — attendue à l'automne 2026 : ce sera la première décision commerce du nouveau mandat sur ce sujet.",
         "Existe-t-il (ou est-il prévu) un dispositif municipal dédié de soutien aux jeunes entreprises et associations (couveuse, coworking, pépinière) ? Recherche du 17/07/2026 : aucun programme nommé identifié à ce jour — seul le « Portail des associations » (réservation salles, subventions en ligne) existe, de façon générique, pas ciblé jeunes entreprises"
       ],
       "sources": [
@@ -3297,13 +3275,6 @@
           "source_label": "Préfecture d'Ille-et-Vilaine"
         },
         {
-          "date": "2026-10-30",
-          "titre": "[Attribution de marché] Attribution · Rennes Métropole — Travaux de diagnostics et de sécurisation pyrotechnique de la p",
-          "detail": "Rennes Métropole attribue un marché public pour réaliser des diagnostics et sécuriser la parcelle BK152 à Bruz, probablement en amont de travaux de transformation. Étape préalable aux éventuels projets de reconversion ou aménagement de ce secteur.",
-          "source_url": "https://www.economiematin.fr/attribution-de-marche-attribution-%C2%B7-rennes-metropole-travaux-de-diagnostics-et-de-securisation-pyrotechnique-de-la-parcelle-bk152-a-bruz",
-          "source_label": "Economie Matin"
-        },
-        {
           "date": "2026-07-17",
           "titre": "Fermeture de l'usine Bonna Sabla : le foncier de la Bihardais convoité",
           "detail": "L'usine de béton préfabriqué Bonna Sabla, implantée depuis 1966 à Bruz, a fermé au printemps 2026 (restructuration du groupe Vicat, décidée dès 2023). Une trentaine de salariés licenciés. Le foncier est en vente et suscite de l'intérêt. Un document prospectif IAUR (workshop \"ZAE 2050\") envisage, à titre d'hypothèse d'étude, une reconversion du site en parc écologique — via acquisition amiable puis, en dernier recours, droit de préemption urbain ou expropriation. Aucune décision officielle de préemption n'est confirmée à ce jour.",
@@ -3353,7 +3324,7 @@
         },
         {
           "nom": "Collectif médical de la place Haute du Vert-Buisson (porte-parole Karine Texier)",
-          "role": "Demande la réouverture du dossier en conseil municipal — pas de pouvoir de décision, mais à l'origine de la mobilisation",
+          "role": "A demandé fin août 2026 de garder le nom « Vert-Buisson » pour la partie haute de la place ; le maire a maintenu sa décision — pas de pouvoir de décision",
           "niveau": "autre"
         }
       ],
@@ -3365,7 +3336,6 @@
         }
       ],
       "ce_quon_suit": [
-        "La réouverture — ou non — du dossier en conseil municipal, demandée le 27/08 par le Collectif médical de la place Haute face au maintien de la décision par Jean-René Houssin",
         "Une délibération créant formellement le Conseil municipal des jeunes ou le Conseil des sages",
         "La désignation effective d'élus référents par quartier, avec un périmètre et des coordonnées communiquées aux habitants",
         "La mise en place d'un rythme régulier (et non plus ponctuel) de réunions dans chaque quartier",
@@ -3519,7 +3489,7 @@
         "Gymnase du complexe sportif du collège Pierre Brossolette (400 m² parquet)",
         "Équipements extérieurs en accès libre : boulodrome, city stade de la Plaine Yann-Fañch Kemener, terrain de beach-volley, deux terrains de basket 3x3, parcours d'orientation au Parc de l'An 2000, site d'escalade au Boël, plusieurs terrains engazonnés de football et rugby, espaces fitness extérieurs (Siméon Beliard et Parc de l'An 2000), courts de tennis extérieurs et couverts (halle Yannick Noah)",
         "City stade de Siméon Beliard : installé en 2023 pour 380 000 €, à 20 mètres de quatre maisons, il a été démonté les 27 et 28 mai 2026 après les plaintes des riverains pour le bruit. Il reste sur place le terrain de basket. Le maire a annoncé une reconstruction près du skate-park, pour 250 000 à 300 000 € (détail dans le dossier D12)",
-        "Aucun projet de nouveau gymnase ou d'extension d'équipement sportif communal identifié à ce jour (recherche web + page mairie, 17/07/2026) — le seul équipement sportif en projet connu est lié au 4e groupe scolaire Ker Lann Sud (D10), pas un équipement autonome"
+        "Projets connus : un nouveau boulodrome couvert, annoncé pour 2028 par la majorité (Bruz Mag n°262, aucune délibération trouvée à ce jour), et la reconstruction du foyer du football, dont le permis a été déposé le 11/12/2026. S'y ajoute l'équipement sportif lié au 4e groupe scolaire de Ker Lann Sud (D10)"
       ],
       "qui_decide": [
         {
@@ -3604,9 +3574,9 @@
         "44,1 % des 9 320 ménages bruzois sont composés d'une seule personne, pour une taille moyenne de 2,08 personnes (INSEE RP2023). C'est un chiffre élevé, et c'est le point commun aux deux extrémités de la pyramide des âges : le risque d'isolement ne concerne pas que les aînés.",
         "Le programme municipal 2026-2032 consacre une section entière — « Accompagner tous les âges de la vie et garantir l'accès aux services » — à 5 engagements (réf. P1 à P5 du tracker promesses) : déployer une Maison France Services, instaurer une commission locale d'attribution de logement avec l'ensemble des bailleurs sociaux, organiser un repas annuel des aînés, étendre la sécurité aux entrées/sorties de toutes les écoles, et améliorer l'accessibilité PMR des bâtiments et espaces publics. Trois d'entre eux (P1, P2, P4) sont affichés à l'horizon 2026-2027, soit la première moitié du mandat.",
         "Vérification du 07/09/2026 sur la liste officielle des structures labellisées France Services (3 068 structures, mise à jour du 06/09/2026, data.gouv.fr) : il n'y a aucune France Services à Bruz. Sur les 33 structures d'Ille-et-Vilaine, les plus proches sont Guichen (7,7 km, Vallons de Haute Bretagne Communauté), Bréal-sous-Montfort (9,1 km, Brocéliande Communauté) et le Pimms Médiation de Rennes (9,5 km) — ce dernier étant la seule structure labellisée de toute Rennes Métropole. L'engagement P1 reste donc entier. ⚠️ Attention à un homonyme trompeur : la structure de Bréal-sous-Montfort est domiciliée « 2 rue de Bruz » — c'est une adresse de rue, pas une implantation bruzoise.",
-        "Un repas des aînés est programmé le dimanche 18 octobre 2026 à 12h à l'espace Vau Gaillard, ouvert aux Bruzois de 75 ans et plus avec un accompagnant, organisé par le CCAS. Il est affiché complet sur le site de la ville. Ce que nous n'avons pas pu établir à ce jour : s'il s'agit d'une première édition répondant à l'engagement P3, ou de la reconduction d'une tradition du CCAS antérieure au mandat — la réponse change le statut de la promesse.",
-        "La Semaine Bleue se tient à Bruz du 5 au 11 octobre 2026, et la ville annonce explicitement une « première édition à Bruz », sur le thème national « Relions tous les âges dans des territoires engagés ». La programmation mobilise l'essentiel du maillage social de la commune — Maison Helena, EHPAD Les Bruyères, Centre social l'Escale, Petites Cantines, Médiathèque, Maison des jeunes, service jeunesse. Temps fort : un livre intergénérationnel écrit par des jeunes à partir des récits d'aînés, remis le 11 octobre avec le Crédit Agricole 35.",
-        "Sur l'engagement P4 (sécurité aux abords des écoles), la ville a ouvert une offre d'emploi d'« Agent de sécurité des abords des écoles » (catégorie C, temporaire, candidatures jusqu'au 30 septembre 2026). C'est un premier signal concret, mais un recrutement ponctuel ne vaut pas l'extension « à toutes les écoles » promise : le périmètre couvert n'est pas public.",
+        "Un repas des aînés était programmé le dimanche 18 octobre 2026 à 12h à l'espace Vau Gaillard, ouvert aux Bruzois de 75 ans et plus avec un accompagnant, organisé par le CCAS. Il affichait complet sur le site de la ville. Ce que nous n'avons pas pu établir à ce jour : s'il s'agit d'une première édition répondant à l'engagement P3, ou de la reconduction d'une tradition du CCAS antérieure au mandat — la réponse change le statut de la promesse.",
+        "La Semaine Bleue était organisée à Bruz du 5 au 11 octobre 2026, et la ville a annoncé explicitement une « première édition à Bruz », sur le thème national « Relions tous les âges dans des territoires engagés ». La programmation a mobilisé l'essentiel du maillage social de la commune — Maison Helena, EHPAD Les Bruyères, Centre social l'Escale, Petites Cantines, Médiathèque, Maison des jeunes, service jeunesse. Temps fort : un livre intergénérationnel écrit par des jeunes à partir des récits d'aînés, remis le 11 octobre avec le Crédit Agricole 35.",
+        "Sur l'engagement P4 (sécurité aux abords des écoles), la ville avait ouvert une offre d'emploi d'« Agent de sécurité des abords des écoles » (catégorie C, temporaire, candidatures jusqu'au 30 septembre 2026). C'est un premier signal concret, mais un recrutement ponctuel ne vaut pas l'extension « à toutes les écoles » promise : le périmètre couvert n'est pas public.",
         "Le maillage existant sur lequel s'appuie ce pilier est déjà dense : CCAS (6bis rue des Planches), Centre social l'Escale, EHPAD Les Bruyères, résidence seniors Maison Helena (ouverte début 2026), Petites Cantines, Médiathèque, Maison des jeunes (10-25 ans). L'enjeu du mandat porte moins sur la création d'équipements que sur la coordination et l'accès aux droits."
       ],
       "qui_decide": [
@@ -3814,7 +3784,7 @@
         {
           "nom": "LPO Bretagne",
           "role": "Association partenaire : diagnostics écologiques, animations, refuges, formation des services ; reçoit la subvention de la convention 2027-2029",
-          "niveau": "commune"
+          "niveau": "autre"
         },
         {
           "nom": "Rennes Métropole",
