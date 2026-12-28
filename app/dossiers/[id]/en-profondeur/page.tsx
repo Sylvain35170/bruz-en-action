@@ -182,19 +182,56 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
               remplacement éventuel des plus anciennes ne sont pas encore décidés.{" "}
               <em>Source : Philippe Pagès, adjoint à la sécurité (décembre 2026).</em>
             </InfoBox>
-            <InfoBox icon="❓" titre="Ce qu'on ne sait pas">
-              Le budget de la police municipale n&apos;apparaît pas en ligne propre dans les documents budgétaires publiés. On ne connaît
-              pas non plus les plages horaires de patrouille, ni la date et la délibération d&apos;origine du dispositif de vidéoprotection
-              existant.
+            <InfoBox icon="⚖️" titre="Une loi pourrait élargir les missions de la police municipale">
+              Un projet de loi permettrait aux communes volontaires de confier de nouveaux pouvoirs à leur police municipale. Les agents
+              pourraient constater certains délits du quotidien et les sanctionner par une amende : vente à la sauvette, occupation d&apos;un hall
+              d&apos;immeuble, conduite sans permis, vente d&apos;alcool à des mineurs…
+              <br /><br />
+              <strong>Qui déciderait ?</strong>{" "}Le maire, après un vote du conseil municipal. Il faudrait aussi des agents formés, un
+              encadrement qualifié et une convention avec l&apos;État. Pour ces missions, les agents agiraient sous l&apos;autorité du procureur.
+              <br /><br />
+              <strong>Où en est le texte ?</strong>{" "}Le Sénat l&apos;a voté en février 2026. L&apos;Assemblée nationale doit en débattre à partir du
+              11 janvier 2027. Rien n&apos;est donc encore en vigueur, et le contenu peut changer. Nous suivrons le dossier.{" "}
+              <em>Sources : <a href="https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53096" target="_blank" rel="noopener noreferrer" style={{ color: "#2563eb" }}>Assemblée nationale</a> ; <a href="https://www.maire-info.com/polices-municipales/le-projet-de-loi-a-police-municipale-a-sera-da-battu-a-lassembla-e-nationale-le-11-janvier-art26-31412" target="_blank" rel="noopener noreferrer" style={{ color: "#2563eb" }}>Maire-info</a> ; <a href="https://lcp.fr/actualites/police-municipale-amendes-controles-que-changerait-la-loi-adoptee-en-commission-435703" target="_blank" rel="noopener noreferrer" style={{ color: "#2563eb" }}>LCP</a>.</em>
+            </InfoBox>
+            <InfoBox icon="🕐" titre="Missions et horaires à Bruz : aujourd'hui, et demain ?">
+              <strong>Les missions aujourd&apos;hui.</strong>{" "}La Ville en publie la liste : faire appliquer les arrêtés du maire, sécuriser la sortie des écoles,
+              contrôler le stationnement et la vitesse, surveiller les manifestations et les bâtiments communaux, l&apos;opération
+              « Tranquillité vacances », la prévention routière.
+              <br /><br />
+              <strong>Et demain ?</strong>{" "}Si la loi est adoptée, deux voies seront possibles : garder ces missions de proximité, avec une équipe
+              plus nombreuse, ou y ajouter la sanction de certains délits. Ce second choix demanderait de la formation et de l&apos;encadrement.
+              La Ville n&apos;a pas, à notre connaissance, pris position sur ce point.
+              <br /><br />
+              <strong>Les horaires.</strong>{" "}L&apos;accueil est ouvert du lundi au vendredi, de 9 h à 12 h et de 14 h à 17 h 30. Les horaires de
+              patrouille, eux, ne sont pas publiés. La fiche de poste du futur responsable donne un indice : des horaires variables, avec des
+              soirées, des week-ends et des jours fériés.{" "}
+              <em>Sources : Ville de Bruz, <a href="https://www.ville-bruz.fr/mon-quotidien/tranquilite-publique-et-securite/police-municipale/" target="_blank" rel="noopener noreferrer" style={{ color: "#2563eb" }}>page police municipale</a> et <a href="https://www.ville-bruz.fr/offres-emploi/responsable-du-service-police-municipale/" target="_blank" rel="noopener noreferrer" style={{ color: "#2563eb" }}>offre d&apos;emploi</a> (décembre 2026).</em>
             </InfoBox>
             <InfoBox icon="🔍" titre="Ce qu'on attend">
-              La date d&apos;arrivée du chef de service, celle du 6e policier, le budget et les missions. Pour les caméras : les lieux, le type et le
-              coût.
+              La date d&apos;arrivée du chef de service, celle du 6e policier, le budget, les horaires de patrouille et les missions de l&apos;équipe. Pour les
+              caméras : les lieux, le type et le coût. Et une réponse sur l&apos;hôtel de police promis pendant la campagne : verra-t-il le jour,
+              où et quand ?
             </InfoBox>
           </section>
 
           <section style={{ marginBottom: 48 }}>
             <SectionTitle>La vidéoprotection : un débat qui arrive</SectionTitle>
+            <InfoBox icon="💡" titre="Vidéoprotection ou vidéosurveillance : quelle différence ?">
+              <strong>La vidéoprotection</strong>{" "}filme la voie publique et les lieux ouverts au public : une rue, une place, une gare. Sur la
+              voie publique, seules les autorités publiques, comme la mairie, peuvent installer des caméras, avec l&apos;autorisation du
+              préfet. Les images sont conservées un mois au maximum.
+              <br /><br />
+              <strong>La vidéosurveillance</strong> filme des lieux fermés au public : un entrepôt, une réserve de magasin, des bureaux.
+              <br /><br />
+              Les 53 caméras de la Ville relèvent donc de la <strong>vidéoprotection</strong>. Leurs images ne sont pas regardées en
+              direct : elles sont consultées après coup, à la demande de la gendarmerie, pour aider une enquête.
+              <br /><br />
+              <strong>Ailleurs, un autre usage :</strong>{" "}Cesson-Sévigné a aussi choisi la vidéoprotection, avec 67 caméras fin 2025, mais la
+              Ville y a prévu un centre de supervision. L&apos;objectif : que des agents suivent des images en direct et puissent verbaliser à distance certaines
+              infractions routières. C&apos;est ce suivi en direct que l&apos;on appelle souvent, dans le langage courant, « vidéosurveillance ».{" "}
+              <em>Sources : <a href="https://www.cnil.fr/fr/cnil-direct/question/videoprotection-videosurveillance-cest-quoi-la-difference" target="_blank" rel="noopener noreferrer" style={{ color: "#2563eb" }}>CNIL</a> ; <a href="https://www.ville-cesson-sevigne.fr/wp-content/uploads/2025/11/cim-du-1er-decembre-2025.pdf" target="_blank" rel="noopener noreferrer" style={{ color: "#2563eb" }}>Ville de Cesson-Sévigné, décembre 2025</a>.</em>
+            </InfoBox>
             <p style={{ fontSize: 14, color: "#475569", lineHeight: 1.7, marginBottom: 20 }}>
               Bruz a déjà 53 caméras, et 16 de plus sont à l&apos;étude. La lecture de plaques est une option examinée, selon son coût. La
               reconnaissance faciale, elle, n&apos;est pas autorisée à ce jour, et la Ville indique qu&apos;elle respectera la réglementation. Étendre
@@ -212,7 +249,7 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
               ))}
             </div>
             <p style={{ fontSize: 13, color: "#94a3b8", marginTop: 16 }}>
-              Si la mairie souhaite installer de nouvelles caméras, cela nécessitera une délibération du conseil municipal, une autorisation préfectorale et un avis de la CNIL. Ce sera un moment de débat public.
+              Si la mairie souhaite installer de nouvelles caméras, il faudra une autorisation du préfet. Le sujet pourra aussi être débattu en conseil municipal.
             </p>
           </section>
 
@@ -222,9 +259,9 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
               {[
                 { q: "Combien d'agents de PM faut-il pour « doubler » ?", d: "Le maire a donné la base au conseil municipal du 14 décembre 2026 : passer de 3 policiers municipaux à 6 d'ici la fin du mandat. Avec le policier affecté le 1er février 2027 et le futur chef de service, l'équipe en compterait 5. Restent le calendrier et le coût." },
                 { q: "Quel est le budget PM 2026 ?", d: "Le budget 2026 crée un poste de police municipale (+3 ETP au total, avec les marchés publics et l'Atlas de la biodiversité), mais le coût total de la PM n'apparaît pas en ligne propre dans les documents publiés." },
-                { q: "Quelles sont les plages horaires de patrouille ?", d: "La PM patrouille-t-elle la nuit ? Les week-ends ? Aucune information publique disponible." },
+                { q: "Quelles sont les plages horaires de patrouille ?", d: "Elles ne sont pas publiées. La fiche de poste du futur responsable prévoit des soirées, des week-ends et des jours fériés. Avec une équipe plus nombreuse, les patrouilles seront-elles plus fréquentes à ces moments-là ?" },
                 { q: "Que disent les chiffres de délinquance ?", d: "Ils sont publics (ministère de l'Intérieur) et contrastés : en 2025, les cambriolages atteignent leur plus haut niveau en dix ans (68, +28 % sur un an), tandis que violences physiques, dégradations et escroqueries baissent sur un an. Détail dans le dossier D07." },
-                { q: "Une convention PM-gendarmerie existe-t-elle ?", d: "Les communes peuvent signer des conventions de coordination avec la gendarmerie. Bruz en a-t-elle une ? Avec quel contenu ?" },
+                { q: "Que prévoit la convention avec la gendarmerie ?", d: "Une convention de coordination avec l'État est obligatoire à partir de 3 policiers municipaux, ou s'ils travaillent la nuit, entre 23 h et 6 h. Comment celle de Bruz répartit-elle les rôles ?" },
               ].map(({ q, d }, i) => (
                 <div key={i} style={{ background: "#fff", border: "1px solid #e2e8f0", borderLeft: "3px solid #E8A040", borderRadius: 8, padding: "16px 20px" }}>
                   <div style={{ fontSize: 14, fontWeight: 700, color: "#0f172a", marginBottom: 6 }}>{q}</div>
@@ -238,13 +275,13 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
             <div style={{ background: "#fff8f5", border: "1px solid #fed7aa", borderLeft: "4px solid #E8A040", borderRadius: 12, padding: "24px 28px" }}>
               <div style={{ fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.08em", color: "#E8A040", marginBottom: 10 }}>Notre lecture — position de Bruz en Action</div>
               <p style={{ margin: "0 0 14px", fontSize: 15, fontWeight: 700, color: "#0f172a", lineHeight: 1.5 }}>
-                Le sentiment de sécurité, ça se construit avec des données — pas des slogans.
+                Le chantier de la sécurité avance, et nous en sommes heureux.
               </p>
               <p style={{ margin: "0 0 12px", fontSize: 14, color: "#334155", lineHeight: 1.75 }}>
-                Bruz en Action n&apos;a pas de position sur le niveau de sécurité à Bruz, et les chiffres sont contrastés : cambriolages au plus haut depuis dix ans en 2025, violences et dégradations en baisse sur un an. Mais on a une attente : que les décisions sur la PM et la vidéoprotection s'appuient sur des données publiques, pas sur un sentiment ou une posture politique.
+                Un quatrième policier municipal arrive le 1er février, un poste de chef de service est créé et l&apos;étude sur les caméras est lancée : les engagements pris pendant la campagne se concrétisent. Merci aux élus et aux agents qui y travaillent, et à Philippe Pagès d&apos;avoir pris le temps de répondre à nos questions.
               </p>
               <p style={{ margin: 0, fontSize: 14, color: "#334155", lineHeight: 1.75 }}>
-                Présenter les chiffres de délinquance en conseil municipal, et chiffrer le calendrier du doublement promis — c'est le minimum pour que les Bruzois puissent juger sur pièces.
+                Nous continuerons à suivre ce chantier et à partager les étapes et les chiffres publics avec les habitants, pour que chacun puisse se faire son avis.
               </p>
             </div>
           </section>
@@ -253,6 +290,7 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
             <SectionTitle>Ce qu'on va surveiller</SectionTitle>
             <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
               {[
+                { periode: "Janvier 2027", description: "Débat à l'Assemblée nationale, à partir du 11 janvier, sur le projet de loi qui permettrait d'élargir les missions des polices municipales.", importance: "haute" },
                 { periode: "Début 2027", description: "Arrivée d'un policier supplémentaire le 1er février et recrutement du chef de service : l'équipe passerait de 3 à 5 policiers.", importance: "haute" },
                 { periode: "2027", description: "Calendrier du doublement des effectifs promis — budget et nombre de postes.", importance: "haute" },
                 { periode: "2027", description: "Suites de l'audit de la gendarmerie sur la vidéoprotection : lieux, type, coût et étapes de déploiement des caméras.", importance: "haute" },

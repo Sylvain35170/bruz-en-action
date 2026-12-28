@@ -54,7 +54,8 @@
 ## 🟡 À faire — Dossiers à instruire
 
 - [ ] **Prêt de 4 M€ (D03)** : versement prévu au 30/06/2026 (maquette du BP 2026), à confirmer dans le CFU 2026 (printemps 2027).
-- [ ] **D07 — à préciser avec Philippe Pagès** : le chef de service est-il compris dans les 6 policiers ? les 16 caméras sont-elles toutes prévues en 2027 ? l'hôtel de police est-il engagé ? Confirmer aussi les 6 000 étudiants de Ker Lann (source : Wikipédia).
+- [ ] **D07 — projet de loi polices municipales** : débat à l'Assemblée à partir du 11/01/2027, puis commission mixte paritaire si le texte est modifié. Mettre à jour « En profondeur » et la liste « ce qu'on suit » selon le vote.
+- [ ] **D07 — à préciser avec Philippe Pagès** : les 16 caméras sont-elles toutes prévues en 2027 ? l'hôtel de police est-il engagé ? Confirmer aussi les 6 000 étudiants de Ker Lann (source : Wikipédia).
 - [ ] **D07 — police municipale** : vérifier l'arrivée du policier supplémentaire (01/02/2027) et le recrutement du chef de service, puis mettre à jour D07, « En profondeur » et la promesse S1.
 - [ ] **Ton — avis du bureau** : « Nous soutenons la majorité Houssin » (« En profondeur » D01) alors que D03 et D07 disent sans position ; « mal implantés » (titre D12) ; « déclarations ambiguës » (D11).
 - [ ] **Programmes immobiliers de Ker Lann (D20)** — Patrick en a évoqué deux (25/12), à identifier avec lui. Candidats : My Campus (Bouygues, déjà dans D20 ; 75 logements sociaux Néotoa en plus selon PSS-archi) et Kleezi (Lamotte, 35 rue Louis-Blériot, 87 ou 90 logements, livraison T2 2029, absent du site). Vérifier dans le registre ADS avant de publier.

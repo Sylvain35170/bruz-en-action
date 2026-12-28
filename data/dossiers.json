@@ -1776,6 +1776,9 @@
       ],
       "ce_quon_suit": [
         "Quand le chef de service de la police municipale prendra-t-il son poste, et quand le 6e policier sera-t-il recruté ?",
+        "Quels seront les horaires de patrouille et les priorités de l'équipe renforcée, notamment en soirée et le week-end ?",
+        "Le projet de loi sur les polices municipales, débattu à l'Assemblée nationale à partir du 11 janvier 2027, sera-t-il adopté ? Si oui, le maire et le conseil municipal choisiront-ils d'élargir les missions de la police municipale de Bruz ?",
+        "L'hôtel de police « visible et accessible » promis pendant la campagne verra-t-il le jour ? Si oui, où et quand ?",
         "Le budget alloué à la police municipale dans les comptes 2026/2027 — en hausse mesurable ou stable ?",
         "Combien de caméras seront retenues sur les 16 proposées par la gendarmerie, à quels endroits, pour quel coût et avec quelle technologie ? Combien des 53 caméras actuelles faudra-t-il remplacer ?",
         "L'effectif réel de la brigade territoriale mobile de gendarmerie atteint-il les 6 militaires annoncés au 1er août 2026 ?",
@@ -1814,6 +1817,10 @@
         {
           "label": "Conseil municipal du 14/12/2026 (vidéo)",
           "url": "https://youtu.be/u1lg6PzCBKE"
+        },
+        {
+          "label": "Assemblée nationale — projet de loi sur les polices municipales et les gardes champêtres",
+          "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53096"
         }
       ],
       "actus_recentes": [
