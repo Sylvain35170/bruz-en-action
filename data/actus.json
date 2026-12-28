@@ -306,6 +306,7 @@
       "impact": "La friche appartient à Rennes Métropole, qui veut y accueillir des entreprises, avec plus de 150 emplois visés. Nous suivons la sécurisation du site et le calendrier du projet.",
       "titre": "Rave-party dans l'ancienne usine Bonna Sabla : ce qui s'est passé le week-end du 5-6 décembre",
       "source_url": "https://www.ille-et-vilaine.gouv.fr/Actualites/Espace-presse/Communiques-de-presse/2026/Rassemblement-musical-interdit-en-cours-a-Bruz",
+      "source_url_expiree": true,
       "source_label": "Préfecture d'Ille-et-Vilaine",
       "date": "2026-12-07",
       "type": "analyse",
@@ -406,6 +407,7 @@
       "date": "2026-11-25",
       "detail": "Le réseau STAR propose des trajets gratuits le samedi durant quatre dates avant Noël. Mesure facilitant l'accès aux transports en commun pour les habitants de Bruz.",
       "source_url": "https://www.ville-bruz.fr/actualites/reseau-star-4-samedis-gratuits-pour-preparer-noel/",
+      "source_url_expiree": true,
       "source_label": "Mairie de Bruz — Actualités",
       "type": "mairie",
       "dossier": "D01"
@@ -536,6 +538,7 @@
       "date": "2026-11-12",
       "detail": "Novembre Bleu est une campagne de sensibilisation au cancer de la prostate portée par la commune de Bruz. L'initiative s'inscrit dans les actions municipales de prévention santé et de bien-être.",
       "source_url": "https://www.ville-bruz.fr/actualites/novembre-bleu/",
+      "source_url_expiree": true,
       "source_label": "Mairie de Bruz — Actualités",
       "type": "mairie",
       "dossier": "D25"
@@ -605,6 +608,7 @@
       "date": "2026-10-22",
       "detail": "La mairie de Bruz accorde une dérogation temporaire aux restrictions d'eau pour la période de la Toussaint. Cette mesure permet aux habitants de Bruz de maintenir certains usages saisonniers tout en préservant les ressources.",
       "source_url": "https://www.ville-bruz.fr/actualites/restriction-deau-derogation-temporaire-pour-la-toussaint/",
+      "source_url_expiree": true,
       "source_label": "Mairie de Bruz — Actualités",
       "type": "mairie",
       "dossier": "D13"
@@ -765,6 +769,7 @@
       "date": "2026-10-06",
       "detail": "Deuxième session du 26 au 30 octobre : ateliers aux arts plastiques de Bruz, traçage puis mise en couleur des murs de la gare avec l'artiste bruzois Dino Voodoo. Ouvert dès 14 ans, places limitées, inscription auprès de la mairie.",
       "source_url": "https://www.ville-bruz.fr/actualites/participez-a-la-fresque-de-la-gare-de-dino-voodoo/",
+      "source_url_expiree": true,
       "source_label": "Mairie de Bruz — Actualités",
       "type": "mairie",
       "dossier": "D01"
@@ -826,6 +831,7 @@
       "date": "2026-09-09",
       "detail": "La mairie de Bruz annonce la fermeture du sentier de randonnée GR 39 au niveau de la DGA. Les raisons de cette fermeture (travaux, maintenance ou sécurité) ne sont pas détaillées dans le communiqué.",
       "source_url": "https://www.ville-bruz.fr/actualites/fermeture-gr39-halage-dga/",
+      "source_url_expiree": true,
       "source_label": "Mairie de Bruz — Actualités",
       "type": "mairie",
       "dossier": "D05"
@@ -856,6 +862,7 @@
       "date": "2026-09-05",
       "detail": "La Semaine Bleue est une action annuelle dédiée à la solidarité intergénérationnelle et au bien-être des seniors. La mairie de Bruz y participe pour accompagner les habitants âgés de la commune.",
       "source_url": "https://www.ville-bruz.fr/actualites/semaine-bleue/",
+      "source_url_expiree": true,
       "source_label": "Mairie de Bruz — Actualités",
       "type": "mairie",
       "dossier": "D25"
@@ -916,6 +923,7 @@
       "date": "2026-08-27",
       "detail": "Le 27 août 2026, la mairie de Bruz alerte ses habitants sur une recrudescence des cambriolages « ces dernières semaines » (sans chiffres communiqués) et rappelle les conseils de sécurisation du domicile. Elle met en avant l'Opération Tranquillité Vacances — service gratuit de la police municipale qui assure des passages réguliers devant les domiciles signalés absents — et les numéros de la gendarmerie (02 99 52 61 06) et de la police municipale (02 99 05 44 04).",
       "source_url": "https://www.ville-bruz.fr/actualites/cambriolages-a-bruz-proteger-son-domicile/",
+      "source_url_expiree": true,
       "source_label": "Mairie de Bruz — Actualités",
       "type": "mairie",
       "dossier": "D07"
@@ -926,6 +934,7 @@
       "date": "2026-08-20",
       "detail": "Évolutions du réseau STAR à partir de fin août 2026 (le site de la mairie indique par erreur « lundi 31 septembre », date inexistante — le 31 août 2026 tombe un lundi et correspond au calendrier habituel de rentrée). Ligne 91 (desserte Bruz) : nouvel arrêt « Haye de Pan », suppression de l'arrêt « Doublé », arrêt de la circulation le samedi. Lignes C7/C7ex : bus supplémentaires aux heures de pointe en semaine et les dimanches/jours fériés.",
       "source_url": "https://www.ville-bruz.fr/actualites/du-nouveau-sur-le-reseau-star/",
+      "source_url_expiree": true,
       "source_label": "Mairie de Bruz — Actualités",
       "type": "mairie",
       "dossier": "D01"
@@ -956,6 +965,7 @@
       "date": "2026-08-12",
       "detail": "La commune de Bruz relaye les recommandations de prévention des incendies applicables en Ille-et-Vilaine pendant la période estivale. Cet article sensibilise les habitants aux risques saisonniers et aux mesures de sécurité essentielles.",
       "source_url": "https://www.ville-bruz.fr/actualites/risque-dincendie-les-regles-a-respecter-en-ille-et-vilaine/",
+      "source_url_expiree": true,
       "source_label": "Mairie de Bruz — Actualités",
       "type": "mairie",
       "dossier": "D13"
@@ -995,6 +1005,7 @@
       "date": "2026-08-12",
       "detail": "La mairie de Bruz met en place trois parcours à vélo permettant aux Bruzois et aux Bruzoises de découvrir le patrimoine local et les atouts de la commune. Cette initiative s'inscrit dans une politique municipale de mobilité douce et de valorisation du territoire bruzois.",
       "source_url": "https://www.ville-bruz.fr/actualites/trois-parcours-velo-pour-decouvrir-bruz-et-son-patrimoine/",
+      "source_url_expiree": true,
       "source_label": "Mairie de Bruz — Actualités",
       "type": "mairie",
       "dossier": "D05"
@@ -1004,7 +1015,7 @@
       "titre": "Risque d'incendie : l'accès aux massifs forestiers interdit la nuit",
       "date": "2026-07-31",
       "detail": "La Préfecture d'Ille-et-Vilaine a pris un arrêté réglementant l'accès aux massifs forestiers, le département étant classé en risque sévère d'incendie de forêt après la sécheresse. À compter du 29 juillet 2026 et jusqu'à nouvel ordre, l'accès aux bois, forêts et landes est interdit de 21 h à 5 h aux piétons, cyclistes et cavaliers, ainsi que le bivouac. 69 communes sont concernées ; la Ville de Bruz relaie la mesure en citant plusieurs communes voisines (Guichen, Laillé, Goven). La liste préfectorale ne permet pas, en l'état de cette publication, de confirmer que Bruz y figure.",
-      "source_url": "https://www.ville-bruz.fr/actualites/risque-dincendie-lacces-aux-massifs-forestiers-interdit-la-nuit/",
+      "source_url": "https://web.archive.org/web/20260816044538/https://www.ville-bruz.fr/actualites/risque-dincendie-lacces-aux-massifs-forestiers-interdit-la-nuit/",
       "source_label": "Mairie de Bruz — Actualités",
       "type": "mairie",
       "dossier": "D13",
@@ -1047,7 +1058,7 @@
       "titre": "Rejoignez le Comité mobilités",
       "date": "2026-07-08",
       "detail": "La mairie lance un Comité mobilités destiné à associer les habitants de Bruz à la conception des politiques de transport et déplacements. Cette démarche participative répond à un engagement clé du mandat.",
-      "source_url": "https://www.ville-bruz.fr/actualites/rejoignez-le-comite-mobilites/",
+      "source_url": "https://web.archive.org/web/20260718000246/https://www.ville-bruz.fr/actualites/rejoignez-le-comite-mobilites/",
       "source_label": "Mairie de Bruz — Actualités",
       "type": "mairie",
       "dossier": "D01"
@@ -1204,7 +1215,7 @@
     {
       "id": "mairie-daa02d",
       "titre": "40ème édition du Téléthon",
-      "source_url": "https://www.ville-bruz.fr/actualites/40eme-edition-du-telethon/",
+      "source_url": "https://web.archive.org/web/20260718000625/https://www.ville-bruz.fr/actualites/40eme-edition-du-telethon/",
       "source_label": "Mairie de Bruz — Actualités",
       "date": "2026-06-18",
       "detail": "",
@@ -1213,7 +1224,7 @@
     {
       "id": "mairie-cd909e",
       "titre": "Un été au manoir saison #3",
-      "source_url": "https://www.ville-bruz.fr/actualites/un-ete-au-manoir-saison-3/",
+      "source_url": "https://web.archive.org/web/20260717230910/https://www.ville-bruz.fr/actualites/un-ete-au-manoir-saison-3/",
       "source_label": "Mairie de Bruz — Actualités",
       "date": "2026-06-18",
       "detail": "",
@@ -1223,7 +1234,7 @@
     {
       "id": "mairie-a806a4",
       "titre": "Retour des services municipaux à l’Hôtel de Ville",
-      "source_url": "https://www.ville-bruz.fr/actualites/retour-des-services-municipaux-a-lhotel-de-ville/",
+      "source_url": "https://web.archive.org/web/20260717232536/https://www.ville-bruz.fr/actualites/retour-des-services-municipaux-a-lhotel-de-ville/",
       "source_label": "Mairie de Bruz — Actualités",
       "date": "2026-06-18",
       "detail": "",
@@ -1232,7 +1243,7 @@
     {
       "id": "mairie-6ffc76",
       "titre": "Alerte aux chenilles processionnaires du chêne",
-      "source_url": "https://www.ville-bruz.fr/actualites/alerte-aux-chenilles-processionnaires-du-chene/",
+      "source_url": "https://web.archive.org/web/20260718001215/https://www.ville-bruz.fr/actualites/alerte-aux-chenilles-processionnaires-du-chene/",
       "source_label": "Mairie de Bruz — Actualités",
       "date": "2026-06-18",
       "detail": "",
@@ -1261,7 +1272,7 @@
     {
       "id": "mairie-bdb184",
       "titre": "8 nouvelles bornes de recharge pour voitures électriques à Bruz",
-      "source_url": "https://www.ville-bruz.fr/actualites/8-nouvelles-bornes-de-recharge-pour-voitures-electriques-a-bruz/",
+      "source_url": "https://web.archive.org/web/20260614005245/https://www.ville-bruz.fr/actualites/8-nouvelles-bornes-de-recharge-pour-voitures-electriques-a-bruz/",
       "source_label": "Mairie de Bruz — Actualités",
       "date": "2026-06-18",
       "detail": "",
@@ -1270,7 +1281,7 @@
     {
       "id": "mairie-15a3ea",
       "titre": "Inscription au transport scolaire BreizhGo",
-      "source_url": "https://www.ville-bruz.fr/actualites/inscription-au-transport-scolaire-breizhgo/",
+      "source_url": "https://web.archive.org/web/20260614012252/https://www.ville-bruz.fr/actualites/inscription-au-transport-scolaire-breizhgo/",
       "source_label": "Mairie de Bruz — Actualités",
       "date": "2026-06-18",
       "detail": "",
@@ -2131,6 +2142,7 @@
       "cm_lie": "CM-2026-03-20",
       "source_label": "Semaine à Bruz n°850",
       "source_url": "https://www.ville-bruz.fr/wp-content/uploads/2026/03/Semaine-a-Bruz-n%C2%B0850-du-19-mars-au-2-avril-2026.pdf",
+      "source_url_expiree": true,
       "dossier": "D03"
     },
     {
@@ -2147,7 +2159,7 @@
     {
       "id": "mairie-3133d1",
       "titre": "L'Ille-et-Vilaine passe en vigilance sécheresse",
-      "source_url": "https://www.ville-bruz.fr/actualites/alerte-secheresse/",
+      "source_url": "https://web.archive.org/web/20260816044515/https://www.ville-bruz.fr/actualites/alerte-secheresse/",
       "source_label": "Mairie de Bruz — Actualités",
       "date": "2026-07-01",
       "resume": "L'Ille-et-Vilaine passe en vigilance sécheresse, impactant la gestion des ressources en eau à Bruz. La mairie active ses protocoles de restriction et ses mesures de sensibilisation face à cette alerte climatique.",

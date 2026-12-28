@@ -19,7 +19,7 @@ interface CoupDePouce {
   /** Dernier jour de validité explicite (ex. événement daté) — prime sur l'exposition par défaut. */
   date_fin?: string | null;
   active: boolean;
-  source?: { label: string; url: string } | null;
+  source?: { label: string; url: string; url_expiree?: boolean } | null;
 }
 
 /** Durée d'exposition par défaut faute de `date_fin` explicite : 3 mois depuis le dernier signal. */
@@ -166,7 +166,8 @@ export default function CoupDePoucePage() {
                       {(item.source || item.date_fin) && (
                         <div style={{ marginTop: 10, paddingTop: 10, borderTop: "1px solid #f1f5f9", fontSize: 12, color: "#64748b", display: "flex", gap: 12, flexWrap: "wrap" }}>
                           {item.date_fin && <span>Jusqu&apos;au {fmtDate(item.date_fin)}</span>}
-                          {item.source && (
+                          {item.source?.url_expiree && <span>Source : {item.source.label}</span>}
+                          {item.source && !item.source.url_expiree && (
                             <a href={item.source.url} target="_blank" rel="noopener noreferrer"
                               style={{ color: "#64748b", textDecoration: "underline" }}>
                               Source : {item.source.label}

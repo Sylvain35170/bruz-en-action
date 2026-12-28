@@ -1034,7 +1034,7 @@
           "sources": [
             {
               "label": "Mairie de Bruz — Actualités",
-              "url": "https://www.ville-bruz.fr/actualites/places-de-stationnement-a-vendre-au-parking-pagnol/"
+              "url": "https://web.archive.org/web/20260816045259/https://www.ville-bruz.fr/actualites/places-de-stationnement-a-vendre-au-parking-pagnol/"
             }
           ]
         },
@@ -1047,7 +1047,7 @@
           "sources": [
             {
               "label": "Mairie de Bruz — Actualités",
-              "url": "https://www.ville-bruz.fr/actualites/places-de-stationnement-a-vendre-au-parking-pagnol/"
+              "url": "https://web.archive.org/web/20260816045259/https://www.ville-bruz.fr/actualites/places-de-stationnement-a-vendre-au-parking-pagnol/"
             }
           ]
         },
@@ -1060,7 +1060,7 @@
           "sources": [
             {
               "label": "Mairie de Bruz — Actualités",
-              "url": "https://www.ville-bruz.fr/actualites/places-de-stationnement-a-vendre-au-parking-pagnol/"
+              "url": "https://web.archive.org/web/20260816045259/https://www.ville-bruz.fr/actualites/places-de-stationnement-a-vendre-au-parking-pagnol/"
             }
           ]
         },
@@ -1073,7 +1073,7 @@
           "sources": [
             {
               "label": "Mairie de Bruz — Actualités",
-              "url": "https://www.ville-bruz.fr/actualites/places-de-stationnement-a-vendre-au-parking-pagnol/"
+              "url": "https://web.archive.org/web/20260816045259/https://www.ville-bruz.fr/actualites/places-de-stationnement-a-vendre-au-parking-pagnol/"
             }
           ]
         },
@@ -1240,7 +1240,8 @@
         },
         {
           "label": "Semaine à Bruz n°856 (11-25 juin 2026) — confirmation date et lieu",
-          "url": "https://www.ville-bruz.fr/wp-content/uploads/2026/06/Semaine-a-Bruz-n%C2%B0856-du-11-au-25-juin-2026.pdf"
+          "url": "https://www.ville-bruz.fr/wp-content/uploads/2026/06/Semaine-a-Bruz-n%C2%B0856-du-11-au-25-juin-2026.pdf",
+          "url_expiree": true
         },
         {
           "label": "Mégalis Bretagne — Convocation Conseil municipal du 03/07/2026 (ordre du jour complet, 41 points)",
@@ -1260,7 +1261,7 @@
         },
         {
           "label": "Mairie de Bruz — Rejoignez le Comité mobilités (07/07/2026)",
-          "url": "https://www.ville-bruz.fr/actualites/rejoignez-le-comite-mobilites/"
+          "url": "https://web.archive.org/web/20260718000246/https://www.ville-bruz.fr/actualites/rejoignez-le-comite-mobilites/"
         }
       ]
     },
@@ -1728,7 +1729,8 @@
       "sources": [
         {
           "label": "Semaine à Bruz n°850 (19 mars – 2 avril 2026)",
-          "url": "https://www.ville-bruz.fr/wp-content/uploads/2026/03/Semaine-a-Bruz-n%C2%B0850-du-19-mars-au-2-avril-2026.pdf"
+          "url": "https://www.ville-bruz.fr/wp-content/uploads/2026/03/Semaine-a-Bruz-n%C2%B0850-du-19-mars-au-2-avril-2026.pdf",
+          "url_expiree": true
         },
         {
           "label": "Bruz Mag n°260 — Grand Angle : la mise en place de la nouvelle équipe",

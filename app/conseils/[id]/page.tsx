@@ -7,7 +7,7 @@ const LOGO = "/logo.png";
 
 type Deliberation = { numero: string; titre: string; vote: string; detail?: string; source_url?: string; detail_verifie?: boolean };
 type PointChaud = { sujet: string; tension: string; detail: string };
-type Source = { label: string; url: string };
+type Source = { label: string; url: string; url_expiree?: boolean };
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 type Seance = any;
@@ -260,7 +260,11 @@ export default async function SeancePage({ params }: { params: Promise<{ id: str
                   Sources
                 </h3>
                 <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
-                  {sources.map((s, i) => (
+                  {sources.map((s, i) => s.url_expiree ? (
+                    <span key={i} style={{ fontSize: 13, color: "#64748b", lineHeight: 1.5, borderBottom: "1px solid #f1f5f9", paddingBottom: 10 }}>
+                      {s.label} (document retiré par son éditeur)
+                    </span>
+                  ) : (
                     <a key={i} href={s.url} target="_blank" rel="noopener noreferrer"
                       style={{ fontSize: 13, color: "#2563eb", lineHeight: 1.5, textDecoration: "none", borderBottom: "1px solid #f1f5f9", paddingBottom: 10 }}>
                       {s.label} ↗

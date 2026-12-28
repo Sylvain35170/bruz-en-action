@@ -92,6 +92,7 @@
           "titre": "Réseau STAR : 4 samedis gratuits pour préparer Noël",
           "detail": "Le réseau STAR propose des trajets gratuits le samedi durant quatre dates avant Noël. Mesure facilitant l'accès aux transports en commun pour les habitants de Bruz.",
           "source_url": "https://www.ville-bruz.fr/actualites/reseau-star-4-samedis-gratuits-pour-preparer-noel/",
+          "source_url_expiree": true,
           "source_label": "Mairie de Bruz — Actualités"
         },
         {
@@ -113,6 +114,7 @@
           "titre": "Fresque participative de la gare avec l'artiste Dino Voodoo",
           "detail": "Deuxième session du 26 au 30 octobre : ateliers aux arts plastiques de Bruz, traçage puis mise en couleur des murs de la gare avec l'artiste bruzois Dino Voodoo. Ouvert dès 14 ans, places limitées, inscription auprès de la mairie.",
           "source_url": "https://www.ville-bruz.fr/actualites/participez-a-la-fresque-de-la-gare-de-dino-voodoo/",
+          "source_url_expiree": true,
           "source_label": "Mairie de Bruz — Actualités"
         },
         {
@@ -128,6 +130,7 @@
           "titre": "Du nouveau sur le réseau STAR !",
           "detail": "Évolutions du réseau STAR à partir de fin août 2026 (le site de la mairie indique par erreur « lundi 31 septembre », date inexistante — le 31 août 2026 tombe un lundi et correspond au calendrier habituel de rentrée). Ligne 91 (desserte Bruz) : nouvel arrêt « Haye de Pan », suppression de l'arrêt « Doublé », arrêt de la circulation le samedi. Lignes C7/C7ex : bus supplémentaires aux heures de pointe en semaine et les dimanches/jours fériés.",
           "source_url": "https://www.ville-bruz.fr/actualites/du-nouveau-sur-le-reseau-star/",
+          "source_url_expiree": true,
           "source_label": "Mairie de Bruz — Actualités"
         },
         {
@@ -141,7 +144,7 @@
           "date": "2026-07-08",
           "titre": "Rejoignez le Comité mobilités",
           "detail": "La mairie lance un Comité mobilités destiné à associer les habitants de Bruz à la conception des politiques de transport et déplacements. Cette démarche participative répond à un engagement clé du mandat.",
-          "source_url": "https://www.ville-bruz.fr/actualites/rejoignez-le-comite-mobilites/",
+          "source_url": "https://web.archive.org/web/20260718000246/https://www.ville-bruz.fr/actualites/rejoignez-le-comite-mobilites/",
           "source_label": "Mairie de Bruz — Actualités"
         },
         {
@@ -163,7 +166,7 @@
           "date": "2026-06-18",
           "titre": "Inscription au transport scolaire BreizhGo",
           "detail": "",
-          "source_url": "https://www.ville-bruz.fr/actualites/inscription-au-transport-scolaire-breizhgo/",
+          "source_url": "https://web.archive.org/web/20260614012252/https://www.ville-bruz.fr/actualites/inscription-au-transport-scolaire-breizhgo/",
           "source_label": "Mairie de Bruz — Actualités"
         },
         {
@@ -1272,7 +1275,7 @@
         },
         {
           "label": "Plaquette REV Bruz–Laillé (PDF)",
-          "url": "https://www.ville-bruz.fr/wp-content/uploads/2025/07/Travaux-damenagement-du-Reseau-express-velo-%E2%80%93-Secteur-Bruz-Laille.pdf"
+          "url": "https://web.archive.org/web/20250813195403/https://www.ville-bruz.fr/wp-content/uploads/2025/07/Travaux-damenagement-du-Reseau-express-velo-%E2%80%93-Secteur-Bruz-Laille.pdf"
         },
         {
           "label": "Mégalis Bretagne — Liste des délibérations adoptées, CM du 03/07/2026 (détail des votes)",
@@ -1383,6 +1386,7 @@
           "titre": "Fermeture du GR 39 au niveau de la DGA",
           "detail": "La mairie de Bruz annonce la fermeture du sentier de randonnée GR 39 au niveau de la DGA. Les raisons de cette fermeture (travaux, maintenance ou sécurité) ne sont pas détaillées dans le communiqué.",
           "source_url": "https://www.ville-bruz.fr/actualites/fermeture-gr39-halage-dga/",
+          "source_url_expiree": true,
           "source_label": "Mairie de Bruz — Actualités"
         },
         {
@@ -1411,6 +1415,7 @@
           "titre": "Trois parcours vélo pour découvrir Bruz et son patrimoine",
           "detail": "La mairie de Bruz met en place trois parcours à vélo permettant aux Bruzois et aux Bruzoises de découvrir le patrimoine local et les atouts de la commune. Cette initiative s'inscrit dans une politique municipale de mobilité douce et de valorisation du territoire bruzois.",
           "source_url": "https://www.ville-bruz.fr/actualites/trois-parcours-velo-pour-decouvrir-bruz-et-son-patrimoine/",
+          "source_url_expiree": true,
           "source_label": "Mairie de Bruz — Actualités"
         },
         {
@@ -1714,14 +1719,16 @@
       "featured": true,
       "last_activity": "2026-12-18",
       "date_ouverture": "2026-06-18",
-      "chapeau": "Bruz reste sous régime de gendarmerie nationale, mais sa police municipale grandit : effectif porté à 8 agents, un poste supplémentaire en cours de recrutement, agents désormais armés (catégories B et D) et équipés de caméras-piétons. Ce dossier suit l'ensemble de la chaîne sécurité locale — police municipale, gendarmerie, vidéoprotection, statistiques de délinquance — et si le renforcement promis par la majorité de Jean-René Houssin se traduit dans les faits.",
+      "chapeau": "Bruz reste sous régime de gendarmerie nationale, mais sa police municipale grandit : 5 policiers municipaux prévus en 2027, 6 d'ici la fin du mandat, agents désormais armés (catégories B et D) et équipés de caméras-piétons. Ce dossier suit l'ensemble de la chaîne sécurité locale — police municipale, gendarmerie, vidéoprotection, statistiques de délinquance — et si le renforcement promis par la majorité de Jean-René Houssin se traduit dans les faits.",
       "ce_quon_sait": [
-        "L'équipe de police municipale de Bruz compte actuellement 8 agents : 1 responsable, 3 policiers municipaux, 2 ASVP (agents de surveillance de la voie publique), 1 secrétaire et 2 agents de surveillance du passage des écoles",
-        "Un poste supplémentaire d'agent de police municipale est en cours de recrutement (création de poste, offre publiée en 2026, candidatures closes le 09/07/2026, entretiens le 20/07/2026) — l'effectif passerait à 9 agents s'il est pourvu",
-        "Objectif précisé par le maire au conseil municipal du 14/12/2026 : passer de trois policiers municipaux à six d'ici la fin du mandat. Un 4e agent est recruté, un 5e est visé",
+        "Au 1er janvier 2027, l'équipe compte 3 policiers municipaux. Un policier supplémentaire sera affecté le 1er février 2027. Un poste de chef de service est créé au 1er janvier 2027 : une fois pourvu, il portera l'équipe à 5 policiers (selon Philippe Pagès, adjoint à la sécurité, décembre 2026)",
+        "D'autres agents, qui ne sont pas policiers, travaillent à leurs côtés : 2 agents de surveillance de la voie publique (ASVP), 1 secrétaire et 1 personne pour la sortie des écoles (selon Philippe Pagès, adjoint à la sécurité, décembre 2026)",
+        "Le maire souhaite doubler l'effectif d'ici la fin du mandat, pour passer de 3 à 6 policiers municipaux (conseil municipal du 14/12/2026)",
         "Les policiers municipaux de Bruz sont habilités au port d'armes des catégories B et D et portent un gilet pare-balles — équipement nettement renforcé par rapport à une police municipale non armée",
         "Équipement de patrouille : véhicules, VTT/VAE, radios, caméras-piétons, terminal de verbalisation électronique (PVe), cinémomètre",
-        "Un dispositif de vidéoprotection existe déjà sur la commune — les agents en assurent le suivi selon la fiche de poste 2026 — mais sa date d'installation et la délibération d'origine ne sont pas documentées publiquement. La gendarmerie a remis à la Ville un diagnostic de sûreté qui propose 16 caméras supplémentaires, surtout sur des axes non équipés ; la Ville chiffre le projet et fixera des priorités, rien n'est voté (conseil municipal du 14/12/2026). Les images ne sont pas regardées en direct : elles sont consultées sur réquisition de la gendarmerie",
+        "Un dispositif de vidéoprotection existe déjà sur la commune — les agents en assurent le suivi selon la fiche de poste 2026 — mais sa date d'installation et la délibération d'origine ne sont pas documentées publiquement. Les images ne sont pas regardées en direct : elles sont consultées sur réquisition de la gendarmerie",
+        "Caméras supplémentaires : après un audit, la gendarmerie nationale conseille d'en installer 16, notamment sur des axes qui n'en sont pas pourvus. La Ville étudie le projet. Le dispositif étant coûteux, le déploiement se fera par étapes, au cours du mandat ; rien n'était voté au conseil municipal du 14/12/2026",
+        "Les lieux d'implantation des caméras supplémentaires ne sont pas décidés : l'étude est en cours avec les services techniques de la Ville et l'opérateur, avec des priorités tirées de l'audit de la gendarmerie (selon Philippe Pagès, adjoint à la sécurité, décembre 2026). Le type de caméras n'est pas encore connu. La Ville indique qu'elle respectera la réglementation, qui n'autorise pas, à ce jour, la reconnaissance faciale",
         "Délégation municipale « Prévention et sécurité » attribuée à Philippe Pagès, 8ème adjoint, pour le mandat 2026-2032",
         "Le programme de la liste « Un nouvel élan pour Bruz » (Jean-René Houssin) s'engage à « doubler les effectifs de la police municipale » (programme, page 5 ; promesse S1) et à renforcer la vidéoprotection dans les zones sensibles (S3), sans préciser la base de référence du doublement ni le budget",
         "Bruz dépend de la brigade de gendarmerie nationale pour la sécurité publique et la police judiciaire — une brigade territoriale mobile a été déployée mi-février 2026 sur les 37 communes de la compagnie de Chartres-de-Bretagne (fourgon aménagé), avec un effectif passant de 4 à 6 militaires au 1er août 2026",
@@ -1762,11 +1769,11 @@
         {
           "date": "2026-06",
           "description": "Publication d'une offre de création de poste d'agent de police municipale supplémentaire — premier renforcement d'effectif concret depuis l'installation du nouveau conseil",
-          "source_url": "https://www.ville-bruz.fr/offres-emploi/agent-de-police-municipale-f-h/"
+          "source_url": "https://web.archive.org/web/20260718001421/https://www.ville-bruz.fr/offres-emploi/agent-de-police-municipale-f-h/"
         }
       ],
       "ce_quon_suit": [
-        "Le poste créé (clôture des candidatures le 09/07/2026) sera-t-il pourvu, et l'effectif PM passera-t-il réellement de 8 à 9 agents ?",
+        "Quand le chef de service de la police municipale prendra-t-il son poste, et quand le 6e policier sera-t-il recruté ?",
         "Le budget alloué à la police municipale dans les comptes 2026/2027 — en hausse mesurable ou stable ?",
         "Combien de caméras seront retenues sur les 16 proposées par la gendarmerie, à quels endroits, pour quel coût et avec quelle technologie ?",
         "L'effectif réel de la brigade territoriale mobile de gendarmerie atteint-il les 6 militaires annoncés au 1er août 2026 ?",
@@ -1780,7 +1787,7 @@
         },
         {
           "label": "Offre d'emploi — Agent de police municipale F/H (2026)",
-          "url": "https://www.ville-bruz.fr/offres-emploi/agent-de-police-municipale-f-h/"
+          "url": "https://web.archive.org/web/20260718001421/https://www.ville-bruz.fr/offres-emploi/agent-de-police-municipale-f-h/"
         },
         {
           "label": "Vos élus — Ville de Bruz (délégations, màj 03/06/2026)",
@@ -1842,6 +1849,7 @@
           "titre": "Vigilance cambriolages à Bruz",
           "detail": "Le 27 août 2026, la mairie de Bruz alerte ses habitants sur une recrudescence des cambriolages « ces dernières semaines » (sans chiffres communiqués) et rappelle les conseils de sécurisation du domicile. Elle met en avant l'Opération Tranquillité Vacances — service gratuit de la police municipale qui assure des passages réguliers devant les domiciles signalés absents — et les numéros de la gendarmerie (02 99 52 61 06) et de la police municipale (02 99 05 44 04).",
           "source_url": "https://www.ville-bruz.fr/actualites/cambriolages-a-bruz-proteger-son-domicile/",
+          "source_url_expiree": true,
           "source_label": "Mairie de Bruz — Actualités"
         },
         {
@@ -1854,8 +1862,8 @@
         {
           "date": "2026-06-01",
           "titre": "Création d'un poste supplémentaire d'agent de police municipale",
-          "detail": "Offre d'emploi publiée pour renforcer l'équipe (actuellement 8 agents) — candidatures closes le 9 juillet, entretiens le 20 juillet 2026.",
-          "source_url": "https://www.ville-bruz.fr/offres-emploi/agent-de-police-municipale-f-h/",
+          "detail": "Offre d'emploi publiée par la Ville pour une création de poste, avec des candidatures ouvertes jusqu'au 10 août 2026.",
+          "source_url": "https://web.archive.org/web/20260718001421/https://www.ville-bruz.fr/offres-emploi/agent-de-police-municipale-f-h/",
           "source_label": "Ville de Bruz"
         },
         {
@@ -2291,7 +2299,7 @@
           "date": "2026-06-18",
           "titre": "Un été au manoir saison #3",
           "detail": "La ville annonce la 3e édition de la guinguette estivale au Manoir de la Noë — convention 2 ans, cohabitation avec le projet Plan B.",
-          "source_url": "https://www.ville-bruz.fr/actualites/un-ete-au-manoir-saison-3/",
+          "source_url": "https://web.archive.org/web/20260717230910/https://www.ville-bruz.fr/actualites/un-ete-au-manoir-saison-3/",
           "source_label": "Mairie de Bruz"
         },
         {
@@ -2495,7 +2503,8 @@
         {
           "date": "2026-07-10",
           "description": "Deuxième activation de vigilance rouge canicule de l'été (Météo France, Ille-et-Vilaine) — mesures complémentaires : interdiction feux d'artifice particuliers, interdiction alcool voie publique, brûlage végétaux interdit ; vigilance sécheresse déclenchée en parallèle",
-          "source_url": "https://www.ville-bruz.fr/actualites/vigilance-canicule/"
+          "source_url": "https://www.ville-bruz.fr/actualites/vigilance-canicule/",
+          "source_url_expiree": true
         },
         {
           "date": "2026-10-12",
@@ -2553,6 +2562,7 @@
           "titre": "Restriction d'eau : dérogation temporaire pour la Toussaint",
           "detail": "La mairie de Bruz accorde une dérogation temporaire aux restrictions d'eau pour la période de la Toussaint. Cette mesure permet aux habitants de Bruz de maintenir certains usages saisonniers tout en préservant les ressources.",
           "source_url": "https://www.ville-bruz.fr/actualites/restriction-deau-derogation-temporaire-pour-la-toussaint/",
+          "source_url_expiree": true,
           "source_label": "Mairie de Bruz — Actualités"
         },
         {
@@ -2574,13 +2584,14 @@
           "titre": "Risque d'incendie : les règles à respecter en Ille-et-Vilaine",
           "detail": "La commune de Bruz relaye les recommandations de prévention des incendies applicables en Ille-et-Vilaine pendant la période estivale. Cet article sensibilise les habitants aux risques saisonniers et aux mesures de sécurité essentielles.",
           "source_url": "https://www.ville-bruz.fr/actualites/risque-dincendie-les-regles-a-respecter-en-ille-et-vilaine/",
+          "source_url_expiree": true,
           "source_label": "Mairie de Bruz — Actualités"
         },
         {
           "date": "2026-07-31",
           "titre": "Risque d'incendie : l'accès aux massifs forestiers interdit la nuit",
           "detail": "La Préfecture d'Ille-et-Vilaine a pris un arrêté réglementant l'accès aux massifs forestiers, le département étant classé en risque sévère d'incendie de forêt après la sécheresse. À compter du 29 juillet 2026 et jusqu'à nouvel ordre, l'accès aux bois, forêts et landes est interdit de 21 h à 5 h aux piétons, cyclistes et cavaliers, ainsi que le bivouac. 69 communes sont concernées ; la Ville de Bruz relaie la mesure en citant plusieurs communes voisines (Guichen, Laillé, Goven). La liste préfectorale ne permet pas, en l'état de cette publication, de confirmer que Bruz y figure.",
-          "source_url": "https://www.ville-bruz.fr/actualites/risque-dincendie-lacces-aux-massifs-forestiers-interdit-la-nuit/",
+          "source_url": "https://web.archive.org/web/20260816044538/https://www.ville-bruz.fr/actualites/risque-dincendie-lacces-aux-massifs-forestiers-interdit-la-nuit/",
           "source_label": "Mairie de Bruz — Actualités"
         },
         {
@@ -2588,6 +2599,7 @@
           "titre": "Vigilance rouge canicule (2e épisode de l'été)",
           "detail": "L'Ille-et-Vilaine repasse en vigilance rouge canicule à compter du 10 juillet. Mesures complémentaires à celles de juin : interdiction des feux d'artifice par les particuliers, interdiction de consommer de l'alcool sur la voie publique, brûlage des végétaux interdit. Vigilance sécheresse déclenchée en parallèle.",
           "source_url": "https://www.ville-bruz.fr/actualites/vigilance-canicule/",
+          "source_url_expiree": true,
           "source_label": "Mairie de Bruz — Actualités"
         },
         {
@@ -2601,7 +2613,7 @@
           "date": "2026-07-01",
           "titre": "L'Ille-et-Vilaine passe en vigilance sécheresse",
           "detail": "",
-          "source_url": "https://www.ville-bruz.fr/actualites/alerte-secheresse/",
+          "source_url": "https://web.archive.org/web/20260816044515/https://www.ville-bruz.fr/actualites/alerte-secheresse/",
           "source_label": "Mairie de Bruz — Actualités"
         },
         {
@@ -2638,6 +2650,7 @@
           "titre": "Vigilance jaune canicule",
           "detail": "Météo-France place l'Ille-et-Vilaine en vigilance jaune canicule à compter du jeudi 18 juin 2026, pour plusieurs jours. Première alerte de la saison, avant la vigilance rouge du 22 juin.",
           "source_url": "https://www.ville-bruz.fr/actualites/vigilance-canicule/",
+          "source_url_expiree": true,
           "source_label": "Mairie de Bruz — Actualités"
         },
         {
@@ -3281,6 +3294,7 @@
           "titre": "Rave-party dans l'ancienne usine Bonna Sabla : ce qui s'est passé le week-end du 5-6 décembre",
           "detail": "Dans la nuit du 5 au 6 décembre, une rave-party non autorisée a réuni entre 500 et 800 personnes dans l'ancienne usine Bonna Sabla, à l'arrêt depuis février. Bilan : sept gardes à vue, plus de 400 verbalisations, matériel saisi. Le terrain appartient à Rennes Métropole ; la commune a porté plainte.",
           "source_url": "https://www.ille-et-vilaine.gouv.fr/Actualites/Espace-presse/Communiques-de-presse/2026/Rassemblement-musical-interdit-en-cours-a-Bruz",
+          "source_url_expiree": true,
           "source_label": "Préfecture d'Ille-et-Vilaine"
         },
         {
@@ -3357,7 +3371,8 @@
         },
         {
           "label": "Ville de Bruz — Jeunesse (10-25 ans) / Maison des jeunes",
-          "url": "https://www.ville-bruz.fr/mon-quotidien/education-enfance-jeunesse/jeunesse-10-25-ans/"
+          "url": "https://www.ville-bruz.fr/mon-quotidien/education-enfance-jeunesse/jeunesse-10-25-ans/",
+          "url_expiree": true
         },
         {
           "label": "Mégalis Bretagne — actes et délibérations, commune de Bruz",
@@ -3624,12 +3639,13 @@
         {
           "date": "2026-10-05",
           "description": "Première édition de la Semaine Bleue à Bruz, du 5 au 11 octobre 2026, sur le thème national « Relions tous les âges dans des territoires engagés » : ateliers, café, concert, balade et un livre intergénérationnel remis le 11 octobre avec le Crédit Agricole 35.",
-          "source_url": "https://www.ville-bruz.fr/actualites/semaine-bleue/"
+          "source_url": "https://www.ville-bruz.fr/actualites/semaine-bleue/",
+          "source_url_expiree": true
         },
         {
           "date": "2026-10-18",
           "description": "Repas des aînés organisé par le CCAS à l'espace Vau Gaillard, ouvert aux Bruzois de 75 ans et plus accompagnés d'une personne — affiché complet. Correspond à l'engagement P3 du programme, sans qu'il soit établi à ce jour s'il s'agit d'une création ou de la reconduction d'une pratique antérieure.",
-          "source_url": "https://www.ville-bruz.fr/agenda/repas-des-aines/"
+          "source_url": "https://web.archive.org/web/20260718003126/https://www.ville-bruz.fr/agenda/repas-des-aines/"
         }
       ],
       "ce_quon_suit": [
@@ -3656,11 +3672,12 @@
         },
         {
           "label": "Ville de Bruz — Semaine Bleue (première édition, 5-11 octobre 2026)",
-          "url": "https://www.ville-bruz.fr/actualites/semaine-bleue/"
+          "url": "https://www.ville-bruz.fr/actualites/semaine-bleue/",
+          "url_expiree": true
         },
         {
           "label": "Ville de Bruz — Repas des aînés du 18 octobre 2026 (CCAS)",
-          "url": "https://www.ville-bruz.fr/agenda/repas-des-aines/"
+          "url": "https://web.archive.org/web/20260718003126/https://www.ville-bruz.fr/agenda/repas-des-aines/"
         },
         {
           "label": "Ville de Bruz — Centre communal d'action sociale (CCAS)",
@@ -3694,6 +3711,7 @@
           "titre": "Novembre Bleu",
           "detail": "Novembre Bleu est une campagne de sensibilisation au cancer de la prostate portée par la commune de Bruz. L'initiative s'inscrit dans les actions municipales de prévention santé et de bien-être.",
           "source_url": "https://www.ville-bruz.fr/actualites/novembre-bleu/",
+          "source_url_expiree": true,
           "source_label": "Mairie de Bruz — Actualités"
         },
         {
@@ -3722,6 +3740,7 @@
           "titre": "Semaine Bleue",
           "detail": "La Semaine Bleue est une action annuelle dédiée à la solidarité intergénérationnelle et au bien-être des seniors. La mairie de Bruz y participe pour accompagner les habitants âgés de la commune.",
           "source_url": "https://www.ville-bruz.fr/actualites/semaine-bleue/",
+          "source_url_expiree": true,
           "source_label": "Mairie de Bruz — Actualités"
         }
       ],

@@ -88,7 +88,8 @@
       "sources": [
         {
           "label": "Télécharger le PDF",
-          "url": "https://www.ville-bruz.fr/wp-content/uploads/2026/11/Semaine-a-Bruz-n°864-du-5-au-19-novembre-2026.pdf"
+          "url": "https://www.ville-bruz.fr/wp-content/uploads/2026/11/Semaine-a-Bruz-n°864-du-5-au-19-novembre-2026.pdf",
+          "url_expiree": true
         }
       ],
       "type": "semaine_bruz"
@@ -132,7 +133,8 @@
       "sources": [
         {
           "label": "Télécharger le PDF",
-          "url": "https://www.ville-bruz.fr/wp-content/uploads/2026/10/Semaine-a-Bruz-n°863-du-22-octobre-au-5-novembre-2026.pdf"
+          "url": "https://www.ville-bruz.fr/wp-content/uploads/2026/10/Semaine-a-Bruz-n°863-du-22-octobre-au-5-novembre-2026.pdf",
+          "url_expiree": true
         }
       ],
       "type": "semaine_bruz"
@@ -154,7 +156,8 @@
       "sources": [
         {
           "label": "Télécharger le PDF",
-          "url": "https://www.ville-bruz.fr/wp-content/uploads/2026/10/Semaine-a-Bruz-n°-862-du-8-au-22-octobre-2026.pdf"
+          "url": "https://www.ville-bruz.fr/wp-content/uploads/2026/10/Semaine-a-Bruz-n°-862-du-8-au-22-octobre-2026.pdf",
+          "url_expiree": true
         }
       ],
       "type": "semaine_bruz"
@@ -199,7 +202,8 @@
       "sources": [
         {
           "label": "Télécharger le PDF",
-          "url": "https://www.ville-bruz.fr/wp-content/uploads/2026/09/La-Semaine-a-Bruz-n°860-du-11-au-24-septembre-2026.pdf"
+          "url": "https://www.ville-bruz.fr/wp-content/uploads/2026/09/La-Semaine-a-Bruz-n°860-du-11-au-24-septembre-2026.pdf",
+          "url_expiree": true
         }
       ],
       "type": "semaine_bruz"
@@ -217,7 +221,8 @@
       "sources": [
         {
           "label": "Télécharger le PDF",
-          "url": "https://www.ville-bruz.fr/wp-content/uploads/2026/08/Semaine-a-Bruz-n°859-du-27-aout-au-2-septembre-2026.pdf"
+          "url": "https://www.ville-bruz.fr/wp-content/uploads/2026/08/Semaine-a-Bruz-n°859-du-27-aout-au-2-septembre-2026.pdf",
+          "url_expiree": true
         }
       ],
       "type": "semaine_bruz"
@@ -265,7 +270,8 @@
       "sources": [
         {
           "label": "Semaine à Bruz n°858 (PDF)",
-          "url": "https://www.ville-bruz.fr/wp-content/uploads/2026/07/Semaine-a-Bruz-n°858-special-ete-du-9-juillet-au-27-aout-2026.pdf"
+          "url": "https://www.ville-bruz.fr/wp-content/uploads/2026/07/Semaine-a-Bruz-n°858-special-ete-du-9-juillet-au-27-aout-2026.pdf",
+          "url_expiree": true
         }
       ],
       "type": "semaine_bruz"
@@ -289,7 +295,8 @@
       "sources": [
         {
           "label": "Semaine à Bruz n°857 (PDF)",
-          "url": "https://www.ville-bruz.fr/wp-content/uploads/2026/06/Semaine-a-Bruz-n°857-du-25-juin-au-9-juillet-2026.pdf"
+          "url": "https://www.ville-bruz.fr/wp-content/uploads/2026/06/Semaine-a-Bruz-n°857-du-25-juin-au-9-juillet-2026.pdf",
+          "url_expiree": true
         }
       ],
       "type": "semaine_bruz"

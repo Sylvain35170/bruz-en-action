@@ -98,7 +98,7 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
               Sécurité à Bruz : gendarmerie, police municipale et caméras — qui fait quoi, et qu'est-ce qui va changer ?
             </h1>
             <p style={{ fontSize: 16, lineHeight: 1.75, color: "rgba(255,255,255,0.75)", maxWidth: 680, margin: 0 }}>
-              Le programme Houssin promet de doubler les effectifs de la police municipale et de renforcer la vidéoprotection. Mais que peut vraiment faire une PM dans une commune sous régime de gendarmerie ? Et où en est-on, huit mois après l'élection ?
+              Le programme Houssin promet de doubler les effectifs de la police municipale et de renforcer la vidéoprotection. Mais que peut vraiment faire une PM dans une commune sous régime de gendarmerie ? Et où en est-on, neuf mois après l'élection ?
             </p>
           </>)}
           {id === "D03" && (<>
@@ -168,11 +168,12 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
               8e adjoint, en avril 2026.
             </InfoBox>
             <InfoBox icon="📍" titre="Où en est-on ?">
-              La police municipale compte 8 agents : 1 responsable, 3 policiers municipaux, 2 agents de surveillance de la voie publique,
-              1 secrétaire et 2 agents de surveillance des sorties d&apos;école. Les policiers sont armés (catégories B et D) et équipés de
-              caméras-piétons. Un poste supplémentaire a été créé en 2026 (candidatures closes le 9 juillet). Le doublement promis reste
-              à préciser : sur quelle base (8 agents, ou 4 policiers municipaux) et à quel horizon ?{" "}
-              <em>Sources : fiche de poste et offre d&apos;emploi 2026 de la Ville ; Bruz Mag n°262.</em>
+              Au 1er janvier 2027, l&apos;équipe compte 3 policiers municipaux ; un policier supplémentaire sera affecté le 1er février. Un
+              poste de chef de service est créé au 1er janvier 2027 : une fois pourvu, il portera l&apos;équipe à 5 policiers. Le maire souhaite
+              doubler l&apos;effectif d&apos;ici la fin du mandat, pour passer de 3 à 6 policiers. Ils sont armés (catégories B et D) et équipés de
+              caméras-piétons. D&apos;autres agents, qui ne sont pas policiers, travaillent à leurs côtés : 2 agents de surveillance de la voie
+              publique (ASVP), 1 secrétaire et 1 personne pour la sortie des écoles.{" "}
+              <em>Sources : Philippe Pagès, adjoint à la sécurité (décembre 2026) ; conseil municipal du 14/12/2026 ; offre d&apos;emploi 2026 de la Ville.</em>
             </InfoBox>
             <InfoBox icon="❓" titre="Ce qu'on ne sait pas">
               Le budget de la police municipale n&apos;apparaît pas en ligne propre dans les documents budgétaires publiés. On ne connaît
@@ -180,7 +181,7 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
               existant.
             </InfoBox>
             <InfoBox icon="🔍" titre="Ce qu'on attend">
-              Un calendrier du doublement : combien d&apos;agents supplémentaires, avec quel budget, et pour quelles missions. Sans ça,
+              Un calendrier du doublement : à quelles dates les recrutements, avec quel budget, et pour quelles missions. Sans ça,
               le « renforcement » reste difficile à mesurer.
             </InfoBox>
           </section>
@@ -188,9 +189,11 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
           <section style={{ marginBottom: 48 }}>
             <SectionTitle>La vidéosurveillance : un débat qui arrive</SectionTitle>
             <p style={{ fontSize: 14, color: "#475569", lineHeight: 1.7, marginBottom: 20 }}>
-              Un dispositif de vidéoprotection existe déjà à Bruz : les policiers municipaux en assurent le suivi. La majorité annonce un
-              audit avec la gendarmerie pour redéployer les caméras (Bruz Mag n°262), sans nouvelles caméras annoncées à ce stade. Étendre
-              le dispositif est un sujet qui divise — voici les arguments des deux côtés.
+              Un dispositif de vidéoprotection existe déjà à Bruz : les policiers municipaux en assurent le suivi. Après un audit, la
+              gendarmerie nationale conseille d&apos;installer 16 caméras supplémentaires, notamment sur des axes qui n&apos;en sont pas pourvus. La
+              Ville étudie le projet : le dispositif est coûteux, le déploiement se fera donc par étapes, au cours du mandat. Les lieux et le type
+              de caméras ne sont pas encore décidés. La Ville indique qu&apos;elle respectera la réglementation, qui n&apos;autorise pas, à ce jour, la
+              reconnaissance faciale. Étendre le dispositif est un sujet qui divise — voici les arguments des deux côtés.
             </p>
             <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
               {[
@@ -212,7 +215,7 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
             <SectionTitle>Les questions citoyennes</SectionTitle>
             <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
               {[
-                { q: "Combien d'agents de PM faut-il pour « doubler » ?", d: "La PM compte 8 agents, dont 4 policiers municipaux (responsable compris). Le programme ne dit pas quelle base il double : 8 → 16, ou 4 → 8 policiers ? La réponse change le coût du tout au tout." },
+                { q: "Combien d'agents de PM faut-il pour « doubler » ?", d: "Le maire a donné la base au conseil municipal du 14 décembre 2026 : passer de 3 policiers municipaux à 6 d'ici la fin du mandat. Avec le policier affecté le 1er février 2027 et le futur chef de service, l'équipe en compterait 5. Restent le calendrier et le coût." },
                 { q: "Quel est le budget PM 2026 ?", d: "Le budget 2026 crée un poste de police municipale (+3 ETP au total, avec les marchés publics et l'Atlas de la biodiversité), mais le coût total de la PM n'apparaît pas en ligne propre dans les documents publiés." },
                 { q: "Quelles sont les plages horaires de patrouille ?", d: "La PM patrouille-t-elle la nuit ? Les week-ends ? Aucune information publique disponible." },
                 { q: "Que disent les chiffres de délinquance ?", d: "Ils sont publics (ministère de l'Intérieur) et contrastés : en 2025, les cambriolages atteignent leur plus haut niveau en dix ans (68, +28 % sur un an), tandis que violences physiques, dégradations et escroqueries baissent sur un an. Détail dans le dossier D07." },
@@ -245,9 +248,9 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
             <SectionTitle>Ce qu'on va surveiller</SectionTitle>
             <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
               {[
-                { periode: "Fin 2026", description: "Le poste créé en 2026 est-il pourvu ? L'effectif passerait de 8 à 9 agents.", importance: "haute" },
+                { periode: "Début 2027", description: "Arrivée d'un policier supplémentaire le 1er février et recrutement du chef de service : l'équipe passerait de 3 à 5 policiers.", importance: "haute" },
                 { periode: "2027", description: "Calendrier du doublement des effectifs promis — budget et nombre de postes.", importance: "haute" },
-                { periode: "2026–2027", description: "Conclusions de l'audit vidéoprotection mené avec la gendarmerie : redéploiement, extension, coût.", importance: "haute" },
+                { periode: "2026–2027", description: "Suites de l'audit de la gendarmerie sur la vidéoprotection : lieux, type, coût et étapes de déploiement des caméras.", importance: "haute" },
                 { periode: "2026–2027", description: "Publication des chiffres de délinquance Bruz par le Ministère — en CM ou en communication.", importance: "moyenne" },
                 { periode: "2026–2032", description: "Bilan à mi-mandat : le renforcement promis s'est-il traduit en agents et en présence terrain ?", importance: "neutre" },
               ].map((item, i) => (

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-25",
+    "last_updated": "2026-12-27",
     "source": "Ville de Bruz, Grand Logis, Handisport, Les Trans"
   },
   "evenements": [
@@ -133,78 +133,6 @@
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie",
       "date_fin": "2026-12-04"
-    },
-    {
-      "id": "agenda-e14480b9",
-      "titre": "Fabrique ton sticker",
-      "date": "2026-11-25",
-      "categorie": "Atelier",
-      "lien": "https://www.ville-bruz.fr/agenda/fabrique-ton-sticker/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-71993f97",
-      "titre": "Conférence « violences sexistes et sexuelles : mieux comprendre et prendre en charge »",
-      "date": "2026-11-25",
-      "categorie": "Conférence",
-      "lien": "https://www.ville-bruz.fr/agenda/conference-violences-sexistes-et-sexuelles-mieux-comprendre-et-prendre-en-charge/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-05d4f112",
-      "titre": "Permanence numérique avec une conseillère de Rennes Métropole",
-      "date": "2026-11-25",
-      "categorie": "Permanence",
-      "lien": "https://www.ville-bruz.fr/agenda/permanence-numerique-avec-une-conseillere-de-rennes-metropole-2/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-61381256",
-      "titre": "Atelier jeux et discussions",
-      "date": "2026-11-26",
-      "categorie": "Sénior",
-      "lien": "https://www.ville-bruz.fr/agenda/atelier-jeux-et-discussions/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-2c77aa26",
-      "titre": "Marche en douceur et découverte",
-      "date": "2026-11-26",
-      "categorie": "Sport",
-      "lien": "https://www.ville-bruz.fr/agenda/marche-en-douceur-et-decouverte-2/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-4b226fd0",
-      "titre": "Lisa",
-      "date": "2026-11-26",
-      "categorie": "Théâtre",
-      "lien": "https://www.ville-bruz.fr/agenda/lisa/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-bc31e272",
-      "titre": "L’Escale s’invite aux Petites Cantines",
-      "date": "2026-11-26",
-      "categorie": "L'Escale",
-      "lien": "https://www.ville-bruz.fr/agenda/atelier-cuisine-a-lescale/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-46231669",
-      "titre": "Participer aux Nuits de l’orientation 2026",
-      "date": "2026-11-26",
-      "categorie": "Rencontre",
-      "lien": "https://www.ville-bruz.fr/agenda/participer-aux-nuits-de-lorientation-2026/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
     },
     {
       "id": "agenda-d3327ee4",
