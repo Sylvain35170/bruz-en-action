@@ -96,7 +96,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ id: st
               <h2 style={{ fontSize: 18, fontWeight: 800, color: "#0f172a", margin: "0 0 12px", paddingBottom: 8, borderBottom: "2px solid #E8A040", display: "inline-block" }}>
                 {s.titre}
               </h2>
-              <p style={{ margin: 0, fontSize: 15, lineHeight: 1.8, color: "#334155" }}>
+              <p style={{ margin: 0, fontSize: 15, lineHeight: 1.8, color: "#334155", whiteSpace: "pre-line" }}>
                 {s.contenu}
               </p>
             </section>

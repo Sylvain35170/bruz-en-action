@@ -5,6 +5,47 @@
   },
   "actus": [
     {
+      "id": "analyse-police-cameras-2026-12",
+      "titre": "Police et caméras : où en sont les promesses de campagne ?",
+      "titre_court": "Police et caméras : où en sont les promesses ?",
+      "date": "2026-12-28",
+      "detail": "5 policiers municipaux prévus en 2027, 6 d'ici la fin du mandat ; 53 caméras en service et 16 de plus à l'étude. Le point sur deux promesses de campagne, avec Philippe Pagès, adjoint à la sécurité.",
+      "source_url": "https://youtu.be/u1lg6PzCBKE",
+      "source_label": "Bruz en Action",
+      "type": "analyse",
+      "dossier": "D07",
+      "contenu": {
+        "intro": "Pendant la campagne, l'équipe « Un nouvel élan pour Bruz » s'était engagée à doubler les effectifs de la police municipale et à renforcer la vidéoprotection. Neuf mois après l'élection, les deux chantiers sont lancés. Philippe Pagès, adjoint à la sécurité, fait le point pour Bruz en Action.",
+        "sections": [
+          {
+            "titre": "Pourquoi renforcer l'équipe ?",
+            "contenu": "Bruz a changé d'échelle. La ville compte près de 20 000 habitants, contre 13 200 en 1999 : moitié plus en une génération. Elle s'étend sur 30 km², avec deux gares, un lycée public, deux collèges, des écoles maternelles et primaires, de nombreux équipements sportifs et culturels, et le campus de Ker Lann, avec environ 6 000 étudiants.\n\nSa police municipale, elle, est restée sous-dimensionnée : 3 policiers. Parmi les villes françaises de 15 000 à 25 000 habitants qui ont une police municipale, la moitié en comptent au moins 9. En Bretagne, où les équipes sont plus réduites, la moitié en comptent au moins 5."
+          },
+          {
+            "titre": "Police municipale : bientôt 5 policiers, 6 d'ici la fin du mandat",
+            "contenu": "Au 1er janvier 2027, Bruz compte 3 policiers municipaux. Un quatrième arrivera le 1er février. Un poste de chef de service sera aussi créé en janvier : une fois pourvu, il portera l'équipe à 5. L'objectif de la majorité, annoncé en conseil municipal, est d'atteindre 6 policiers d'ici la fin du mandat.\n\nIls ne travaillent pas seuls : 2 agents de surveillance de la voie publique, 1 secrétaire et 1 personne pour la sortie des écoles complètent l'équipe. La gendarmerie, avec sa brigade de Bruz rattachée à la compagnie de Rennes, reste chargée des enquêtes et des interventions d'urgence."
+          },
+          {
+            "titre": "Caméras : 53 aujourd'hui, 16 de plus à l'étude",
+            "contenu": "Les 53 caméras de la ville fonctionnent. Après un audit, la gendarmerie conseille d'en ajouter 16, notamment sur des axes qui n'en ont pas. Les élus, les services techniques et l'opérateur y travaillent ensemble : des réunions sont prévues début 2027, pour une mise en œuvre dans l'année. Le dispositif est coûteux : il sera déployé par étapes, au cours du mandat."
+          },
+          {
+            "titre": "Ce qui reste à décider",
+            "contenu": "Où iront les nouvelles caméras, de quel type elles seront, et s'il faut remplacer les plus anciennes. La lecture de plaques dépendra notamment de son coût. La reconnaissance faciale n'est pas autorisée à ce jour, et la Ville indique qu'elle respectera la réglementation."
+          }
+        ],
+        "sources": [
+          "Philippe Pagès, adjoint à la sécurité, décembre 2026",
+          "Conseil municipal du 14 décembre 2026",
+          "Programme « Un nouvel élan pour Bruz », page 5",
+          "Insee, populations de 1999 et 2025",
+          "Ministère de l'Intérieur, effectifs de police municipale par commune, 2024 (data.gouv.fr), calculs Bruz en Action"
+        ]
+      },
+      "a_la_une": true,
+      "impact": "Un quatrième policier municipal arrive le 1er février. Pour les nouvelles caméras, les réunions commencent début 2027 : les lieux restent à décider."
+    },
+    {
       "id": "jo-25154997",
       "titre": "Maisons fissurées par la sécheresse : Bruz reconnue en état de catastrophe naturelle",
       "date": "2026-12-24",

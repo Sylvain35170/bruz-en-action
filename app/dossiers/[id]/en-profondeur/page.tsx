@@ -98,7 +98,7 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
               Sécurité à Bruz : gendarmerie, police municipale et caméras — qui fait quoi, et qu'est-ce qui va changer ?
             </h1>
             <p style={{ fontSize: 16, lineHeight: 1.75, color: "rgba(255,255,255,0.75)", maxWidth: 680, margin: 0 }}>
-              Le programme Houssin promet de doubler les effectifs de la police municipale et de renforcer la vidéoprotection. Mais que peut vraiment faire une PM dans une commune sous régime de gendarmerie ? Et où en est-on, neuf mois après l'élection ?
+              Pendant la campagne, l'équipe « Un nouvel élan pour Bruz » a promis de doubler les effectifs de la police municipale et de renforcer la vidéoprotection. Que peut vraiment faire une PM dans une commune en zone gendarmerie ? Et où en est-on, neuf mois après l'élection ?
             </p>
           </>)}
           {id === "D03" && (<>
@@ -124,7 +124,7 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
             <SectionTitle>Qui s'occupe de la sécurité à Bruz ?</SectionTitle>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px,1fr))", gap: 14, marginBottom: 24 }}>
               {[
-                { icon: "🎖️", label: "Gendarmerie nationale", detail: "Compétence principale : police judiciaire, sécurité routière, enquêtes, interventions d'urgence. Bruz dépend du groupement de gendarmerie d'Ille-et-Vilaine. L'État paie, l'État décide des effectifs.", couleur: "#1d4ed8" },
+                { icon: "🎖️", label: "Gendarmerie nationale", detail: "Compétence principale : police judiciaire, sécurité routière, enquêtes, interventions d'urgence. Bruz est en zone gendarmerie : la ville a sa propre brigade, rattachée à la compagnie de Rennes. L'État paie, l'État décide des effectifs.", couleur: "#1d4ed8" },
                 { icon: "🚔", label: "Police municipale (PM)", detail: "Compétence communale : stationnement, tranquillité publique, arrêtés du maire, présence préventive. Effectifs et équipements décidés et financés par la commune. Le maire est l'autorité de police.", couleur: "#E8A040" },
                 { icon: "📞", label: "CCAS & médiation", detail: "Prévention sociale, accompagnement des personnes vulnérables, médiation de quartier. Complémentaire aux forces de l'ordre — souvent plus efficace sur les incivilités du quotidien.", couleur: "#059669" },
               ].map(({ icon, label, detail, couleur }) => (
@@ -161,19 +161,26 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
           </section>
 
           <section style={{ marginBottom: 48 }}>
-            <SectionTitle>La promesse de renforcement — où en est-on ?</SectionTitle>
-            <InfoBox icon="📋" titre="Ce qui était promis">
-              Le programme « Un nouvel élan pour Bruz » s&apos;engage à « doubler les effectifs de la police municipale » (page 5) et à
-              renforcer la vidéoprotection dans les zones sensibles. La délégation « Prévention et sécurité » a été confiée à Philippe Pagès,
-              8e adjoint, en avril 2026.
+            <SectionTitle>Les promesses de campagne — où en est-on ?</SectionTitle>
+            <InfoBox icon="📋" titre="Ce qui a été promis pendant la campagne">
+              Le programme « Un nouvel élan pour Bruz » (page 5) prend trois engagements : « Doubler les effectifs de la police
+              municipale », « Ouvrir un hôtel de police visible et accessible » et « Améliorer l&apos;utilisation de la vidéoprotection et la renforcer dans les zones sensibles ». À notre connaissance, l&apos;hôtel de police
+              n&apos;est pas engagé à ce jour ; les deux autres sont en cours. Une fois élu, le maire a confié le sujet à Philippe Pagès, 8e adjoint, délégué à la prévention et à la sécurité.
             </InfoBox>
-            <InfoBox icon="📍" titre="Où en est-on ?">
-              Au 1er janvier 2027, l&apos;équipe compte 3 policiers municipaux ; un policier supplémentaire sera affecté le 1er février. Un
-              poste de chef de service est créé au 1er janvier 2027 : une fois pourvu, il portera l&apos;équipe à 5 policiers. Le maire souhaite
-              doubler l&apos;effectif d&apos;ici la fin du mandat, pour passer de 3 à 6 policiers. Ils sont armés (catégories B et D) et équipés de
-              caméras-piétons. D&apos;autres agents, qui ne sont pas policiers, travaillent à leurs côtés : 2 agents de surveillance de la voie
-              publique (ASVP), 1 secrétaire et 1 personne pour la sortie des écoles.{" "}
-              <em>Sources : Philippe Pagès, adjoint à la sécurité (décembre 2026) ; conseil municipal du 14/12/2026 ; offre d&apos;emploi 2026 de la Ville.</em>
+            <InfoBox icon="📍" titre="Police municipale : de 3 à 6 policiers d'ici la fin du mandat">
+              Le programme ne disait pas à partir de quel chiffre compter. Le maire l&apos;a précisé au conseil municipal du 14 décembre 2026 :
+              passer de 3 à 6 policiers. L&apos;équipe en comptera 3 au 1er janvier 2027, puis 4 au 1er février. Un poste de chef de service sera
+              créé au 1er janvier : une fois pourvu, il portera l&apos;équipe à 5. Il restera alors un policier à recruter pour tenir la promesse.
+              Quatre autres agents, qui ne sont pas policiers, complètent l&apos;équipe : 2 agents de surveillance de la voie publique (ASVP),
+              1 secrétaire et 1 personne pour la sortie des écoles.{" "}
+              <em>Sources : Philippe Pagès, adjoint à la sécurité (décembre 2026) ; conseil municipal du 14/12/2026.</em>
+            </InfoBox>
+            <InfoBox icon="📹" titre="Vidéoprotection : 16 caméras de plus à l'étude">
+              Bruz compte 53 caméras, toutes en fonctionnement. Après un audit, la gendarmerie nationale conseille d&apos;en ajouter 16, notamment
+              sur des axes qui n&apos;en sont pas pourvus. Des réunions auront lieu début 2027, pour une mise en œuvre au cours de l&apos;année ; le
+              dispositif étant coûteux, le déploiement se fera par étapes, au cours du mandat. Les lieux, le type de caméras et le
+              remplacement éventuel des plus anciennes ne sont pas encore décidés.{" "}
+              <em>Source : Philippe Pagès, adjoint à la sécurité (décembre 2026).</em>
             </InfoBox>
             <InfoBox icon="❓" titre="Ce qu'on ne sait pas">
               Le budget de la police municipale n&apos;apparaît pas en ligne propre dans les documents budgétaires publiés. On ne connaît
@@ -181,24 +188,22 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
               existant.
             </InfoBox>
             <InfoBox icon="🔍" titre="Ce qu'on attend">
-              Un calendrier du doublement : à quelles dates les recrutements, avec quel budget, et pour quelles missions. Sans ça,
-              le « renforcement » reste difficile à mesurer.
+              La date d&apos;arrivée du chef de service, celle du 6e policier, le budget et les missions. Pour les caméras : les lieux, le type et le
+              coût.
             </InfoBox>
           </section>
 
           <section style={{ marginBottom: 48 }}>
-            <SectionTitle>La vidéosurveillance : un débat qui arrive</SectionTitle>
+            <SectionTitle>La vidéoprotection : un débat qui arrive</SectionTitle>
             <p style={{ fontSize: 14, color: "#475569", lineHeight: 1.7, marginBottom: 20 }}>
-              Un dispositif de vidéoprotection existe déjà à Bruz : les policiers municipaux en assurent le suivi. Après un audit, la
-              gendarmerie nationale conseille d&apos;installer 16 caméras supplémentaires, notamment sur des axes qui n&apos;en sont pas pourvus. La
-              Ville étudie le projet : le dispositif est coûteux, le déploiement se fera donc par étapes, au cours du mandat. Les lieux et le type
-              de caméras ne sont pas encore décidés. La Ville indique qu&apos;elle respectera la réglementation, qui n&apos;autorise pas, à ce jour, la
-              reconnaissance faciale. Étendre le dispositif est un sujet qui divise — voici les arguments des deux côtés.
+              Bruz a déjà 53 caméras, et 16 de plus sont à l&apos;étude. La lecture de plaques est une option examinée, selon son coût. La
+              reconnaissance faciale, elle, n&apos;est pas autorisée à ce jour, et la Ville indique qu&apos;elle respectera la réglementation. Étendre
+              le dispositif fait débat : voici les arguments pour, les réserves et ce qui y répond.
             </p>
             <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
               {[
-                { camp: "Arguments pour", items: ["Effet dissuasif reconnu sur les incivilités et dégradations", "Aide à l'élucidation des faits après coup (preuve judiciaire)", "Sentiment de sécurité pour certains habitants et commerçants", "Coût amorti sur 10 ans si bien dimensionné"], couleur: "#059669", bg: "#f0fdf4", border: "#bbf7d0" },
-                { camp: "Arguments contre", items: ["Coût d'installation et maintenance élevé (dizaines de milliers €/caméra)", "Efficacité préventive contestée par plusieurs études", "Impact sur les libertés individuelles — encadrement légal strict (CNIL, CSI)", "Risque de déplacement des délits vers des zones non couvertes"], couleur: "#dc2626", bg: "#fef2f2", border: "#fecaca" },
+                { camp: "Arguments pour", items: ["Effet dissuasif attendu sur les incivilités et les dégradations", "Aide à l'élucidation des faits après coup (preuve judiciaire)", "Sentiment de sécurité pour certains habitants et commerçants", "Coût amorti sur 10 ans si bien dimensionné"], couleur: "#059669", bg: "#f0fdf4", border: "#bbf7d0" },
+                { camp: "Les réserves, et ce qui y répond", items: ["Les libertés individuelles : c'est un vrai sujet, et l'usage des caméras est strictement encadré par la loi (CNIL, Code de la sécurité intérieure)", "La prévention : l'effet dissuasif est discuté, mais les images facilitent l'élucidation des faits", "Le coût d'installation et de maintenance : il est réel, et c'est un choix assumé, avec un déploiement par étapes", "Le déplacement des délits vers d'autres zones : un risque à prendre en compte dans le choix des lieux"], couleur: "#92400e", bg: "#fffbeb", border: "#fde68a" },
               ].map(({ camp, items, couleur, bg, border }) => (
                 <div key={camp} style={{ background: bg, border: `1px solid ${border}`, borderRadius: 10, padding: "16px 20px" }}>
                   <div style={{ fontSize: 13, fontWeight: 700, color: couleur, marginBottom: 10 }}>{camp}</div>
@@ -236,7 +241,7 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
                 Le sentiment de sécurité, ça se construit avec des données — pas des slogans.
               </p>
               <p style={{ margin: "0 0 12px", fontSize: 14, color: "#334155", lineHeight: 1.75 }}>
-                Bruz en Action n&apos;a pas de position sur le niveau de sécurité à Bruz, et les chiffres sont contrastés : cambriolages au plus haut depuis dix ans en 2025, violences et dégradations en baisse sur un an. Mais on a une attente : que les décisions sur la PM et la vidéosurveillance s'appuient sur des données publiques, pas sur un sentiment ou une posture politique.
+                Bruz en Action n&apos;a pas de position sur le niveau de sécurité à Bruz, et les chiffres sont contrastés : cambriolages au plus haut depuis dix ans en 2025, violences et dégradations en baisse sur un an. Mais on a une attente : que les décisions sur la PM et la vidéoprotection s'appuient sur des données publiques, pas sur un sentiment ou une posture politique.
               </p>
               <p style={{ margin: 0, fontSize: 14, color: "#334155", lineHeight: 1.75 }}>
                 Présenter les chiffres de délinquance en conseil municipal, et chiffrer le calendrier du doublement promis — c'est le minimum pour que les Bruzois puissent juger sur pièces.
@@ -250,7 +255,7 @@ export default async function EnProfondeurPage({ params }: { params: Promise<{ i
               {[
                 { periode: "Début 2027", description: "Arrivée d'un policier supplémentaire le 1er février et recrutement du chef de service : l'équipe passerait de 3 à 5 policiers.", importance: "haute" },
                 { periode: "2027", description: "Calendrier du doublement des effectifs promis — budget et nombre de postes.", importance: "haute" },
-                { periode: "2026–2027", description: "Suites de l'audit de la gendarmerie sur la vidéoprotection : lieux, type, coût et étapes de déploiement des caméras.", importance: "haute" },
+                { periode: "2027", description: "Suites de l'audit de la gendarmerie sur la vidéoprotection : lieux, type, coût et étapes de déploiement des caméras.", importance: "haute" },
                 { periode: "2026–2027", description: "Publication des chiffres de délinquance Bruz par le Ministère — en CM ou en communication.", importance: "moyenne" },
                 { periode: "2026–2032", description: "Bilan à mi-mandat : le renforcement promis s'est-il traduit en agents et en présence terrain ?", importance: "neutre" },
               ].map((item, i) => (
