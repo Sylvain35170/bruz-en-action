@@ -162,6 +162,34 @@ def validate_dossiers() -> None:
     check_no_suspect(data, "dossiers.json")
 
 
+def validate_articles() -> None:
+    """Chaque article (analyse avec contenu) doit être lié depuis son dossier.
+
+    L'article sur la rave-party est resté en ligne sans lien visible depuis son
+    dossier (constaté le 30/12/2026) : l'actu y figurait sans `article_id`.
+    """
+    actus = (load("actus.json") or {}).get("actus", [])
+    dossiers = {d.get("id"): d for d in (load("dossiers.json") or {}).get("dossiers", [])}
+    articles = {a["id"]: a for a in actus if a.get("type") == "analyse" and a.get("contenu")}
+    for aid, a in articles.items():
+        dossier = dossiers.get(a.get("dossier"))
+        if dossier is None:
+            warn(f"actus.json[{aid}] : article sans dossier")
+            continue
+        recentes = dossier.get("actus_recentes", [])
+        if any(r.get("article_id") == aid for r in recentes):
+            continue
+        if any(r.get("titre") == a.get("titre", "")[:120] and r.get("date") == a.get("date") for r in recentes):
+            err(f"dossiers.json[{a['dossier']}] : l'actu «{a['titre'][:50]}» n'a pas d'article_id «{aid}» — article sans lien")
+        else:
+            # Warning : agent_dossiers ne garde que 20 actus, un vieil article en sort.
+            warn(f"actus.json[{aid}] : article absent des actus du dossier {a['dossier']}")
+    for did, d in dossiers.items():
+        for r in d.get("actus_recentes", []):
+            if r.get("article_id") and r["article_id"] not in articles:
+                err(f"dossiers.json[{did}] : article_id «{r['article_id']}» inexistant — lien en 404")
+
+
 def validate_promesses() -> None:
     data = load("promesses.json")
     if not data:
@@ -480,6 +508,7 @@ def main() -> None:
 
     validate_actus()
     validate_dossiers()
+    validate_articles()
     validate_promesses()
     validate_cms()
     validate_evenements()

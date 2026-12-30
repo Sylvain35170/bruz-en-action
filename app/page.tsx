@@ -1,6 +1,7 @@
 import NavBar from "../components/NavBar";
 import SiteFooter from "../components/SiteFooter";
 import ALaUne from "../components/ALaUne";
+import NosArticles from "../components/NosArticles";
 import { CATEGORIE_COLOR } from "../lib/categories";
 
 import promessesData from "../data/promesses.json";
@@ -143,6 +144,9 @@ export default function Home() {
 
       {/* ── À LA UNE ── */}
       <ALaUne actus={actus} dossiers={dossiers} />
+
+      {/* ── NOS ARTICLES ET ANALYSES ── */}
+      <NosArticles actus={actus} dossiers={dossiers} />
 
       {/* ── ILLUSTRATION HERO ── */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
