@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-17",
+    "last_updated": "2026-12-30",
     "note": "Bulletins municipaux (Bruz Mag, Semaine à Bruz) — distincts des séances de conseil municipal (cms.json)",
     "dernier_bruz_mag": 262,
     "derniere_semaine_bruz": 867
@@ -207,6 +207,28 @@
         }
       ],
       "type": "semaine_bruz"
+    },
+    {
+      "id": "BM-261",
+      "date": "2026-09-01",
+      "titre": "Bruz Mag n°261 — septembre-octobre 2026",
+      "points_cles": [
+        "Rentrée scolaire : environ 1 600 élèves de la maternelle à l'élémentaire. Deux classes ferment, cinq en deux ans selon l'adjointe à l'éducation",
+        "Hôtel de Ville : réouverture au public début juillet après plus d'un an de rénovation énergétique",
+        "Travaux avenue du Général-de-Gaulle : réseaux d'environ 50 ans remplacés, puis chaussée et trottoirs refaits, jusqu'au printemps 2027",
+        "Boulevard Pasteur : fermetures par tronçons du 7 septembre au 30 octobre, avec déviations",
+        "Gare de Ker Lann : 10 vélos électriques BreizhGo en libre-service à partir du 18 septembre",
+        "La place du Vert-Buisson devient la place Robert-Barré le 7 septembre, en hommage à l'ancien maire",
+        "Conseils municipaux : comité mobilités créé, nouveaux tarifs périscolaires et de restauration, prix de vente des places du parking Pagnol abaissé",
+        "Première Semaine Bleue pour les aînés du 5 au 11 octobre et Rencontres pour l'emploi le 13 octobre à la halle Pagnol"
+      ],
+      "sources": [
+        {
+          "label": "Télécharger le PDF",
+          "url": "https://www.ville-bruz.fr/wp-content/uploads/2026/08/Bruz-Mag_sept-oct-2026-1.pdf"
+        }
+      ],
+      "type": "bruz_mag"
     },
     {
       "id": "SAB-859",

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-27",
+    "last_updated": "2026-12-30",
     "source": "Ville de Bruz, Grand Logis, Handisport, Les Trans"
   },
   "evenements": [
@@ -105,16 +105,6 @@
       "date_fin": "2026-12-19"
     },
     {
-      "id": "agenda-f10f88d4",
-      "titre": "Exposition photo « F164 »",
-      "date": "2026-10-30",
-      "categorie": "L'Escale",
-      "lien": "https://www.ville-bruz.fr/agenda/exposition-photo-f164/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie",
-      "date_fin": "2026-11-27"
-    },
-    {
       "id": "agenda-9e87a849",
       "titre": "Exposition « D’une vie à l’autre »",
       "date": "2026-11-23",
@@ -133,124 +123,6 @@
       "lien_label": "Agenda Ville de Bruz",
       "source": "agenda_mairie",
       "date_fin": "2026-12-04"
-    },
-    {
-      "id": "agenda-d3327ee4",
-      "titre": "Échange avec Inter+café « Quand la mort fait fête »",
-      "date": "2026-11-27",
-      "categorie": "Mortel !",
-      "lien": "https://www.ville-bruz.fr/agenda/echange-avec-intercafe-quand-la-mort-fait-fete/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-db6827bd",
-      "titre": "Aimante ton Noël",
-      "date": "2026-11-27",
-      "categorie": "Atelier",
-      "lien": "https://www.ville-bruz.fr/agenda/aimante-ton-noel/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-1e20b583",
-      "titre": "Le Bûche Tour fait escale sur le marché de Bruz",
-      "date": "2026-11-27",
-      "categorie": "Rencontre",
-      "lien": "https://www.ville-bruz.fr/agenda/le-buche-tour-fait-escale-sur-le-marche-de-bruz/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-d7708dbd",
-      "titre": "Atelier dessin avec modèle vivant",
-      "date": "2026-11-27",
-      "categorie": "Atelier",
-      "lien": "https://www.ville-bruz.fr/agenda/atelier-dessin-avec-modele-vivant/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-ecdf26ec",
-      "titre": "Ciné-conférence sur le thème du voyage à vélo",
-      "date": "2026-11-27",
-      "categorie": "Association",
-      "lien": "https://www.ville-bruz.fr/agenda/cine-conference-sur-le-theme-du-voyage-a-velo/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-617145d7",
-      "titre": "Soirée ciné pop-corn : « Un p’tit truc en plus »",
-      "date": "2026-11-27",
-      "categorie": "L'Escale",
-      "lien": "https://www.ville-bruz.fr/agenda/soiree-cine-pop-corn-un-ptit-truc-en-plus/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-1d24d4e8",
-      "titre": "Circul’Livres",
-      "date": "2026-11-28",
-      "categorie": "Rencontre",
-      "lien": "https://www.ville-bruz.fr/agenda/circullivres/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-5569c8fa",
-      "titre": "Escape game « Charlotte »",
-      "date": "2026-11-28",
-      "categorie": "Médiathèque",
-      "lien": "https://www.ville-bruz.fr/agenda/escape-game-charlotte-7/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-6b355d56",
-      "titre": "Stage « autodéfense riposte »",
-      "date": "2026-11-28",
-      "categorie": "L'Escale",
-      "lien": "https://www.ville-bruz.fr/agenda/stage-autodefense-riposte/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie",
-      "date_fin": "2026-11-29"
-    },
-    {
-      "id": "agenda-57c2c1df",
-      "titre": "Marché de Noël à l’Ehpad",
-      "date": "2026-11-28",
-      "categorie": "Solidarité",
-      "lien": "https://www.ville-bruz.fr/agenda/marche-de-noel-a-lehpad/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-9b1fea62",
-      "titre": "Soirée Buffet Concert",
-      "date": "2026-11-28",
-      "categorie": "Concert",
-      "lien": "https://www.ville-bruz.fr/agenda/soiree-buffet-concert/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-14e5fcc1",
-      "titre": "Tricote et papote",
-      "date": "2026-11-29",
-      "categorie": "Atelier",
-      "lien": "https://www.ville-bruz.fr/agenda/tricote-et-papote/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
-    },
-    {
-      "id": "agenda-ca937452",
-      "titre": "Marché de Noël d’Emmaüs",
-      "date": "2026-11-29",
-      "categorie": "Solidarité",
-      "lien": "https://www.ville-bruz.fr/agenda/marche-de-noel-demmaus/",
-      "lien_label": "Agenda Ville de Bruz",
-      "source": "agenda_mairie"
     },
     {
       "id": "agenda-97f23724",

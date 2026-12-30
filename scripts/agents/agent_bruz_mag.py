@@ -152,6 +152,26 @@ def _pdf_d_abord(liens: list[dict]) -> list[dict]:
     return list(par_num.values())
 
 
+def _liens_par_titre(soup: BeautifulSoup, pattern: re.Pattern) -> list[dict]:
+    """Numéros lus dans le titre de la carte, quand le nom du PDF ne le donne pas.
+
+    Le n°261 (sept.-oct. 2026) s'appelait « Bruz-Mag_sept-oct-2026-1.pdf » et son
+    lien « Télécharger » : numéro raté sans aucune alerte (constaté le 30/12/2026).
+    """
+    results = []
+    for carte in soup.select("article.card-publication"):
+        titre = carte.select_one(".card-title")
+        nom = " ".join(titre.get_text(" ", strip=True).split()) if titre else ""
+        m = pattern.search(nom)
+        pdf = next((a["href"] for a in carte.find_all("a", href=True)
+                    if a["href"].lower().endswith(".pdf")), None)
+        if m and pdf:
+            url = pdf if pdf.startswith("http") else "https://www.ville-bruz.fr" + pdf
+            results.append({"numero": int(m.group(1)), "url": url, "titre": nom,
+                            "nom": nom, "_depuis_png": False})
+    return results
+
+
 def find_mag_links(soup: BeautifulSoup, base_url: str) -> list[dict]:
     """Détecte les Bruz Mag dans la page."""
     results = []
@@ -164,7 +184,7 @@ def find_mag_links(soup: BeautifulSoup, base_url: str) -> list[dict]:
             url = pdf if pdf.startswith("http") else "https://www.ville-bruz.fr" + pdf
             results.append({"numero": num, "url": url, "titre": text or f"Bruz Mag n°{num}",
                             "_depuis_png": pdf != href})
-    return _pdf_d_abord(results)
+    return _pdf_d_abord(results + _liens_par_titre(soup, MAG_PATTERN))
 
 
 def find_semaine_links(soup: BeautifulSoup, base_url: str) -> list[dict]:
@@ -182,7 +202,7 @@ def find_semaine_links(soup: BeautifulSoup, base_url: str) -> list[dict]:
             url = pdf if pdf.startswith("http") else "https://www.ville-bruz.fr" + pdf
             results.append({"numero": num, "url": url, "titre": text or f"Semaine à Bruz n°{num}",
                             "_depuis_png": pdf != href})
-    return _pdf_d_abord(results)
+    return _pdf_d_abord(results + _liens_par_titre(soup, SEMAINE_PATTERN))
 
 
 def _extract_pdf_text(pdf_bytes: bytes, max_pages: int = 8) -> str:
@@ -306,7 +326,7 @@ def run() -> bool:
         return False
 
     for mag in new_mags:
-        titre, date_iso = titre_et_date(mag["url"], "Bruz Mag", mag["numero"])
+        titre, date_iso = titre_et_date(mag.get("nom") or mag["url"], "Bruz Mag", mag["numero"])
         bulletins_data["bulletins"].insert(0, {
             "id": f"BM-{mag['numero']}",
             "date": date_iso or today(),
@@ -316,7 +336,7 @@ def run() -> bool:
             "type": "bruz_mag",
         })
     for sem in new_semaines:
-        titre, date_iso = titre_et_date(sem["url"], "Semaine à Bruz", sem["numero"])
+        titre, date_iso = titre_et_date(sem.get("nom") or sem["url"], "Semaine à Bruz", sem["numero"])
         bulletins_data["bulletins"].insert(0, {
             "id": f"SAB-{sem['numero']}",
             "date": date_iso or today(),
@@ -329,9 +349,9 @@ def run() -> bool:
     bulletins_data["bulletins"].sort(key=lambda b: b.get("date", ""), reverse=True)
     meta["last_updated"] = today()
     if new_mags:
-        meta["dernier_bruz_mag"] = max(m["numero"] for m in new_mags)
+        meta["dernier_bruz_mag"] = max([int(meta.get("dernier_bruz_mag") or 0)] + [m["numero"] for m in new_mags])
     if new_semaines:
-        meta["derniere_semaine_bruz"] = max(s["numero"] for s in new_semaines)
+        meta["derniere_semaine_bruz"] = max([int(meta.get("derniere_semaine_bruz") or 0)] + [s["numero"] for s in new_semaines])
     save_json(DATA_DIR / "bulletins.json", bulletins_data)
     log(f"Bulletins : {len(new_mags)} Bruz Mag, {len(new_semaines)} Semaine à Bruz → bulletins.json", "OK")
     return True

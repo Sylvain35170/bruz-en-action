@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-25",
+    "last_updated": "2026-12-30",
     "version": "3.0"
   },
   "dossiers": [
@@ -358,7 +358,8 @@
           "titre": "Registre des Autorisations du Droit des Sols",
           "detail": "Bruz publie son registre des autorisations d'urbanisme, conformément à l'obligation légale de transparence. Ce document permet aux habitants de consulter les décisions relatives aux droits des sols sur le territoire.",
           "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Hors_prefecture/2026/1260666/b38eea5d169823167cf5e9f8c3b4ca9a1e31e78774cafdbc74cf4a38cbe0c442.pdf",
-          "source_label": "Mégalis — Acte hors préfecture"
+          "source_label": "Mégalis — Acte hors préfecture",
+          "source_url_expiree": true
         },
         {
           "date": "2026-07-03",
@@ -1174,7 +1175,7 @@
       "categorie": "Urbanisme",
       "statut": "en_cours",
       "featured": true,
-      "last_activity": "2026-12-23",
+      "last_activity": "2026-12-30",
       "date_ouverture": "2026-06-16",
       "chapeau": "Carte interactive de Bruz, recensement des chantiers en cours (qui creuse où, jusqu'à quand) et veille sur les projets d'urbanisme qui ne rentrent pas déjà dans un dossier dédié (hors ZAC Multisites, voir D02, hors Trambus T4, voir D01) : évolutions de quartier, permis groupés, équipements publics annoncés, travaux de voirie.",
       "ce_quon_sait": [
@@ -1242,7 +1243,8 @@
         {
           "date": "2026-10-22",
           "description": "Place Robert-Barré (ex-Vert-Buisson), n°6 : avis favorable à des travaux d'aménagement avec création de volumes (SAS BDF2, AT 035 047 26 00030, déposée le 20/08/2026)",
-          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Hors_prefecture/2026/1260666/b38eea5d169823167cf5e9f8c3b4ca9a1e31e78774cafdbc74cf4a38cbe0c442.pdf"
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Hors_prefecture/2026/1260666/b38eea5d169823167cf5e9f8c3b4ca9a1e31e78774cafdbc74cf4a38cbe0c442.pdf",
+          "source_url_expiree": true
         }
       ],
       "ce_quon_suit": [
@@ -1253,8 +1255,8 @@
         "Les chantiers liés à la ZAC Multisites : quand commencent les premiers travaux de viabilisation ?",
         "Les travaux préparatoires T4 : Rennes Métropole a-t-elle communiqué un planning ?",
         "Le dispositif de « rencontres de quartier » ponctuelles se structurera-t-il en conseils de quartier permanents avec référents nommés ? Rien ne l'indique à ce jour",
-        "Place Robert-Barré (ex-Vert-Buisson), n°2 : permis de construire déposé le 10/11/2026 par ELECTRA, opérateur privé de recharge rapide, pour des ombrières (PC 035 047 26 00048). Une seconde demande, déposée le 03/12/2026, précise l'objet : une borne de recharge pour voitures électriques, ouverte au public (DPM 035 047 26 00171 M01). Pas encore de décision au registre du 18/12. Ce projet privé ne vaut pas tenue de la promesse M4 (bornes de recharge)",
-        "Station d'épuration rue Charles-Coudé : permis de construire déposé par Rennes Métropole le 09/10/2026 (PC 035 047 26 00040), toujours pas de décision au registre du 18/12. Elle remplacera celle de Ker Lann et trois autres stations. Rennes Métropole annonce une mise en service en 2028, au lieu de 2027 prévu auparavant : ce délai tiendra-t-il ?",
+        "Place Robert-Barré (ex-Vert-Buisson), n°2 : permis de construire déposé le 10/11/2026 par ELECTRA, opérateur privé de recharge rapide, pour des ombrières (PC 035 047 26 00048). Une seconde demande, déposée le 03/12/2026, précise l'objet : une borne de recharge pour voitures électriques, ouverte au public (DPM 035 047 26 00171 M01). Pas encore de décision au registre du 29/12. Ce projet privé ne vaut pas tenue de la promesse M4 (bornes de recharge)",
+        "Station d'épuration rue Charles-Coudé : permis de construire déposé par Rennes Métropole le 09/10/2026 (PC 035 047 26 00040), et autorisation de travaux demandée le même jour (AT 035 047 26 00039). Toujours pas de décision au registre du 29/12. Elle remplacera celle de Ker Lann et trois autres stations. Rennes Métropole annonce une mise en service en 2028, au lieu de 2027 prévu auparavant : ce délai tiendra-t-il ?",
         "Promenade Geneviève-Prigent (n°2 et 4) : construction neuve d'Espacil Habitat (AT déposée le 20/10/2026 ; permis modificatif déposé le même jour, accordé le 08/12/2026), dans le secteur où Rennes Métropole réalise la promenade",
         "Espace Simone-Veil (6 bis rue des Planches, siège du CCAS) : travaux d'aménagement déposés par la Ville le 16/11/2026 (AT 035 047 26 00036), objet non détaillé"
       ],
@@ -1288,8 +1290,8 @@
           "url": "https://jeparticipe.ville-bruz.fr/"
         },
         {
-          "label": "Ville de Bruz — Registre des autorisations du droit des sols 2026 (Mégalis, mis à jour le 18/12/2026)",
-          "url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Hors_prefecture/2026/1260666/b38eea5d169823167cf5e9f8c3b4ca9a1e31e78774cafdbc74cf4a38cbe0c442.pdf"
+          "label": "Ville de Bruz — Registre des autorisations du droit des sols 2026 (Mégalis, mis à jour le 29/12/2026)",
+          "url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Hors_prefecture/2026/1267053/97feffb226a0fba80777a258aaade0852b439de1bf0dabf92ece4c7ef28b4f09.pdf"
         },
         {
           "label": "Ville de Bruz — Travaux avenue du Général de Gaulle (mis à jour le 21/12/2026)",
@@ -1306,6 +1308,13 @@
       ],
       "lien_externe": "/carte",
       "actus_recentes": [
+        {
+          "date": "2026-12-30",
+          "titre": "Centre-ville : les rues fermées à partir du 4 janvier",
+          "detail": "Du 4 janvier au 12 février 2027, la circulation sera interdite en haut de la rue des Planches et rue Yves-Mayeuc, entre l'avenue Joseph-Jan et la place du Chanoine-Roullin. Elle le sera aussi sur une partie du boulevard Pasteur, au niveau du rond-point de la rue Duguesclin. En février, le boulevard sera en travaux la nuit entre les ronds-points de la Noé et de Laillé. Avenue du Général-de-Gaulle, la circulation est alternée jusqu'à mi-février et les commerces restent ouverts.",
+          "source_url": "https://www.ouest-france.fr/bretagne/bruz-35170/quels-travaux-de-voirie-sont-prevus-dans-le-centre-ville-de-bruz-en-ce-debut-dannee-16b8eb66-03b0-11f2-afe2-cc6bee96f170",
+          "source_label": "Ouest-France"
+        },
         {
           "date": "2026-12-23",
           "titre": "2026, une année de nouveaux itinéraires cyclables à Bruz",
@@ -1441,13 +1450,6 @@
           "source_url": "https://www.ouest-france.fr/bretagne/bruz-35170/ventes-de-places-de-parking-en-centre-ville-lopposition-denonce-une-grande-braderie-a-bruz-9dcdf34a-79e4-11f1-a705-e1977a1c2ed8",
           "source_label": "Sécurité Bruz",
           "source_url_expiree": true
-        },
-        {
-          "date": "2026-07-04",
-          "titre": "« Était-ce utile d'aller si près des habitations ? » : la chasse étendue sur 221 ha de terrains communaux à Bruz - Ouest",
-          "detail": "La chasse a été étendue sur 221 hectares de terrains communaux à Bruz, suscitant des interrogations sur la proximité avec les habitations. Cette gestion des espaces naturels bruzais illustre les arbitrages territoriaux du mandat.",
-          "source_url": "https://www.ouest-france.fr/bretagne/bruz-35170/etait-ce-utile-daller-si-pres-des-habitations-la-chasse-etendue-sur-221-ha-de-terrains-communaux-a-bruz-cf2e4908-771e-11f1-acd0-0e20d5055cca",
-          "source_label": "CM Bruz"
         }
       ],
       "promesses_liees": [],
@@ -2031,7 +2033,8 @@
         {
           "date": "2026-10-21",
           "description": "Permis de construire accordé à l'OGEC Saint-Théodore-Guérin (8 rue Pierre-de-Coubertin) : construction d'un bâtiment A, réhabilitation du bâtiment F et réaménagement des espaces extérieurs — 3 530 m² de surface de plancher créés pour 4 124 m² existants (PC 035 047 26 00015, déposé le 17/04/2026). L'OGEC a obtenu une garantie d'emprunt de la commune le 18/05/2026",
-          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Hors_prefecture/2026/1260666/b38eea5d169823167cf5e9f8c3b4ca9a1e31e78774cafdbc74cf4a38cbe0c442.pdf"
+          "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Hors_prefecture/2026/1260666/b38eea5d169823167cf5e9f8c3b4ca9a1e31e78774cafdbc74cf4a38cbe0c442.pdf",
+          "source_url_expiree": true
         }
       ],
       "ce_quon_suit": [
@@ -2074,8 +2077,8 @@
           "url": "https://data.megalis.bretagne.bzh/?siren=213500473"
         },
         {
-          "label": "Ville de Bruz — Registre des autorisations du droit des sols 2026 (Mégalis, mis à jour le 18/12/2026)",
-          "url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Hors_prefecture/2026/1260666/b38eea5d169823167cf5e9f8c3b4ca9a1e31e78774cafdbc74cf4a38cbe0c442.pdf"
+          "label": "Ville de Bruz — Registre des autorisations du droit des sols 2026 (Mégalis, mis à jour le 29/12/2026)",
+          "url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Hors_prefecture/2026/1267053/97feffb226a0fba80777a258aaade0852b439de1bf0dabf92ece4c7ef28b4f09.pdf"
         }
       ],
       "actus_recentes": [
@@ -2823,8 +2826,8 @@
           "url": "https://www.bretagne.ars.sante.fr/media/161304/download?inline"
         },
         {
-          "label": "Ville de Bruz — Registre des autorisations du droit des sols 2026 (Mégalis, mis à jour le 18/12/2026)",
-          "url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Hors_prefecture/2026/1260666/b38eea5d169823167cf5e9f8c3b4ca9a1e31e78774cafdbc74cf4a38cbe0c442.pdf"
+          "label": "Ville de Bruz — Registre des autorisations du droit des sols 2026 (Mégalis, mis à jour le 29/12/2026)",
+          "url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Hors_prefecture/2026/1267053/97feffb226a0fba80777a258aaade0852b439de1bf0dabf92ece4c7ef28b4f09.pdf"
         },
         {
           "label": "Ouest-France (16/02/2026) — Généralistes, kinés, orthophonistes… à Bruz, une nouvelle maison de santé devrait voir le jour en 2027",
@@ -3567,7 +3570,7 @@
         "L'état d'entretien et de vétusté du parc d'équipements — un audit ou plan pluriannuel a-t-il été présenté au conseil municipal ?",
         "La reconstruction du city stade de Siméon Beliard, annoncée près du skate-park : à quelle date, et avec quel budget voté ? (voir D12)",
         "Permis de démolir déposé par la commune le 16/11/2026 pour une « démolition totale » rue du Huit-Mai-1944, la rue qui regroupe halle de tennis, piste d'athlétisme et terrains de football (PD 035 047 26 00014, registre ADS), accordé le 03/12/2026. Le bâtiment visé n'est toujours pas nommé : quel équipement disparaît, et qu'est-ce qui le remplace ?",
-        "Foyer du football, rue Pierre-de-Coubertin : la commune a déposé le 11/12/2026 un permis de construire pour sa démolition-reconstruction, avec déplacement des abris vélo (PC 035 047 26 00053), et une autorisation de travaux (AT 035 047 26 00038). Pas encore de décision au registre du 18/12"
+        "Foyer du football, rue Pierre-de-Coubertin : la commune a déposé le 11/12/2026 un permis de construire pour sa démolition-reconstruction, avec déplacement des abris vélo (PC 035 047 26 00053), et une autorisation de travaux (AT 035 047 26 00038). Pas encore de décision au registre du 29/12"
       ],
       "sources": [
         {
@@ -3575,8 +3578,8 @@
           "url": "https://www.ville-bruz.fr/culture-loisirs/vie-associative-2/equipements-sportifs/"
         },
         {
-          "label": "Ville de Bruz — Registre des autorisations du droit des sols 2026 (Mégalis, mis à jour le 18/12/2026)",
-          "url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Hors_prefecture/2026/1260666/b38eea5d169823167cf5e9f8c3b4ca9a1e31e78774cafdbc74cf4a38cbe0c442.pdf"
+          "label": "Ville de Bruz — Registre des autorisations du droit des sols 2026 (Mégalis, mis à jour le 29/12/2026)",
+          "url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Hors_prefecture/2026/1267053/97feffb226a0fba80777a258aaade0852b439de1bf0dabf92ece4c7ef28b4f09.pdf"
         },
         {
           "label": "Ouest-France — « Les terrains de foot à 380 000 € démontés trois ans après leur installation » (01/06/2026)",

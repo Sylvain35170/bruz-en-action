@@ -1,9 +1,21 @@
 {
   "meta": {
-    "last_updated": "2026-12-25",
+    "last_updated": "2026-12-30",
     "note": "Actus de suivi des promesses — une actu = un événement daté lié à une ou plusieurs promesses"
   },
   "actus": [
+    {
+      "id": "of-98f492dc",
+      "titre": "Centre-ville : les rues fermées à partir du 4 janvier",
+      "date": "2026-12-30",
+      "detail": "Du 4 janvier au 12 février 2027, la circulation sera interdite en haut de la rue des Planches et rue Yves-Mayeuc, entre l'avenue Joseph-Jan et la place du Chanoine-Roullin. Elle le sera aussi sur une partie du boulevard Pasteur, au niveau du rond-point de la rue Duguesclin. En février, le boulevard sera en travaux la nuit entre les ronds-points de la Noé et de Laillé. Avenue du Général-de-Gaulle, la circulation est alternée jusqu'à mi-février et les commerces restent ouverts.",
+      "source_url": "https://www.ouest-france.fr/bretagne/bruz-35170/quels-travaux-de-voirie-sont-prevus-dans-le-centre-ville-de-bruz-en-ce-debut-dannee-16b8eb66-03b0-11f2-afe2-cc6bee96f170",
+      "source_label": "Ouest-France",
+      "type": "presse",
+      "dossier": "D05",
+      "a_la_une": true,
+      "impact": "Vous passez en voiture par la rue des Planches, la rue Yves-Mayeuc ou le boulevard Pasteur ? Prévoyez un autre itinéraire à partir du lundi 4 janvier."
+    },
     {
       "id": "analyse-police-cameras-2026-12",
       "titre": "Police et caméras : où en sont les promesses de campagne ?",
@@ -926,7 +938,8 @@
       "source_url": "https://data.megalis.bretagne.bzh/OpenData/213500473/Hors_prefecture/2026/1260666/b38eea5d169823167cf5e9f8c3b4ca9a1e31e78774cafdbc74cf4a38cbe0c442.pdf",
       "source_label": "Mégalis — Acte hors préfecture",
       "type": "megalis",
-      "dossier": "D02"
+      "dossier": "D02",
+      "source_url_expiree": true
     },
     {
       "id": "of-8a9d807d",
