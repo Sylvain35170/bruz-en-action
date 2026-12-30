@@ -141,7 +141,7 @@ export default function ActualitesList({ actus, dossierTitres }: Props) {
                   {a.detail || a.resume}
                 </p>
               )}
-              {href && !a.source_url_expiree && (
+              {href && (isAnalyse || !a.source_url_expiree) && (
                 <a href={href} target={isAnalyse ? undefined : "_blank"} rel={isAnalyse ? undefined : "noopener noreferrer"}
                   style={{ display: "inline-block", marginTop: 8, fontSize: 12, fontWeight: 600, color: "#2563eb", textDecoration: "none" }}>
                   {isAnalyse ? "Lire l'analyse →" : "Voir la source ↗"}

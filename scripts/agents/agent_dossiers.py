@@ -65,13 +65,20 @@ def points_du_dossier(seance: dict, dossier_id: str) -> str:
 
 def build_news_item(source: dict, source_type: str) -> dict:
     # Schéma actus.json : source_url, detail, source_label (pas url/contenu/source)
-    return {
+    news = {
         "date": source.get("date", today())[:10],
         "titre": source.get("titre", "")[:120],
         "detail": (source.get("detail") or source.get("contenu") or "").strip(),
         "source_url": source.get("source_url") or source.get("url") or "",
         "source_label": source.get("source_label") or source.get("source") or source_type,
     }
+    # Article rédigé par l'association : sans article_id, la page du dossier
+    # n'affiche aucun lien vers /articles/<id> (rave-party, 28/12/2026).
+    if source.get("type") == "analyse" and source.get("contenu"):
+        news["article_id"] = source["id"]
+    if source.get("source_url_expiree"):
+        news["source_url_expiree"] = True
+    return news
 
 
 def run() -> bool:
