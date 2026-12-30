@@ -156,8 +156,8 @@
         },
         {
           "date": "2026-06-27",
-          "titre": "Bruz accueille le Championnat de France de Boccia — une première",
-          "detail": "Ce week-end, le complexe de Ker Lann accueille le Championnat de France de boccia — une première pour Bruz. Deux Bruzois qualifiés, un village handisport ouvert à tous, et un signal concret sur la promesse de développer le sport adapté.",
+          "titre": "Bruz a accueilli le Championnat de France de boccia : une première",
+          "detail": "Les 27 et 28 juin 2026, en pleine canicule, le complexe de Ker Lann a accueilli le Championnat de France de boccia, une première pour Bruz. Deux Bruzois étaient qualifiés. Retour sur l'événement et sur ce qu'il dit de la promesse de développer le sport adapté.",
           "source_url": "https://www.ville-bruz.fr/agenda/championnat-de-france-de-boccia/",
           "source_label": "Mairie de Bruz",
           "source_url_expiree": true,
@@ -376,11 +376,12 @@
         },
         {
           "date": "2026-06-27",
-          "titre": "Bruz accueille le Championnat de France de Boccia — une première",
-          "detail": "Ce week-end, le complexe de Ker Lann accueille le Championnat de France de boccia — une première pour Bruz. Deux Bruzois qualifiés, un village handisport ouvert à tous, et un signal concret sur la promesse de développer le sport adapté.",
+          "titre": "Bruz a accueilli le Championnat de France de boccia : une première",
+          "detail": "Les 27 et 28 juin 2026, en pleine canicule, le complexe de Ker Lann a accueilli le Championnat de France de boccia, une première pour Bruz. Deux Bruzois étaient qualifiés. Retour sur l'événement et sur ce qu'il dit de la promesse de développer le sport adapté.",
           "source_url": "https://www.ville-bruz.fr/agenda/championnat-de-france-de-boccia/",
           "source_label": "Mairie de Bruz",
-          "source_url_expiree": true
+          "source_url_expiree": true,
+          "article_id": "mairie-boccia2026"
         },
         {
           "date": "2026-05-18",
